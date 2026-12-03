@@ -28,7 +28,7 @@ async function check(browser,width,height){
    tabs:document.querySelectorAll('[data-vs-view]').length,
    width:document.documentElement.scrollWidth,inner:innerWidth
   }));
-  assert.equal(initial.tabs,3);assert.equal(initial.fund,true);
+  assert.equal(initial.tabs,2);assert.equal(initial.fund,true);
   assert.ok(initial.width<=initial.inner+1);
   const cleaned=await page.evaluate(()=>{
    const ids=['fold-06','fold-07','fold-08','fold-13'],
@@ -113,7 +113,10 @@ async function check(browser,width,height){
   assert.equal(await page.$eval('#vsLiqAbove',el=>el.textContent),'—','old OI not shown');
   await page.evaluate(()=>{
    state.lastHistoryAt=Date.now();
-   document.getElementById('vsOriginalModel').open=true;
+   // Verificación aislada: el mapa original está retirado de la interfaz real.
+   const original=document.getElementById('vsOriginalModel');
+   document.getElementById('vsPaneLiquidity').appendChild(original);
+   original.open=true;
    draw()
   });
   assert.ok((await page.$eval('#heat',el=>el.getBoundingClientRect().height))>=380);

@@ -129,6 +129,8 @@ function setup(){
  // Reducir dibujo de gráficos que el usuario no ha pedido mostrar.
  for(const details of advanced.querySelectorAll('details.foldable'))details.open=false;
  const previousMap=el('vsOriginalModel');
+ // Retirar solo la segunda visualización del mapa: preservar DOM/modelo en diagnóstico oculto.
+ if(previousMap)move(previousMap,techStore);
  if(previousMap)previousMap.addEventListener('toggle',()=>{if(previousMap.open&&typeof draw==='function')draw()});
  for(const details of trade.querySelectorAll('details.foldable'))details.open=false;
  // No cerramos el mapa principal, ni activamos servicios adicionales.

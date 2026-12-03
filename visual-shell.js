@@ -107,8 +107,8 @@ function setup(){
  move(el('manualJournalPanel'),trade);
  // Los paneles tradicionales se conservan en un único cajón técnico.
  for(const node of original)if(node.parentElement===main)move(node,advanced);
- // Cuatro vistas experimentales no aportan contexto operativo: ocultar sus paneles,
- // sin borrar los nodos, desconectar fuentes ni alterar el cálculo subyacente.
+ // Vistas técnicas ocultas; Sentimiento BTC propio se retira de la interfaz por petición del usuario.
+ // Se preservan nodos y datos para no modificar fuentes ni los otros paneles.
  const techStore=root.document.createElement('div');
  techStore.id='vsInternalDiagnostics';
  techStore.hidden=true;
@@ -120,7 +120,7 @@ function setup(){
  // Estructura y zonas al comienzo, antes del análisis de OI.
  analysis.insertBefore(el('vsTrendPanel'),el('vsOiUnderstanding'));
  analysis.insertBefore(el('vsZonesPanel'),el('vsOiUnderstanding'));
- for(const id of ['fold-06','fold-07','fold-08','fold-13']){
+ for(const id of ['fold-02','fold-06','fold-07','fold-08','fold-13']){
   const card=advanced.querySelector('[data-fold-card="'+id+'"]');
   if(card){const details=card.querySelector('details.foldable');if(details)details.open=false;techStore.appendChild(card)}
  }

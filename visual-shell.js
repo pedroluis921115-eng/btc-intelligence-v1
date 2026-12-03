@@ -12,18 +12,40 @@ function render(){
  const n=Date.now(),frames=root.BTCManualRadar?.snapshot?.()||new Map();
  const r=root.BTCConfluence?.snapshot?.(),stateRef=typeof state!=='undefined'?state:{};
  const px=Number(stateRef.price),pxOk=px>0&&stateRef.lastPriceAt>0&&n-stateRef.lastPriceAt<20000;
- let title='ESPERAR',tone='neutral',why='Comprobando datos vigentes.';
+ // Separar sesgo de mercado y condiciones de entrada; la confluencia NO valida rentabilidad.
+ let title='DATOS INSUFICIENTES',tone='neutral',entry='ENTRADA: NO EVALUABLE',
+  stage='unavailable',why=r?.detail||'Comprobando precio y velas cerradas vigentes.',
+  caution='Sin datos vigentes no se puede evaluar una entrada.';
  if(r&&r.status!=='DATOS INCOMPLETOS'){
-  if(r.ready){title='REVISAR '+r.side;tone=r.side==='LONG'?'bull':'bear';
-   why='Confluencia observada. Comprueba stop, riesgo y costes.'}
-  else if(r.side){title='VIGILAR '+r.side;tone=r.side==='LONG'?'bull':'bear';
-   const missing=r.checks?.filter(x=>!x.ok).slice(0,2).map(x=>x.label).join(' · ');
-   why=missing?'Falta: '+missing:'Esperar confirmación antes de entrar.'}
-  else why='4H y 1H no tienen una dirección común definida.';
+  if(r.side==='LONG'||r.side==='SHORT'){
+   title=r.side==='LONG'?'CONTEXTO ALCISTA':'CONTEXTO BAJISTA';
+   tone=r.side==='LONG'?'bull':'bear';
+   if(r.ready){
+    entry='CONFLUENCIA '+r.side+' OBSERVADA · REVISAR';
+    stage='observed';
+    why='Se observan 5 condiciones técnicas. Antes de decidir, revisa stop, riesgo, spread, costes y calendario.';
+    caution='5/5 condiciones no son 5 aciertos ni una entrada validada. No demuestra ventaja estadística.';
+   }else{
+    entry='ENTRADA '+r.side+' NO CONFIRMADA';
+    stage='waiting';
+    const pending=Array.isArray(r.checks)?r.checks.filter(c=>!c.ok):[];
+    const first=pending.slice(0,2).map(c=>c.label);
+    why=first.length?'Falta: '+first.join(' · ')+(pending.length>2?' · y '+(pending.length-2)+' más.':'.'):
+     'La dirección 4H/1H existe, pero aún no hay confluencia completa.';
+    caution='La dirección del mercado no es una señal de entrada. Espera condiciones observables.';
+   }
+  }else{
+   title='SIN DIRECCIÓN CLARA';
+   entry='ENTRADA: SIN CONFIRMACIÓN';
+   stage='waiting';
+   why=r.detail||'4H y 1H no comparten una dirección definida.';
+   caution='Sin sesgo alineado no se confirma una entrada LONG ni SHORT.';
+  }
  }
  el('vsDecisionCard').dataset.tone=tone;
- set('vsDecision',title);set('vsDecisionReason',why);
- set('vsDecisionLabel',r?.status==='DATOS INCOMPLETOS'?'DATOS INCOMPLETOS · NO OPERAR':'LECTURA DESCRIPTIVA · NO SEÑAL');
+ el('vsDecisionCard').dataset.stage=stage;
+ set('vsDecision',title);set('vsEntryStatus',entry);
+ set('vsDecisionReason',why);set('vsDecisionLabel',caution);
  for(const m of [240,60,15,5]){
   const f=frames.get(m),valid=freshFrame(f,m,n),node=el('vsFrame'+m);
   if(node){node.textContent=valid?dir(f.direction):'SIN DATOS';

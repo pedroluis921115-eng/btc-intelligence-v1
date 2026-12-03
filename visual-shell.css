@@ -17,6 +17,9 @@
 .vs-root .vs-decision{font-weight:900;font-size:clamp(28px,4.2vw,53px);line-height:1.12;letter-spacing:-.6px;margin:16px 0 8px}
 .vs-root [data-tone="bull"] .vs-decision{color:#6fe6b0}
 .vs-root [data-tone="bear"] .vs-decision{color:#ff98a9}
+.vs-root .vs-entry-status{display:block;max-width:100%;width:max-content;box-sizing:border-box;margin:2px 0 12px;padding:9px 11px;border-radius:9px;border:1px solid #526579;font-size:clamp(11px,2.7vw,13px);font-weight:850;line-height:1.35;color:#ecf6ff;overflow-wrap:anywhere}
+.vs-root .vs-hero[data-stage="waiting"] .vs-entry-status{border-color:#87704b;color:#f5d39e}
+.vs-root .vs-hero[data-stage="observed"] .vs-entry-status{border-color:#4a8974;color:#b9ead7}
 .vs-root .vs-why{font-size:13px;line-height:1.45;color:#d8e9fb;max-width:760px;margin:0}
 .vs-root .vs-disclaimer{font-size:10px;color:#91adc5;line-height:1.4;margin-top:13px}
 .vs-root .vs-section-title{font-size:13px;font-weight:850;color:#edf7ff;display:flex;justify-content:space-between;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:15px}

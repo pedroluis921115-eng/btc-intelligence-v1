@@ -62,7 +62,8 @@ function render(){
  }
  const count=$('vsImportantCount');if(count)count.textContent=items[0]?.kind==='neutral'?'SIN CAMBIOS DESTACADOS':items.length+' HECHOS DESTACADOS';
  const section=container.closest('.vs-important-panel');
- if(section)section.hidden=items[0]?.kind==='neutral';
+ // Noticias y hechos técnicos no comparten el mismo estado de visibilidad.
+ if(section)section.hidden=false;
 }
 function init(){
  if(!$('vsImportantList'))return;

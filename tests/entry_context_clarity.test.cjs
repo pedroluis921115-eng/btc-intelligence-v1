@@ -34,7 +34,7 @@ const cases=[
     const initial=await page.evaluate(()=>({
       tabs:[...document.querySelectorAll('[data-vs-view]')].map(x=>x.textContent.trim()),
       existing:!!document.querySelector('#vsEntryStatus'),
-      version:document.querySelector('script[src*="visual-shell.js"]')?.src.includes('v61-entry-context-20261203')
+      version:document.querySelector('script[src*="visual-shell.js"]')?.src.includes('v61-news-entry-levels-20261203')
     }));
     assert.deepEqual(initial.tabs,['ANÁLISIS','LIQUIDEZ']);assert.equal(initial.existing,true);assert.equal(initial.version,true);
     for(const scenario of cases){

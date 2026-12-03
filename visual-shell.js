@@ -46,6 +46,32 @@ function render(){
  el('vsDecisionCard').dataset.stage=stage;
  set('vsDecision',title);set('vsEntryStatus',entry);
  set('vsDecisionReason',why);set('vsDecisionLabel',caution);
+ // Precios derivados exclusivamente de velas cerradas; no sugerir stop ni entrada automática.
+ let activation='—',invalid='—',
+  activationHint='Sin dirección y velas cerradas suficientes.',
+  invalidHint='Sin referencia estructural vigente; no es un stop automático.';
+ const f5=frames.get(5),f15=frames.get(15),f1=frames.get(60);
+ if((r?.side==='LONG'||r?.side==='SHORT')&&pxOk&&freshFrame(f5,5,n)&&
+    freshFrame(f15,15,n)&&freshFrame(f1,60,n)){
+  const long=r.side==='LONG';
+  const level=Number(f5[long?'breakHigh':'breakLow']);
+  if(Number.isFinite(level)&&level>0){
+   activation='US$'+level.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+   const broken=f5.recentBreak===(long?'Ruptura superior 3 velas':'Ruptura inferior 3 velas');
+   activationHint=broken?'Ruptura 5M ya observada en vela cerrada. No confirma por sí sola una entrada.':
+    'Esperar cierre 5M '+(long?'por encima':'por debajo')+' de la referencia; comprobar las demás condiciones.';
+  }
+  const validLevels=[f1[long?'low':'high'],f15[long?'low':'high']]
+    .filter(x=>Number.isFinite(x)&&x>0&&(long?x<=px:x>=px));
+  if(validLevels.length){
+   const ref=long?Math.max(...validLevels):Math.min(...validLevels);
+   invalid='US$'+ref.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+   invalidHint='Máximo/mínimo de velas cerradas 1H/15M · '+(100*Math.abs(ref/px-1)).toFixed(2)+
+    '% del precio. No es stop calculado ni garantiza ejecución.';
+  }
+ }
+ set('vsActivationLevel',activation);set('vsActivationHint',activationHint);
+ set('vsInvalidationLevel',invalid);set('vsInvalidationHint',invalidHint);
  for(const m of [240,60,15,5]){
   const f=frames.get(m),valid=freshFrame(f,m,n),node=el('vsFrame'+m);
   if(node){node.textContent=valid?dir(f.direction):'SIN DATOS';

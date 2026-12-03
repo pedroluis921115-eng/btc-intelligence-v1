@@ -1,0 +1,38 @@
+{
+  "updatedAt": "2026-12-03T20:27:59Z",
+  "source": "Google News RSS: links to named publishers; titles only",
+  "scope": "Curated current news, not exhaustive. Headlines are not signals.",
+  "coverage": "normal",
+  "items": [
+    {
+      "id": "NVIDIA:what-we-learned-from-nvidia-ceo-jensen-huang-s-senate-testimony",
+      "category": "NVIDIA",
+      "priority": 110,
+      "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
+      "publisher": "NPR",
+      "publishedAt": "2026-12-03T19:17:02Z",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQXzdOMkYwN2h3OWFkSWxZVnoySFZETWdXYVdPb2xqS2NsMUU2akd3bVlVSmYtRW9kcG5Vd3ViaF92aTVOMUd3ZmxvUGhfRFVpaHkxS2g2SjlOZDJJek95TzMxald4R3Rfel9wRFo4SUh3X2xLeThHSmpaWGhxV2RRVGJPWEdJYzlVTHBmLVJGX1A1VmJ2Tmc?oc=5",
+      "why": "NVIDIA · comparecencia, chips y regulación; posible volatilidad tecnológica"
+    },
+    {
+      "id": "MACRO:us-services-sector-activity-rises-in-november-as-orders-jump-to-near-five-year-high",
+      "category": "MACRO",
+      "priority": 105,
+      "title": "US services sector activity rises in November as orders jump to near five-year high",
+      "publisher": "Reuters",
+      "publishedAt": "2026-12-03T15:12:33Z",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS215LTc5Vmg2YW5lSnBSdjJQUTRxaTV2ZjA3VnJiRmhVc3JIaFFrdnlEZWEtNUpQLUJiM2o2MDM0ZWhITGVud1M5Yi01eU9DME5MWTlVS21pYlVLZW0yRnNPbDhVRVNERHo2RUpxZkxKbklRMXJIZUw4VjFMQlJKUjBIclc4XzEwcndXeWM3V3A4U0F2bkluTzVqVk9PUS1hRGhfbWQzZ3F6WVlOMHB6YzJ4eXNLbVExNlNJ?oc=5",
+      "why": "ISM servicios de EE. UU. · expectativas sobre actividad y tipos de interés"
+    },
+    {
+      "id": "MACRO:us-labor-market-resilient-as-weekly-jobless-claims-drop-to-57-1-2-year-low",
+      "category": "MACRO",
+      "priority": 82,
+      "title": "US labor market resilient as weekly jobless claims drop to 57-1/2-year low",
+      "publisher": "Reuters",
+      "publishedAt": "2026-12-03T19:15:00Z",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNFBXQlJUeDhRUnViVjZPbUVENnhJZHljNmR6SnI0Z0VsTkg5TE4tQWU1dzhmUDFyREpob2pVblBnQnQtdFVFRWxkUGpQdlFIdG94eDhuTkVSOXhBZ2czTUFmRU51RGVydWsxX1dTNVRfZHFvQlVjZ09jZjZjbVJpSU04emU5LTYzOFJUenh3?oc=5",
+      "why": "Empleo de EE. UU. · contexto macro para BTC y oro"
+    }
+  ]
+}

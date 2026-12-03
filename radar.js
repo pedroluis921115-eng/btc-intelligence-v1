@@ -35,7 +35,7 @@ function classifyCandles(raw,minutes,now=Date.now()){
                    last.close<breakLow?'Ruptura inferior 3 velas':'Sin ruptura 3 velas';
  return {ok:true,direction,high:h(rows.slice(-20)),low:l(rows.slice(-20)),
   latestClose:last.close,closedAt:last.ts+ms,ageMs:age,
-  recentBreak,source:'',method:'Comparación de máximos/mínimos de dos bloques de 8 velas; no es una predicción'};
+  recentBreak,breakHigh,breakLow,source:'',method:'Comparación de máximos/mínimos de dos bloques de 8 velas; no es una predicción'};
 }
 function buildSummary(byFrame,price,priceAt,now=Date.now()){
  const get=m=>byFrame.get(m);

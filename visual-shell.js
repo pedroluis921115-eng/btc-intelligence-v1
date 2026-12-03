@@ -107,7 +107,7 @@ function setup(){
  move(el('manualJournalPanel'),trade);
  // Los paneles tradicionales se conservan en un único cajón técnico.
  for(const node of original)if(node.parentElement===main)move(node,advanced);
- // Dos retiradas secuenciales aprobadas: Sentimiento BTC propio y Resumen del mercado.
+ // Tercera retirada secuencial: Alertas en pantalla; mantener nodos y generadores por compatibilidad.
  // Se preservan nodos y datos para no modificar fuentes ni los otros paneles.
  const techStore=root.document.createElement('div');
  techStore.id='vsInternalDiagnostics';
@@ -117,6 +117,8 @@ function setup(){
  // El resumen antiguo repite OI y destaca ruido L2. Se conserva oculto para compatibilidad.
  move(el('topSnapshot'),techStore);
  move(el('vsLegacyMarket'),techStore);
+ // Solo retiramos la superficie visual de Alertas en pantalla. El sistema interno no se modifica.
+ move(el('alertsPanel'),techStore);
  // Estructura y zonas al comienzo, antes del análisis de OI.
  analysis.insertBefore(el('vsTrendPanel'),el('vsOiUnderstanding'));
  analysis.insertBefore(el('vsZonesPanel'),el('vsOiUnderstanding'));

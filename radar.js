@@ -6,6 +6,40 @@ const frames=[{minutes:240,label:'4H'},{minutes:60,label:'1H'},
 const results=new Map();
 const controllers=new Set();
 let loading=false,lastLoaded=0,ended=false;
+// Evaluación descriptiva de secuencias OHLC 5M, solo velas cerradas y consecutivas.
+function analyzeFiveMinute(rows){
+ if(!Array.isArray(rows)||rows.length<8)return null;
+ const last=rows[rows.length-1],prev=rows.slice(-4,-1),span=last.high-last.low;
+ const body=span>0?Math.abs(last.close-last.open)/span:0;
+ const closePos=span>0?(last.close-last.low)/span:.5;
+ function side(long){
+  const ref=long?Math.max(...prev.map(v=>v.high)):Math.min(...prev.map(v=>v.low));
+  const crossed=long?last.high>ref:last.low<ref;
+  const beyond=x=>long?x.close>ref:x.close<ref;
+  if(beyond(last)){
+   const firm=(long?last.close>last.open:last.close<last.open)&&
+    body>=.5&&(long?closePos>=.75:closePos<=.25);
+   return {kind:firm?'breakout_body':'breakout_weak',level:ref,
+    detail:firm?'Cierre fuera del rango con cuerpo y cierre cerca del extremo.':
+     'Cierre fuera del rango, pero cuerpo o posición de cierre poco convincentes.'};
+  }
+  if(crossed)return {kind:'sweep',level:ref,
+   detail:'La mecha superó el extremo de 3 velas, pero el cierre volvió al rango.'};
+  // Retesteo: una vela anterior rompe, una posterior toca y cierra del mismo lado.
+  for(let k=rows.length-2;k>=Math.max(3,rows.length-4);k--){
+   const prior=rows.slice(k-3,k),boundary=long?
+    Math.max(...prior.map(v=>v.high)):Math.min(...prior.map(v=>v.low));
+   if(!(long?rows[k].close>boundary:rows[k].close<boundary))continue;
+   const following=rows.slice(k+1);
+   if(!following.every(x=>long?x.close>boundary:x.close<boundary))continue;
+   const touched=following.some(x=>long?x.low<=boundary:x.high>=boundary);
+   if(touched)return {kind:'retest',level:boundary,
+    detail:'Tras un cierre de ruptura, otra vela tocó el nivel y cerró del mismo lado. Orden intravela desconocido.'};
+  }
+  return {kind:'none',level:ref,detail:'Sin ruptura ni retesteo verificable en velas cerradas recientes.'};
+ }
+ return {closedAt:last.ts+300000,bodyFraction:body,long:side(true),short:side(false)};
+}
 function classifyCandles(raw,minutes,now=Date.now()){
  const ms=minutes*60000;
  if(!Array.isArray(raw))return {ok:false,reason:'Sin datos'};
@@ -35,7 +69,8 @@ function classifyCandles(raw,minutes,now=Date.now()){
                    last.close<breakLow?'Ruptura inferior 3 velas':'Sin ruptura 3 velas';
  return {ok:true,direction,high:h(rows.slice(-20)),low:l(rows.slice(-20)),
   latestClose:last.close,closedAt:last.ts+ms,ageMs:age,
-  recentBreak,breakHigh,breakLow,source:'',method:'Comparación de máximos/mínimos de dos bloques de 8 velas; no es una predicción'};
+  recentBreak,breakHigh,breakLow,quality5m:minutes===5?analyzeFiveMinute(rows):null,
+  source:'',method:'Comparación de máximos/mínimos de dos bloques de 8 velas; no es una predicción'};
 }
 function buildSummary(byFrame,price,priceAt,now=Date.now()){
  const get=m=>byFrame.get(m);
@@ -146,7 +181,7 @@ function init(){
  root.document.addEventListener('visibilitychange',()=>{if(!root.document.hidden&&!ended)refresh()});
  root.addEventListener('pagehide',shutdown,{once:true});
 }
-if(typeof module==='object'&&module.exports)module.exports={classifyCandles,buildSummary};
+if(typeof module==='object'&&module.exports)module.exports={classifyCandles,buildSummary,analyzeFiveMinute};
 if(root&&root.document){
  root.BTCManualRadar={refresh,shutdown,snapshot:()=>new Map([...results].map(([k,v])=>[k,{...v}]))};
  if(root.document.readyState==='loading')root.document.addEventListener('DOMContentLoaded',init,{once:true});

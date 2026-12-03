@@ -53,12 +53,14 @@ function render(){
  const f5=frames.get(5),f15=frames.get(15),f1=frames.get(60);
  if((r?.side==='LONG'||r?.side==='SHORT')&&pxOk&&freshFrame(f5,5,n)&&
     freshFrame(f15,15,n)&&freshFrame(f1,60,n)){
-  const long=r.side==='LONG';
-  const level=Number(f5[long?'breakHigh':'breakLow']);
+  const long=r.side==='LONG',evidence=f5.quality5m?.[long?'long':'short'];
+  const level=Number(evidence?.kind==='retest'?evidence.level:f5[long?'breakHigh':'breakLow']);
   if(Number.isFinite(level)&&level>0){
    activation='US$'+level.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
    const broken=f5.recentBreak===(long?'Ruptura superior 3 velas':'Ruptura inferior 3 velas');
-   activationHint=broken?'Ruptura 5M ya observada en vela cerrada. No confirma por sí sola una entrada.':
+   activationHint=evidence?.kind==='retest'?'Retesteo de ruptura anterior observado en velas cerradas; comprobar que el nivel siga vigente.':
+    evidence?.kind==='sweep'?'Barrida sin cierre fuera del rango: NO confirma una ruptura.':
+    broken?'Ruptura 5M observada en vela cerrada; revisar la calidad y otras condiciones.':
     'Esperar cierre 5M '+(long?'por encima':'por debajo')+' de la referencia; comprobar las demás condiciones.';
   }
   const validLevels=[f1[long?'low':'high'],f15[long?'low':'high']]
@@ -72,6 +74,41 @@ function render(){
  }
  set('vsActivationLevel',activation);set('vsActivationHint',activationHint);
  set('vsInvalidationLevel',invalid);set('vsInvalidationHint',invalidHint);
+ const sideOk=(r?.status!=='DATOS INCOMPLETOS'&&(r?.side==='LONG'||r?.side==='SHORT'));
+ const quality=sideOk&&freshFrame(f5,5,n)&&pxOk?
+  root.BTCEntryQuality?.describeFiveMin(f5.quality5m,r.side):null;
+ const qualityTitle=quality?.label||'SIN EVIDENCIA VIGENTE';
+ let rrText='R/B NO CALCULABLE',rrDetail='Sin entrada, invalidación u objetivo estructural vigente.';
+ const activeBreak=['breakout_body','breakout_weak','retest'].includes(quality?.kind);
+ if(sideOk&&activeBreak&&pxOk&&freshFrame(f15,15,n)&&freshFrame(f1,60,n)){
+  const long=r.side==='LONG';
+  const stops=[f1[long?'low':'high'],f15[long?'low':'high']]
+   .filter(x=>Number.isFinite(x)&&x>0&&(long?x<px:x>px));
+  const targets=[f1[long?'high':'low'],f15[long?'high':'low']]
+   .filter(x=>Number.isFinite(x)&&x>0&&(long?x>px:x<px));
+  const rightSide=long?px>Number(f5.quality5m?.long?.level):
+   px<Number(f5.quality5m?.short?.level);
+  if(stops.length&&targets.length&&rightSide){
+   const stop=long?Math.max(...stops):Math.min(...stops);
+   const target=long?Math.min(...targets):Math.max(...targets);
+   const net=root.BTCEntryQuality?.netScenario({side:r.side,entry:px,stop,target});
+   if(net){
+    rrText=net.netReward>0?'R/B NETO HIP. '+net.rr.toFixed(2)+':1':
+     'BENEFICIO NETO HIPOTÉTICO ≤ 0';
+    rrDetail='Entrada simulada: precio actual; objetivo: '+cash(target)+
+     '; invalidación: '+cash(stop)+'. Costes SUPUESTOS: comisión 5,5 pb y '+
+     'slippage 2 pb por lado (0,15% ida/vuelta). No son precios ejecutables.';
+   }
+  }
+ }
+ set('vsQualitySummary','5M · '+qualityTitle+' · '+rrText);
+ const qStamp=quality&&Number.isFinite(f5?.closedAt)?
+  ' · Cierre '+new Date(f5.closedAt).toLocaleTimeString('es-ES',
+   {timeZone:'America/Sao_Paulo',hour:'2-digit',minute:'2-digit'})+
+  ' BRT'+(f5.source?' · '+f5.source:''):'';
+ set('vsQualityReason',(quality?.detail||
+  'Se necesitan datos 5M cerrados y precio reciente para evaluar mechas, cuerpo o retesteo.')+qStamp);
+ set('vsQualityRisk',rrDetail);
  for(const m of [240,60,15,5]){
   const f=frames.get(m),valid=freshFrame(f,m,n),node=el('vsFrame'+m);
   if(node){node.textContent=valid?dir(f.direction):'SIN DATOS';

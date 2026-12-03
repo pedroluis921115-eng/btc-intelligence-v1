@@ -12,6 +12,8 @@ tests=[
  ['node','tests/hide_advanced_oi.test.cjs'],
  ['node','tests/hide_map_shortcut.test.cjs'],
  ['node','tests/entry_context_clarity.test.cjs'],
+ ['node','tests/entry_quality_5m.test.cjs'],
+ ['node','tests/entry_quality_5m_browser.cjs'],
  ['node','tests/news_and_entry_levels.test.cjs'],
  ['node','--check','multi-oi.js'],
  ['node','--check','oi-easy.js'],

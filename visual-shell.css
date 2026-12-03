@@ -1,7 +1,7 @@
 /* V5: visual first, text only when requested. Designed for 8 GB Windows and mobile. */
 .vs-root{display:block;width:100%;margin:12px 0 26px;max-width:100%;color:#e7f2ff}
 .vs-root [hidden]{display:none!important}
-.vs-root .vs-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;position:sticky;top:90px;z-index:12;background:#081221;padding:9px 3px 12px;border-bottom:1px solid #1c334d;margin-bottom:16px}
+.vs-root .vs-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;position:sticky;top:90px;z-index:12;background:#081221;padding:9px 3px 12px;border-bottom:1px solid #1c334d;margin-bottom:16px}
 .vs-root .vs-tab{font:inherit;font-weight:800;letter-spacing:.45px;font-size:12px;border:1px solid #2a4764;border-radius:10px;background:#14243a;color:#9ebbd3;padding:14px 5px;cursor:pointer;min-width:0}
 .vs-root .vs-tab.active{background:#20537a;border-color:#58acd5;color:#f4fcff;box-shadow:0 0 0 1px #23698f}
 .vs-root .vs-tab:focus-visible,.vs-root button:focus-visible,.vs-root summary:focus-visible{outline:2px solid #64d5ed;outline-offset:2px}
@@ -40,9 +40,10 @@
 .vs-root .vs-activity-grid>div{display:grid;gap:8px;padding:16px;background:#0b1829;border:1px solid #29415a;border-radius:11px;min-width:0}
 .vs-root .vs-activity-grid small{font-size:10px;color:#91adc8}
 .vs-root .vs-activity-grid strong{font-size:18px;font-weight:830;overflow-wrap:anywhere}
-.vs-root .vs-short-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.vs-root .vs-short-actions{display:grid;grid-template-columns:1fr;gap:10px}
 .vs-root .vs-short-actions button{padding:15px 10px;cursor:pointer;border-radius:11px;background:#204764;color:#e5faff;border:1px solid #4a8eae;font-size:12px;font-weight:800}
 .vs-root .vs-short-actions button:last-child{background:#173348;border-color:#355b73}
+.vs-root .vs-short-actions button:only-child{background:#204764;border-color:#4a8eae}
 .vs-root .vs-advanced-details{margin:6px 0 8px;min-width:0;border-radius:12px;background:#0d1828;border:1px solid #27425e;padding:3px 12px}
 .vs-root .vs-advanced-details>summary{padding:17px 5px;cursor:pointer;color:#a6c2dc;font-size:12px;font-weight:800;letter-spacing:.15px}
 .vs-root .vs-advanced-details>div{padding:8px 0 16px;display:grid;gap:12px;min-width:0}

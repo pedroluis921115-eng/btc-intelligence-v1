@@ -70,7 +70,7 @@ async function audit(browser,width,height){
    intervals:!!document.getElementById('vsOiPercent15')&&!!document.getElementById('vsOiPercent60')
   }));
   assert.ok(liquidity.map>=350&&liquidity.oi&&liquidity.intervals);
-  await page.click('[data-vs-view="trade"]');
+  await page.evaluate(()=>window.BTCVisual.switchView('trade')); // Solo prueba de compatibilidad: la pestaña Operación ya no se ofrece en la UI.
   assert.ok((await page.$eval('#vsFundingTrade',x=>x.textContent)).length>0);
   assert.deepEqual(errors,[],'browser JavaScript errors');
   const metrics=await page.metrics(),cache=await page.evaluate(()=>BTCMarketCache.stats);

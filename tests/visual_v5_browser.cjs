@@ -63,7 +63,7 @@ async function viewport(browser,width,height){
   await page.evaluate(()=>{document.getElementById('vsOriginalModel').open=true});
   await page.waitForFunction(()=>document.getElementById('heat').getBoundingClientRect().height>=400,{timeout:3500});
   assert.ok(oi.width<=oi.window+2,'liquidity overflow');
-  await page.click('[data-vs-view="trade"]');
+  await page.evaluate(()=>window.BTCVisual.switchView('trade')); // Solo prueba de compatibilidad: la pestaña Operación ya no se ofrece en la UI.
   const trade=await page.evaluate(()=>({
    pane:!document.getElementById('vsPaneTrade').hidden,
    buttons:['manualRiskCalculate','manualPartialCalculate','journalSave'].every(id=>!!document.getElementById(id)),

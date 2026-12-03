@@ -131,6 +131,9 @@ function setup(){
  const previousMap=el('vsOriginalModel');
  // Retirar solo la segunda visualización del mapa: preservar DOM/modelo en diagnóstico oculto.
  if(previousMap)move(previousMap,techStore);
+ // Ocultar solo el desglose de OI por exchange; mantener sus IDs y lectores en el DOM.
+ const venueOiDetails=el('vsVenueOiDetails');
+ if(venueOiDetails)move(venueOiDetails,techStore);
  if(previousMap)previousMap.addEventListener('toggle',()=>{if(previousMap.open&&typeof draw==='function')draw()});
  for(const details of trade.querySelectorAll('details.foldable'))details.open=false;
  // No cerramos el mapa principal, ni activamos servicios adicionales.

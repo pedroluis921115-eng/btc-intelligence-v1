@@ -29,6 +29,14 @@
 .vs-root .vs-entry-quality>p{font-size:11px;line-height:1.5;margin:5px 0;color:#b9d1e0}
 .vs-root .vs-entry-quality>small{display:block;font-size:10px;color:#89a9c2;line-height:1.4;margin:8px 0 12px}
 .vs-root .vs-entry-quality[open]{border-color:#567691}
+.vs-root .vs-paper-study{border-top:1px solid #3b5770;margin:10px 0 2px;padding:2px 0 4px}
+.vs-root .vs-paper-study>summary{cursor:pointer;color:#a0e3dc;font-size:11px;font-weight:850;line-height:1.5;padding:5px 1px}
+.vs-root .vs-paper-study>p{font-size:11px;line-height:1.5;color:#b6d0df;margin:7px 0}
+.vs-root .vs-paper-groups{display:grid;gap:7px}
+.vs-root .vs-paper-group{border:1px solid #37506b;border-radius:9px;background:#122237;padding:8px;font-size:11px;line-height:1.5;min-width:0}
+.vs-root .vs-paper-group strong{color:#c3e8ed;display:block;font-size:11px}
+.vs-root .vs-paper-grid{display:grid;gap:4px;margin-top:5px;color:#b5cbdf;overflow-wrap:anywhere}
+.vs-root #vsPaperExport{background:#17314a;border:1px solid #517a94;color:#d5eef5;border-radius:7px;padding:8px 10px;font-weight:750;font-size:11px;margin-top:8px;cursor:pointer;max-width:100%}
 .vs-root .vs-entry-status{display:block;max-width:100%;width:max-content;box-sizing:border-box;margin:2px 0 8px;padding:9px 11px;border-radius:9px;border:1px solid #526579;font-size:clamp(11px,2.7vw,13px);font-weight:850;line-height:1.35;color:#ecf6ff;overflow-wrap:anywhere}
 .vs-root .vs-hero[data-stage="waiting"] .vs-entry-status{border-color:#87704b;color:#f5d39e}
 .vs-root .vs-hero[data-stage="observed"] .vs-entry-status{border-color:#4a8974;color:#b9ead7}

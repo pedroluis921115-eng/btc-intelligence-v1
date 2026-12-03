@@ -70,6 +70,7 @@ function classifyCandles(raw,minutes,now=Date.now()){
  return {ok:true,direction,high:h(rows.slice(-20)),low:l(rows.slice(-20)),
   latestClose:last.close,closedAt:last.ts+ms,ageMs:age,
   recentBreak,breakHigh,breakLow,quality5m:minutes===5?analyzeFiveMinute(rows):null,
+  bars5m:minutes===5?rows.map(v=>({ts:v.ts,open:v.open,high:v.high,low:v.low,close:v.close})):undefined,
   source:'',method:'Comparación de máximos/mínimos de dos bloques de 8 velas; no es una predicción'};
 }
 function buildSummary(byFrame,price,priceAt,now=Date.now()){

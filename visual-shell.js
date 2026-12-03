@@ -122,7 +122,7 @@ function setup(){
  // Estructura y zonas al comienzo, antes del análisis de OI.
  analysis.insertBefore(el('vsTrendPanel'),el('vsOiUnderstanding'));
  analysis.insertBefore(el('vsZonesPanel'),el('vsOiUnderstanding'));
- for(const id of ['fold-02','fold-06','fold-07','fold-08','fold-12','fold-13']){
+ for(const id of ['fold-02','fold-06','fold-07','fold-08','fold-10','fold-12','fold-13']){
   const card=advanced.querySelector('[data-fold-card="'+id+'"]');
   if(card){const details=card.querySelector('details.foldable');if(details)details.open=false;techStore.appendChild(card)}
  }

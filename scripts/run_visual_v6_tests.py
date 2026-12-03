@@ -9,6 +9,7 @@ tests=[
  ['node','tests/hide_operation_tab.test.cjs'],
  ['node','tests/hide_original_map.test.cjs'],
  ['node','tests/hide_venue_oi.test.cjs'],
+ ['node','tests/hide_advanced_oi.test.cjs'],
  ['node','--check','multi-oi.js'],
  ['node','--check','oi-easy.js'],
  ['node','tests/oi_easy_v6.test.cjs'],

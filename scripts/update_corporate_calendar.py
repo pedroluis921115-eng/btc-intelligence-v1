@@ -24,6 +24,14 @@ def get_day(date):
  if payload.get("status",{}).get("rCode",200) not in (200,0,None):
   raise ValueError("Nasdaq non-success status")
  rows=payload.get("data",{}).get("rows")
+ # Nasdaq explicitly returns a successful empty calendar on weekends.
+ # Do not reinterpret missing rows on weekdays or invalid payloads as no earnings.
+ data=payload.get("data")
+ if (date.weekday()>=5 and isinstance(data,dict) and "rows" in data
+     and data["rows"] is None and data.get("headers") is None
+     and payload.get("status",{}).get("rCode")==200
+     and payload.get("message") is None):
+  return []
  if not isinstance(rows,list):raise ValueError("Nasdaq missing rows")
  return rows
 

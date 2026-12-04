@@ -131,3 +131,26 @@
 .fund-method summary{font-size:12px;color:#a9bbd0;cursor:pointer}
 .fund-method .fund-mini{margin-top:6px}
 @media(max-width:350px){.fund-value{font-size:13px}.fund-previous{font-size:12px}.fund-venue{font-size:12px}.fund-mini,.fund-rank{font-size:10px}.fund-position-values{font-size:15px}}
+
+/* V6.8: Fear & Greed, selected concept 3. */
+.fng-hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:8px;align-items:center;background:linear-gradient(120deg,#102841,#0d1828);border:1px solid #294463;border-radius:12px;padding:10px 6px;margin-bottom:10px}
+#fngDial{display:block;width:100%;max-height:145px}
+.fng-hero-text{border-left:1px solid #35506a;padding-left:8px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.fng-hero-text strong{font-size:clamp(15px,4.5vw,22px);line-height:1.2;overflow-wrap:normal}
+.fng-mini{font-size:11px;color:#a9bcd1;line-height:1.4}
+.fng-chart{padding:10px 7px;border:1px solid #294463;border-radius:12px;background:#0c1b2c;margin-bottom:10px}
+.fng-chart h3,.fng-context h3{font-size:15px;margin:0 0 8px}
+.fng-periods{display:flex;gap:3px;margin:0 0 8px}
+.fng-periods button{flex:1;min-width:0;padding:6px 2px;font-size:11px;border:1px solid #304963;border-radius:7px;color:#b8cde3;background:#12263c;cursor:pointer}
+.fng-periods button[aria-pressed=true]{background:#176bb6;color:#fff;border-color:#479ce4}
+#fngGraph{width:100%;display:block;touch-action:pan-y}
+.fng-selected{text-align:center;color:#e3edf9;font-size:12px}
+#fngCursor{width:100%;accent-color:#42a8ef;margin:5px 0 0;height:18px}
+.fng-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;margin:8px 0}
+.fng-stats>div{display:flex;flex-direction:column;gap:4px;padding:9px 5px;background:#102238;border:1px solid #294463;border-radius:9px;min-width:0}
+.fng-stats span{font-size:11px;color:#bed0e4}
+.fng-stats strong{font-size:24px;line-height:1.1;font-variant-numeric:tabular-nums}
+.fng-stats small{font-size:10px;line-height:1.25;color:#aabed3;overflow-wrap:anywhere}
+.fng-extrema{grid-template-columns:repeat(2,minmax(0,1fr))}
+.fng-context{background:linear-gradient(135deg,#123154,#101e31);border:1px solid #2f6090;border-radius:10px;padding:10px;margin:10px 0}
+.fng-context p{font-size:12px;line-height:1.5;margin:0}

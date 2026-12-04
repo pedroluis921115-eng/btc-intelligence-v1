@@ -2015,7 +2015,7 @@ async function getHistory(){
 function tabs(){for(const b of document.querySelectorAll('[data-tf]'))b.addEventListener('click',()=>{state.tf=b.dataset.tf;document.querySelectorAll('[data-tf]').forEach(x=>x.classList.toggle('active',x===b));getCandles();getOiSeries();getAccountRatio();model();renderMarketSummary()})}function apply(){let n=Number($('threshold').value),d=Number($('distance').value);if(!Number.isFinite(n)||n<10000||!Number.isFinite(d)||d<.05||d>5){$('error').textContent='Umbral mínimo US$10.000; distancia entre 0,05% y 5%.';return}state.threshold=n;state.distance=d;state.whales=state.whales.filter(x=>x.usdt>=n);renderTrades();$('error').textContent='Configuración guardada en este dispositivo.';try{localStorage.setItem('btc-intelligence-config',JSON.stringify({threshold:n,distance:d}))}catch{}}function restore(){try{let d=JSON.parse(localStorage.getItem('btc-intelligence-config')||'{}');if(d.threshold>=10000)$('threshold').value=d.threshold;if(d.distance>=.05&&d.distance<=5)$('distance').value=d.distance}catch{}apply()}
 
 // Alternative.me is a DAILY index for crypto generally, not an hourly BTC signal.
-const FNG_URL='https://api.alternative.me/fng/?limit=2&format=json';
+const FNG_URL='https://api.alternative.me/fng/?limit=366&format=json';
 async function getOfficialFearGreed(){
  try{
   const d=await req(FNG_URL);
@@ -2023,6 +2023,7 @@ async function getOfficialFearGreed(){
   const first=d.data[0],prev=d.data[1];
   const val=Number(first.value),stamp=Number(first.timestamp)*1000,prior=prev?Number(prev.value):null;
   if(!Number.isInteger(val)||val<0||val>100||!Number.isFinite(stamp)||stamp<1500000000000||stamp>Date.now()+86400000)throw Error('Valor oficial inválido');
+  window.BTCFearVisual?.ingest(d);
   state.fngValue=val;state.fngPrev=Number.isFinite(prior)&&prior>=0&&prior<=100?prior:null;state.fngAt=stamp;
   const names={'Extreme Fear':'Miedo extremo','Fear':'Miedo','Neutral':'Neutral','Greed':'Codicia','Extreme Greed':'Codicia extrema'};
   $('fngValue').textContent=String(val)+' / 100';

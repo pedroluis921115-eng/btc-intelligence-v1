@@ -1,0 +1,17 @@
+'use strict';
+const assert=require('node:assert/strict'),m=require('../fear-visual.js'),{DAY}=m;
+const end=Date.UTC(2026,11,4),now=end+20*3600000;
+const raw=Array.from({length:366},(_,i)=>({value:String(i%101),timestamp:String((end-i*DAY)/1000),value_classification:'Fear'}));
+const rows=m.parse({data:raw},now);
+assert.equal(rows.length,366);assert.equal(rows.at(-1).v,0);
+const s=m.stats(rows,90);assert.equal(s.selected.length,90);assert.equal(s.yesterday.v,1);assert.equal(s.week.v,7);assert.equal(s.month.v,30);assert.equal(s.annualN,365);assert.equal(s.hi.v,100);assert.equal(s.lo.v,0);
+assert.equal(m.stats(rows,7).selected.length,7);
+assert.equal(m.stats(rows,365).selected.length,365);
+assert.equal(m.stats(rows.filter(x=>x.t!==end-DAY)).yesterday,null);
+assert.equal(m.parse({data:[...raw,{...raw[0],value:'50'}]},now).length,0);
+assert.equal(m.parse({data:[{...raw[0],value:'101'}]},now).length,0);
+assert.equal(m.parse({data:[{...raw[0],value:''}]},now).length,0);
+assert.equal(m.parse({data:[{...raw[0],timestamp:String((end+DAY)/1000)}]},now).length,0);
+assert.equal(m.parse({metadata:{error:'x'},data:raw},now).length,0);
+assert.match(m.context({c:'Extreme Fear'}),/No confirma un suelo/);
+console.log('FEAR_VISUAL_LOGIC_PASS 18');

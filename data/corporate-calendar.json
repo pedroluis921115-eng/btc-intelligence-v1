@@ -1,24 +1,48 @@
 {
-  "generatedAt": "2026-11-17T21:09:02Z",
+  "generatedAt": "2026-12-04T00:20:07Z",
   "source": "Nasdaq earnings dates + directly verified corporate investor releases",
-  "windowStart": "2026-11-17",
-  "windowEnd": "2026-12-01",
+  "windowStart": "2026-12-04",
+  "windowEnd": "2026-12-18",
   "scope": "Selected systemically relevant technology companies only; not an exhaustive earnings calendar",
   "events": [
     {
-      "id": "official-NVDA-2026-11-17",
-      "symbol": "NVDA",
-      "name": "NVIDIA",
-      "date": "2026-11-17",
-      "exactTime": "2026-11-17T21:20:00Z",
-      "followupTime": "2026-11-17T22:00:00Z",
+      "id": "nasdaq-AVGO-2026-12-09",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "date": "2026-12-09",
+      "exactTime": null,
       "session": "after",
-      "tier": "CRITICO",
-      "officialConfirmed": true,
-      "source": "NVIDIA Investor Relations",
-      "sourceUrl": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Sets-Conference-Call-for-Third-Quarter-Financial-Results/",
-      "verifiedOn": "2026-10-28",
-      "disclaimer": "Publicación aproximadamente 18:20 BRT; conferencia 19:00 BRT"
+      "tier": "IMPORTANTE",
+      "officialConfirmed": false,
+      "source": "Nasdaq Earnings Calendar",
+      "sourceUrl": "https://www.nasdaq.com/market-activity/earnings",
+      "verifiedOn": null
+    },
+    {
+      "id": "nasdaq-ORCL-2026-12-14",
+      "symbol": "ORCL",
+      "name": "Oracle",
+      "date": "2026-12-14",
+      "exactTime": null,
+      "session": "after",
+      "tier": "IMPORTANTE",
+      "officialConfirmed": false,
+      "source": "Nasdaq Earnings Calendar",
+      "sourceUrl": "https://www.nasdaq.com/market-activity/earnings",
+      "verifiedOn": null
+    },
+    {
+      "id": "nasdaq-MU-2026-12-17",
+      "symbol": "MU",
+      "name": "Micron",
+      "date": "2026-12-17",
+      "exactTime": null,
+      "session": "after",
+      "tier": "IMPORTANTE",
+      "officialConfirmed": false,
+      "source": "Nasdaq Earnings Calendar",
+      "sourceUrl": "https://www.nasdaq.com/market-activity/earnings",
+      "verifiedOn": null
     }
   ]
 }

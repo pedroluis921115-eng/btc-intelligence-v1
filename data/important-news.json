@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-03T20:29:36Z",
+  "updatedAt": "2026-12-04T00:07:09Z",
   "source": "Google News RSS: links to named publishers; titles only",
   "scope": "Curated current news, not exhaustive. Headlines are not signals.",
   "coverage": "normal",
   "items": [
     {
-      "id": "NVIDIA:what-we-learned-from-nvidia-ceo-jensen-huang-s-senate-testimony",
+      "id": "NVIDIA:sen-jim-banks-calls-for-tighter-chip-export-controls-after-nvidia-ceo-s-testimony",
       "category": "NVIDIA",
       "priority": 110,
-      "title": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
-      "publisher": "NPR",
-      "publishedAt": "2026-12-03T19:17:02Z",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQXzdOMkYwN2h3OWFkSWxZVnoySFZETWdXYVdPb2xqS2NsMUU2akd3bVlVSmYtRW9kcG5Vd3ViaF92aTVOMUd3ZmxvUGhfRFVpaHkxS2g2SjlOZDJJek95TzMxald4R3Rfel9wRFo4SUh3X2xLeThHSmpaWGhxV2RRVGJPWEdJYzlVTHBmLVJGX1A1VmJ2Tmc?oc=5",
+      "title": "Sen Jim Banks calls for tighter chip export controls after Nvidia CEO’s testimony",
+      "publisher": "Fox Business",
+      "publishedAt": "2026-12-03T22:06:47Z",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZRU8zeWNVX2FTeTRuTU1OM0UzVEFFVnRvMThKcDJ2aEItVHFwMlNaVFNtb1lOUm5hMzVjeTRkRFpiY3RFTk5HSjdMNUx6bDJ6aVlZRFZjemRYZ2M?oc=5",
       "why": "NVIDIA · comparecencia, chips y regulación; posible volatilidad tecnológica"
     },
     {

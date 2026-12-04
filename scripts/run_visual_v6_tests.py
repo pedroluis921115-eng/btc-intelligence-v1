@@ -16,6 +16,8 @@ tests=[
  ['node','tests/entry_quality_5m_browser.cjs'],
  ['node','tests/paper_study_logic.test.cjs'],
  ['node','tests/paper_study_browser.test.cjs'],
+ ['node','tests/cross_market_logic.test.cjs'],
+ ['node','tests/cross_market_browser.test.cjs'],
  ['node','tests/news_and_entry_levels.test.cjs'],
  ['node','--check','multi-oi.js'],
  ['node','--check','oi-easy.js'],

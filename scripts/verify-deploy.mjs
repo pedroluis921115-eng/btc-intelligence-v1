@@ -1,7 +1,7 @@
 // Verify current public GitHub Pages publication against the pushed commit.
 import assert from 'node:assert/strict';
 const base='https://pedroluis921115-eng.github.io/btc-intelligence-v1/';
-const repo='pedroluis921115-eng/btc-intelligence-v1',version='v65-paper-cross-20261203';
+const repo='pedroluis921115-eng/btc-intelligence-v1',version='v66-funding-multi-20261204';
 const expected=process.env.EXPECTED_COMMIT||'',token=process.env.GH_TOKEN||'';
 async function retrieve(url,headers={}){
  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),15000);
@@ -14,6 +14,7 @@ async function retrieve(url,headers={}){
 }
 function assertDeployed(html,js,sw,plan){
  assert.ok(html.includes('app.js?v='+version),'old HTML deployed');
+ assert.ok(html.includes('funding-multi.js?v='+version)&&html.includes('fundMultiRows'),'Funding module absent');
  assert.ok(html.includes('topSnapshot')&&html.includes('alertsPanel')&&html.includes('runtimeHealth')&&html.includes('manualRadar')&&html.includes('manualConfluencePanel')&&html.includes('manualJournalPanel')&&html.includes('vsRoot')&&html.includes('vsPaneLiquidity')&&html.includes('vsMacroEvents')&&html.includes('vsCorporateEvents')&&html.includes('vsOiJointTitle')&&html.includes('vsOiExplain15')&&html.includes('vsPaperStudy')&&html.includes('vsPaperExport')&&html.includes('vsCrossMarket')&&html.includes('vsCrossSummary')&&html.includes('vsCrossRows'),'UI incomplete');
  for(const fn of ['monitorStreams','clearBybitLive','sourceFreshness','foldClosed','recordSkipped'])
   assert.ok(js.includes(fn),'missing deployed JS '+fn);
@@ -38,9 +39,10 @@ for(let i=1,n=expected?36:1;i<=n;i++){
  try{
   await builtCurrentCommit();
   const q='?verify='+Date.now()+'-'+(expected||version).slice(0,9);
-  const [html,js,marketCache,sw,plan,radar,entryQuality,paperStudy,crossMarket,planner,decision,journal,visual,venueOi,liqVisual,insights,macro,macroCss,corp,corpCss,oiEasy,oiCss,css,visualCss,v6Css,manifest,corpFeed]=await Promise.all(['','app.js','market-cache.js','sw.js','PLAN_V2_ESTADO.md','radar.js','entry-quality.js','paper-study.js','cross-market.js','planner.js','decision-assistant.js','manual-journal.js','visual-shell.js','multi-oi.js','liquidation-visual.js','market-insights.js','macro-calendar.js','macro-calendar.css','corporate-calendar.js','corporate-calendar.css','oi-easy.js','oi-easy.css','manual-assistant.css','visual-shell.css','v6-visual.css','manifest.webmanifest','data/corporate-calendar.json']
+  const [html,js,marketCache,sw,plan,radar,entryQuality,paperStudy,crossMarket,fundingMulti,planner,decision,journal,visual,venueOi,liqVisual,insights,macro,macroCss,corp,corpCss,oiEasy,oiCss,css,visualCss,v6Css,manifest,corpFeed]=await Promise.all(['','app.js','market-cache.js','sw.js','PLAN_V2_ESTADO.md','radar.js','entry-quality.js','paper-study.js','cross-market.js','funding-multi.js','planner.js','decision-assistant.js','manual-journal.js','visual-shell.js','multi-oi.js','liquidation-visual.js','market-insights.js','macro-calendar.js','macro-calendar.css','corporate-calendar.js','corporate-calendar.css','oi-easy.js','oi-easy.css','manual-assistant.css','visual-shell.css','v6-visual.css','manifest.webmanifest','data/corporate-calendar.json']
    .map(f=>retrieve(base+f+q)));
   const result=assertDeployed(html,js,sw,plan);
+  assert.ok(fundingMulti.includes("parseCurrent")&&fundingMulti.includes("alignedRatios")&&sw.includes("./funding-multi.js")&&js.includes("BTCFundingContext"),"funding multivenue assets incomplete");
   assert.ok(marketCache.includes('create')&&sw.includes("'./market-cache.js'")&&radar.includes('classifyCandles')&&radar.includes('analyzeFiveMinute')&&entryQuality.includes('netScenario')&&paperStudy.includes('resultFor')&&paperStudy.includes('eligible')&&crossMarket.includes('compareVenues')&&crossMarket.includes('parseVenue')&&sw.includes("'./cross-market.js'")&&sw.includes("'./entry-quality.js'")&&sw.includes("'./paper-study.js'")&&planner.includes('planTrade')&&decision.includes('evaluateContext')&&journal.includes('validateRecord')&&visual.includes('switchView')&&venueOi.includes('parseResponse')&&liqVisual.includes('prepareChart')&&insights.includes('pickImportant')&&macro.includes('selectEvents')&&macroCss.includes('vs-macro')&&corp.includes('selectCompanyEvents')&&corpCss.includes('vs-corporate')&&oiEasy.includes('analyzePair')&&oiCss.includes('vs-oi-simple')&&sw.includes("'./macro-calendar.js'")&&sw.includes("'./macro-calendar.css'")&&css.includes('.manual-radar')&&visualCss.includes('.vs-root')&&v6Css.includes('.vs-map-box')&&manifest.includes('BTC Intelligence V6'),'V6 assets incomplete');
   const earnings=JSON.parse(corpFeed);
   assert.ok(Array.isArray(earnings.events)&&earnings.source.includes('Nasdaq')&&Number.isFinite(Date.parse(earnings.generatedAt)),'unavailable earnings watchlist');

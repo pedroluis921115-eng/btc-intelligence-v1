@@ -2099,6 +2099,7 @@ async function getHourlySentiment(){
     oiStart:from.v,oiEnd:to.v,ratioLong:long,funding:currFunding,oiRelevance:relevance});
   if(!result.ok)throw Error(result.reason);
   state.hourlySlot=slot;state.hourlyAt=now;state.hourlyWindowEnd=end;
+  state.fundingHourlyContext={end,pricePct:result.pricePct,oiPct:result.oiPct,direction:result.direction,oiNotable:result.oiNotable};
   $('hourlySentimentLabel').textContent=result.label;
   $('hourlySentimentLabel').className='num '+(result.disagreement?'gold':result.direction==='up'?'up':result.direction==='down'?'down':'');
   $('hourlySentimentDetail').textContent=result.detail;
@@ -2114,6 +2115,7 @@ async function getHourlySentiment(){
   }else $('hourlySentimentStamp').textContent='Última lectura '+dateTime(end)+' · no se pudo refrescar';
  }finally{state.hourlyInFlight=false;renderSourceFreshness()}
 }
+window.BTCFundingContext=()=>state.fundingHourlyContext?{...state.fundingHourlyContext}:null;
 function init(){initFolds();tabs();restore();renderTopSnapshot(Date.now(),true);$('apply').addEventListener('click',apply);connectBybit();if(binanceDepthOptIn())connectBinance();getOfficialFearGreed();getHourlySentiment();getOi();getCandles();getHistory();getOiSeries();getAccountRatio();getFunding();renderSourceFreshness();setInterval(()=>safeVisibleCall(getOiSeries),60000);setInterval(()=>safeVisibleCall(getAccountRatio),60000);setInterval(()=>safeVisibleCall(getFunding),120000);setInterval(()=>safeVisibleCall(getOfficialFearGreed),3600000);setInterval(()=>{if(!document.hidden)getHourlySentiment()},60000);setInterval(()=>safeVisibleCall(getHistory),300000);setInterval(()=>safeVisibleCall(getOi),60000);setInterval(()=>safeVisibleCall(getCandles),60000);setInterval(captureLiquidityHeat,HEAT_SAMPLE_MS);setInterval(()=>{let now=Date.now();monitorStreams(now);if(document.hidden)return;$('clock').textContent='Ahora '+time(now);refreshConnectionLabels(now);renderBook();renderExchangeComparison(now);renderWallInsights(now);checkBreakouts(now);renderBreakouts(now);evaluateAbsorption(now);renderAdvancedWhales(now);renderLiq(now);renderMarketSummary(now);renderSourceFreshness(now);renderTopSnapshot(now);renderRuntimeHealth(now);
  if(state.alertAgeMinute!==Math.floor(now/60000)){state.alertAgeMinute=Math.floor(now/60000);renderAlerts(now,true)}if(now-state.lastPriceAt>60000){$('lastTick').textContent='Precio no actualizado · última operación '+(state.lastPriceAt?time(state.lastPriceAt):'—')}renderTrades()},5000);window.addEventListener('resize',()=>{draw();drawOiSeries();drawLiquidityHeat()});document.addEventListener('visibilitychange',()=>{if(!document.hidden){
    monitorStreams();

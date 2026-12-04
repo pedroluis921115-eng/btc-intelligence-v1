@@ -9,7 +9,20 @@ const KIND_NAMES={
  retest:'Retesteo',sweep:'Barrida',none:'Sin patrón'
 };
 const $=id=>root?.document?.getElementById(id);
-function eligible(frame,context,now=Date.now()){
+const CROSS_LABELS={aligned:'3/3',partial:'2/3',conflict:'Contradiccion',weak:'No confirmado',unavailable:'Sin contraste'};
+function crossAtObservation(cross,frame,context){
+ const missing={status:'unavailable',time:null,coverage:0,support:0,against:0,breakoutSupport:0};
+ if(!cross||cross.time!==frame.closedAt||cross.side!==context.side)return missing;
+ const {status,time,coverage,support,against,breakoutSupport}=cross;
+ if(!['aligned','partial','conflict','weak'].includes(status)||
+ ![coverage,support,against,breakoutSupport].every(Number.isInteger)||
+ coverage<2||coverage>3||support<0||against<0||support+against>coverage||
+ breakoutSupport<0||breakoutSupport>support)return missing;
+ const expected=against>0?'conflict':support===3?'aligned':support===2?'partial':'weak';
+ if(status!==expected)return missing;
+ return {status,time,coverage,support,against,breakoutSupport};
+}
+function eligible(frame,context,now=Date.now(),cross=null){
  if(!frame?.ok||!context||!['LONG','SHORT'].includes(context.side)||
   context.status==='DATOS INCOMPLETOS'||context.priceFresh!==true||
   !['Bybit','Binance'].includes(frame.source))return null;
@@ -23,6 +36,7 @@ function eligible(frame,context,now=Date.now()){
   observedAt:now,triggerClosedAt:frame.closedAt,firstTs,
   referenceClose:frame.latestClose,confluence:context.ready===true,
   score:Number.isInteger(context.score)?context.score:null,
+  cross:crossAtObservation(cross,frame,context),
   entry:null,bars:[],horizons:{},status:'pending',reason:null};
 }
 function validBar(b){
@@ -93,6 +107,11 @@ function validateStored(raw){
  }
  if(raw.status==='complete'&&!horizons[12])return null;
  if(raw.status==='pending'&&horizons[12])return null;
+ // Legacy records have no contrast; preserve them, never infer past classifications.
+ if(raw.cross!==undefined){
+  const checked=crossAtObservation({...raw.cross,side:raw.side},{closedAt:raw.triggerClosedAt},{side:raw.side});
+  if(!raw.cross||Object.keys(checked).some(k=>checked[k]!==raw.cross[k]))return null;
+ }
  return {...raw,bars:raw.status==='pending'?raw.bars:[],horizons};
 }
 function load(storage){
@@ -112,6 +131,28 @@ function load(storage){
 function persist(storage,records){
  const payload=JSON.stringify({format:VERSION,assumptions:'5.5 bp fee + 2 bp slippage each side; no funding',records});
  try{storage.setItem(KEY,payload);return storage.getItem(KEY)===payload}catch{return false}
+}
+function crossSummary(records){
+ const map=new Map();
+ let captured=0,matched=0,legacy=0;
+ for(const r of records){
+  if(!r.cross){legacy++;continue}
+  captured++;
+  if(r.cross.status!=='unavailable')matched++;
+  const key=[r.pattern,r.side,r.source,r.cross.status].join('|');
+  if(!map.has(key))map.set(key,{pattern:r.pattern,side:r.side,source:r.source,status:r.cross.status,registered:0,horizons:{}});
+  const g=map.get(key);g.registered++;
+  for(const n of HORIZONS){
+   const value=r.horizons?.[n];
+   if(!value)continue;
+   const h=g.horizons[n]||{n:0,sum:0,positive:0};
+   h.n++;h.sum+=value.netPct;h.positive+=Number(value.netPct>0);g.horizons[n]=h;
+  }
+ }
+ const groups=[...map.values()].map(g=>({...g,horizons:Object.fromEntries(HORIZONS.map(n=>{
+  const h=g.horizons[n];return [n,{n:h?.n||0,meanNet:h?h.sum/h.n:null,positive:h?.positive||0}];
+ }))}));
+ return {captured,matched,legacy,groups};
 }
 function summary(records){
  const complete=records.filter(r=>r.status==='complete'),pending=records.filter(r=>r.status==='pending').length,
@@ -137,7 +178,7 @@ function summary(records){
  }
  return {total:records.length,complete:complete.length,pending,interrupted,
   h15:records.filter(r=>Boolean(r.horizons?.[3])).length,
-  h30:records.filter(r=>Boolean(r.horizons?.[6])).length,groups};
+  h30:records.filter(r=>Boolean(r.horizons?.[6])).length,groups,cross:crossSummary(records)};
 }
 let records=[],active=true,readOnly=false,warning='',storageRef=null,lastTick=0;
 function save(){
@@ -177,6 +218,24 @@ function render(){
    item.appendChild(line);body.appendChild(item);
   }
  }
+ const c=s.cross;
+ text('vsPaperCrossSummary','CONTRASTE PAPER ? '+c.matched+'/'+c.captured+' velas comparables'+(c.legacy?' ? '+c.legacy+' anteriores sin contraste':''));
+ const crossBody=$('vsPaperCrossGroups');
+ if(crossBody){
+  crossBody.replaceChildren();
+  for(const g of c.groups){
+   const row=root.document.createElement('div');row.className='vs-paper-group';
+   const title=root.document.createElement('strong');
+   title.textContent=g.side+' ? '+KIND_NAMES[g.pattern]+' ? '+g.source+' ? '+CROSS_LABELS[g.status]+' ? '+g.registered+' registrados';
+   row.appendChild(title);
+   const line=root.document.createElement('div');line.className='vs-paper-grid';
+   for(const n of HORIZONS){
+    const h=g.horizons[n],cell=root.document.createElement('span');
+    cell.textContent=n*5+'M: n='+h.n+' ? neto '+pct(h.meanNet)+' ? '+h.positive+' positivos';line.appendChild(cell);
+   }
+   row.appendChild(line);crossBody.appendChild(row);
+  }
+ }
  text('vsPaperMethod','Cada registro compara 3/6/12 velas 5M COMPLETAS posteriores a la detección (inicio en la siguiente vela íntegra). Entrada PAPER = apertura de esa primera vela; salida = cierre de la vela 3/6/12. MFE/MAE = extremos de esas velas, sin secuencia intravela ni stops ejecutados. Neto: comisión 5,5 pb + deslizamiento supuesto 2 pb por lado (0,15% ida/vuelta). Sin funding, spread adicional ni garantía de ejecución. Grupos solapados/no independientes; no concluir ventaja con muestras pequeñas (orientación: ≥30 por grupo, con validación adicional).');
 }
 function pulse(){
@@ -206,7 +265,7 @@ function pulse(){
   }
  }
  if(records.length<MAX&&frame){
-  const next=eligible(frame,context,now);
+  const next=eligible(frame,context,now,root.BTCCrossMarket?.snapshot?.());
   if(next&&!records.some(r=>r.id===next.id)){
    records.push(next);modified=true;
   }
@@ -254,7 +313,7 @@ function init(){
  root.addEventListener('pagehide',()=>stop('Sesión cerrada: seguimiento no continuo'),{once:true});
 }
 if(typeof module==='object'&&module.exports)
- module.exports={eligible,observe,interrupt,resultFor,summary,validateStored,load,persist,COST_PCT,FIVE};
+ module.exports={eligible,observe,interrupt,resultFor,summary,crossAtObservation,crossSummary,validateStored,load,persist,COST_PCT,FIVE};
 if(root?.document){
  root.BTCPaperStudy={refresh:pulse,getSummary:()=>summary(records),getRecords:()=>records.map(x=>({...x}))};
  if(root.document.readyState==='loading')root.document.addEventListener('DOMContentLoaded',init,{once:true});

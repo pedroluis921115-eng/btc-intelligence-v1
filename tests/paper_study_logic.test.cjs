@@ -1,6 +1,6 @@
 'use strict';
 const assert=require('node:assert/strict');
-const {eligible,observe,interrupt,resultFor,summary,validateStored,load,persist,COST_PCT,FIVE}=require('../paper-study.js');
+const {eligible,observe,interrupt,resultFor,summary,validateStored,load,persist,COST_PCT,FIVE,crossAtObservation,crossSummary}=require('../paper-study.js');
 const now=Date.UTC(2026,11,3,21,6,30),close=Date.UTC(2026,11,3,21,5,0);
 const frame={ok:true,source:'Bybit',closedAt:close,latestClose:100,quality5m:{
  long:{kind:'breakout_body',level:99},short:{kind:'sweep',level:101}
@@ -92,5 +92,26 @@ test('completed 15m outcomes survive later interruption; 60m stays censored',()=
  assert.equal(s.groups[0].horizons[3].n,1);
  assert.equal(s.groups[0].horizons[6].n,0);
  assert.equal(s.groups[0].horizons[12].n,0);
+});
+test('contrast freezes same closed candle, side and count; no stale or later classification',()=>{
+ const cross={status:'aligned',side:'LONG',time:close,coverage:3,support:3,against:0,breakoutSupport:2};
+ const r=eligible(frame,ctx,now,cross);
+ assert.equal(r.cross.status,'aligned');
+ assert.equal(validateStored(r).cross.status,'aligned');
+ assert.equal(eligible(frame,ctx,now,{...cross,time:close-FIVE}).cross.status,'unavailable');
+ assert.equal(eligible(frame,ctx,now,{...cross,time:close+FIVE}).cross.status,'unavailable');
+ assert.equal(eligible(frame,ctx,now,{...cross,side:'SHORT'}).cross.status,'unavailable');
+ assert.equal(eligible(frame,ctx,now,{...cross,support:2}).cross.status,'unavailable');
+ assert.equal(eligible(frame,ctx,now).cross.status,'unavailable');
+ assert.equal(validateStored(eligible(frame,ctx,now)).cross.status,'unavailable');
+ const legacy={...r};delete legacy.cross;
+ assert.ok(validateStored(legacy));
+ assert.equal(crossSummary([r,legacy]).legacy,1);
+ assert.equal(crossSummary([r,legacy]).matched,1);
+ const done=observe(r,Array.from({length:3},(_,i)=>bar(r.firstTs+i*FIVE,i)),'Bybit',r.firstTs+3*FIVE+1);
+ assert.equal(done.cross.status,'aligned');
+ const g=crossSummary([done]).groups[0];
+ assert.equal(g.horizons[3].n,1);assert.equal(g.horizons[3].meanNet,done.horizons[3].netPct);
+ assert.equal(g.horizons[6].n,0);
 });
 console.log('PAPER_STUDY_LOGIC_FULL_PASS',checks);

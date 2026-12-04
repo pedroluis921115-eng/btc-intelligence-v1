@@ -101,7 +101,7 @@ function compareVenues(venues,side,now=Date.now()){
   'Coincidencia direccional 5M: '+support+'/3 mercados; '+against+
   ' contrarios; '+breakoutSupport+' cierres con ruptura de 3 velas del lado '+expected+
   '. No demuestra una entrada rentable.';
- return {status,label,detail,time:at+FIVE,coverage,support,against,breakoutSupport,sources};
+ return {status,label,detail,side:expected,time:at+FIVE,coverage,support,against,breakoutSupport,sources};
 }
 const results=new Map(),controllers=new Set();
 let active=true,running=false,lastAttempt=0;

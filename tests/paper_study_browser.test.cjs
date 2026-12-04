@@ -37,6 +37,8 @@ const server=http.createServer((req,res)=>{
       const originalRadar=window.BTCManualRadar.snapshot,originalConfluence=window.BTCConfluence.snapshot;
       window.BTCManualRadar.snapshot=()=>new Map([[5,frame]]);
       window.BTCConfluence.snapshot=()=>sideState;
+      const originalCross=window.BTCCrossMarket.snapshot;
+      window.BTCCrossMarket.snapshot=()=>({status:'aligned',side:'LONG',time:close,coverage:3,support:3,against:0,breakoutSupport:2});
       try{
        window.BTCPaperStudy.refresh();
        const initial=window.BTCPaperStudy.getSummary();
@@ -56,6 +58,7 @@ const server=http.createServer((req,res)=>{
         window.BTCPaperStudy.refresh();
        }
        const final=window.BTCPaperStudy.getSummary(),record=window.BTCPaperStudy.getRecords()[0];
+       if(record.cross?.status!=='aligned'||final.cross?.matched!==1)throw Error('Cross snapshot not frozen');
        return {initial,final,recordStatus:record?.status,
         results:record?.horizons,
         title:document.getElementById('vsPaperSummary').textContent,
@@ -74,7 +77,7 @@ const server=http.createServer((req,res)=>{
         }
        };
       }finally{Date.now=originalDate;
-       window.BTCManualRadar.snapshot=originalRadar;window.BTCConfluence.snapshot=originalConfluence}
+       window.BTCManualRadar.snapshot=originalRadar;window.BTCConfluence.snapshot=originalConfluence;window.BTCCrossMarket.snapshot=originalCross}
     });
     assert.equal(experiment.initial.total,1);
     assert.equal(experiment.final.total,1);
@@ -104,6 +107,7 @@ const server=http.createServer((req,res)=>{
     await page.waitForFunction(()=>!!window.BTCPaperStudy?.getSummary,{timeout:8000});
     const restored=await page.evaluate(()=>window.BTCPaperStudy.getSummary());
     assert.equal(restored.complete,1);assert.equal(restored.interrupted,0);
+    assert.equal(restored.cross.matched,1);assert.equal(restored.cross.groups[0].horizons[12].n,1);
     assert.deepEqual(errors,[]);
     console.log('PAPER_STUDY_BROWSER_PASS',width,JSON.stringify({record:experiment.recordStatus,complete:restored.complete,rows:experiment.rows,visible,errors}));
    }finally{await page.close()}

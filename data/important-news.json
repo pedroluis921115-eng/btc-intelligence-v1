@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T00:07:09Z",
+  "updatedAt": "2026-12-04T10:25:37Z",
   "source": "Google News RSS: links to named publishers; titles only",
   "scope": "Curated current news, not exhaustive. Headlines are not signals.",
   "coverage": "normal",
@@ -25,14 +25,14 @@
       "why": "ISM servicios de EE. UU. · expectativas sobre actividad y tipos de interés"
     },
     {
-      "id": "MACRO:us-labor-market-resilient-as-weekly-jobless-claims-drop-to-57-1-2-year-low",
+      "id": "MACRO:dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow",
       "category": "MACRO",
-      "priority": 82,
-      "title": "US labor market resilient as weekly jobless claims drop to 57-1/2-year low",
+      "priority": 90,
+      "title": "Dollar heads for sixth weekly gain as bets on Fed tightening grow",
       "publisher": "Reuters",
-      "publishedAt": "2026-12-03T19:15:00Z",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNFBXQlJUeDhRUnViVjZPbUVENnhJZHljNmR6SnI0Z0VsTkg5TE4tQWU1dzhmUDFyREpob2pVblBnQnQtdFVFRWxkUGpQdlFIdG94eDhuTkVSOXhBZ2czTUFmRU51RGVydWsxX1dTNVRfZHFvQlVjZ09jZjZjbVJpSU04emU5LTYzOFJUenh3?oc=5",
-      "why": "Empleo de EE. UU. · contexto macro para BTC y oro"
+      "publishedAt": "2026-12-04T07:06:00Z",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMl91X3NXYy1fdUJPQllpcmVoOEJQUjJad2paX1ktMDNNSDFGeGVhcmxPTjJGSVFqb1Z6OEY3bkJRS3p5UlZJWG11V0lvdEdxX2NjOUNxYmFtNmdSN3ZLRFZrR1VhbS1LbHZYU2dEUFVHNVFuWG5QbXp3QVQ3RXR6dE9qcWFLR2pISzZ3RFBjRlJIUGVKazZ1WkRWNWEwQS14VmE4SkZENA?oc=5",
+      "why": "Política monetaria · posible volatilidad en BTC y oro"
     }
   ]
 }

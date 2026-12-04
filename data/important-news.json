@@ -1,38 +1,38 @@
 {
-  "updatedAt": "2026-12-04T10:25:37Z",
+  "updatedAt": "2026-12-04T19:24:53Z",
   "source": "Google News RSS: links to named publishers; titles only",
   "scope": "Curated current news, not exhaustive. Headlines are not signals.",
   "coverage": "normal",
   "items": [
     {
-      "id": "NVIDIA:sen-jim-banks-calls-for-tighter-chip-export-controls-after-nvidia-ceo-s-testimony",
+      "id": "NVIDIA:trump-defends-jensen-huang-day-after-nvidia-ceo-s-grilling-in-congress",
       "category": "NVIDIA",
       "priority": 110,
-      "title": "Sen Jim Banks calls for tighter chip export controls after Nvidia CEO’s testimony",
-      "publisher": "Fox Business",
-      "publishedAt": "2026-12-03T22:06:47Z",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZRU8zeWNVX2FTeTRuTU1OM0UzVEFFVnRvMThKcDJ2aEItVHFwMlNaVFNtb1lOUm5hMzVjeTRkRFpiY3RFTk5HSjdMNUx6bDJ6aVlZRFZjemRYZ2M?oc=5",
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "publisher": "BBC",
+      "publishedAt": "2026-12-04T16:09:39Z",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LZm1tS3kxeVZfdDdHWlJRWXVNNC05aW1oQWRHcXpIR2pDTWpDYU1IOGhOR0tXMXpkdkNkSldhZXUxTkVXVUdxaDAySzU1N0R5cE94S2JzQnVDX1U?oc=5",
       "why": "NVIDIA · comparecencia, chips y regulación; posible volatilidad tecnológica"
     },
     {
-      "id": "MACRO:us-services-sector-activity-rises-in-november-as-orders-jump-to-near-five-year-high",
-      "category": "MACRO",
-      "priority": 105,
-      "title": "US services sector activity rises in November as orders jump to near five-year high",
-      "publisher": "Reuters",
-      "publishedAt": "2026-12-03T15:12:33Z",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS215LTc5Vmg2YW5lSnBSdjJQUTRxaTV2ZjA3VnJiRmhVc3JIaFFrdnlEZWEtNUpQLUJiM2o2MDM0ZWhITGVud1M5Yi01eU9DME5MWTlVS21pYlVLZW0yRnNPbDhVRVNERHo2RUpxZkxKbklRMXJIZUw4VjFMQlJKUjBIclc4XzEwcndXeWM3V3A4U0F2bkluTzVqVk9PUS1hRGhfbWQzZ3F6WVlOMHB6YzJ4eXNLbVExNlNJ?oc=5",
-      "why": "ISM servicios de EE. UU. · expectativas sobre actividad y tipos de interés"
-    },
-    {
-      "id": "MACRO:dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow",
+      "id": "MACRO:fed-rate-hike-seen-next-week-with-two-on-tap-in-2027",
       "category": "MACRO",
       "priority": 90,
-      "title": "Dollar heads for sixth weekly gain as bets on Fed tightening grow",
+      "title": "Fed rate hike seen next week, with two on tap in 2027",
       "publisher": "Reuters",
-      "publishedAt": "2026-12-04T07:06:00Z",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMl91X3NXYy1fdUJPQllpcmVoOEJQUjJad2paX1ktMDNNSDFGeGVhcmxPTjJGSVFqb1Z6OEY3bkJRS3p5UlZJWG11V0lvdEdxX2NjOUNxYmFtNmdSN3ZLRFZrR1VhbS1LbHZYU2dEUFVHNVFuWG5QbXp3QVQ3RXR6dE9qcWFLR2pISzZ3RFBjRlJIUGVKazZ1WkRWNWEwQS14VmE4SkZENA?oc=5",
+      "publishedAt": "2026-12-04T18:46:33Z",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmR0bU1XcFhZTEdVbG1mMU9JSlJieDRSR3VHVUs5X2tQYXNBM2JXS0FLdk5mVDBpRklrRnFpcVFUcDdQY1lwMEo0WGpyeGZiSmFpZWkxd2JKM084QUdnd3gzUnVoNWFoVE1Xdjd1MTJIR2tHcUUtNlFsQlUyYlVUWktOY25BRTNDNHc?oc=5",
       "why": "Política monetaria · posible volatilidad en BTC y oro"
+    },
+    {
+      "id": "MACRO:november-jobs-report-live-updates-u-s-hiring-stalled-as-labor-market-lost-steam",
+      "category": "MACRO",
+      "priority": 82,
+      "title": "November Jobs Report Live Updates: U.S. Hiring Stalled as Labor Market Lost Steam",
+      "publisher": "The New York Times",
+      "publishedAt": "2026-12-04T17:39:27Z",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9QdS02a01Uamk4bGs0dUxPSGxlQUNCd2Y0a0JrVVlwQU5ZWDk1dWJWN1ZZZ1J5NEl1NlVsV082dHdYN25VdlJIazNCNUNYT2hPTnJDclBjRzRDYnozZUpkemVsYjQ0Nnhxcl92a1d3MVNockEzbmc4?oc=5",
+      "why": "Empleo de EE. UU. · contexto macro para BTC y oro"
     }
   ]
 }

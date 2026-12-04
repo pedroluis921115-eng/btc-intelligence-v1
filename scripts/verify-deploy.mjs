@@ -1,7 +1,7 @@
 // Verify current public GitHub Pages publication against the pushed commit.
 import assert from 'node:assert/strict';
 const base='https://pedroluis921115-eng.github.io/btc-intelligence-v1/';
-const repo='pedroluis921115-eng/btc-intelligence-v1',version='v66-funding-multi-20261204';
+const repo='pedroluis921115-eng/btc-intelligence-v1',version='v67-funding-visual-20261204';
 const expected=process.env.EXPECTED_COMMIT||'',token=process.env.GH_TOKEN||'';
 async function retrieve(url,headers={}){
  const controller=new AbortController(),timer=setTimeout(()=>controller.abort(),15000);
@@ -43,6 +43,7 @@ for(let i=1,n=expected?36:1;i<=n;i++){
    .map(f=>retrieve(base+f+q)));
   const result=assertDeployed(html,js,sw,plan);
   assert.ok(fundingMulti.includes("parseCurrent")&&fundingMulti.includes("alignedRatios")&&sw.includes("./funding-multi.js")&&js.includes("BTCFundingContext"),"funding multivenue assets incomplete");
+  assert.ok(fundingMulti.includes("fund-compare-grid")&&v6Css.includes(".fund-position-bar")&&html.includes("fundLegacyInternal"),"unified funding visual assets incomplete");
   assert.ok(marketCache.includes('create')&&sw.includes("'./market-cache.js'")&&radar.includes('classifyCandles')&&radar.includes('analyzeFiveMinute')&&entryQuality.includes('netScenario')&&paperStudy.includes('resultFor')&&paperStudy.includes('eligible')&&crossMarket.includes('compareVenues')&&crossMarket.includes('parseVenue')&&sw.includes("'./cross-market.js'")&&sw.includes("'./entry-quality.js'")&&sw.includes("'./paper-study.js'")&&planner.includes('planTrade')&&decision.includes('evaluateContext')&&journal.includes('validateRecord')&&visual.includes('switchView')&&venueOi.includes('parseResponse')&&liqVisual.includes('prepareChart')&&insights.includes('pickImportant')&&macro.includes('selectEvents')&&macroCss.includes('vs-macro')&&corp.includes('selectCompanyEvents')&&corpCss.includes('vs-corporate')&&oiEasy.includes('analyzePair')&&oiCss.includes('vs-oi-simple')&&sw.includes("'./macro-calendar.js'")&&sw.includes("'./macro-calendar.css'")&&css.includes('.manual-radar')&&visualCss.includes('.vs-root')&&v6Css.includes('.vs-map-box')&&manifest.includes('BTC Intelligence V6'),'V6 assets incomplete');
   const earnings=JSON.parse(corpFeed);
   assert.ok(Array.isArray(earnings.events)&&earnings.source.includes('Nasdaq')&&Number.isFinite(Date.parse(earnings.generatedAt)),'unavailable earnings watchlist');

@@ -19,8 +19,19 @@ const server=http.createServer((req,res)=>{
    await page.evaluate(()=>{window.BTCVisual.switchView('liquidity');document.getElementById('fundMultiRows').closest('details').open=true;window.BTCFundingMulti.refresh(true)});
    await page.waitForFunction(()=>/3\/3 funding vigentes/.test(document.getElementById('fundMultiStamp').textContent),{timeout:25000});
    const view=await page.evaluate(()=>({summary:document.getElementById('fundMultiHeadline').textContent,rows:document.getElementById('fundMultiRows').textContent,stamp:document.getElementById('fundMultiStamp').textContent,visible:document.getElementById('fundMultiRows').getBoundingClientRect().height>0,overflow:document.documentElement.scrollWidth-innerWidth}));
-   assert.ok(view.visible&&view.overflow<=2);assert.match(view.rows,/Bybit/);assert.match(view.rows,/Binance/);assert.match(view.rows,/OKX/);assert.match(view.rows,/Ultimo pago/);assert.match(view.rows,/Cuentas 1H: LONG/);
-   assert.deepEqual(errors,[]);
+   assert.ok(view.visible&&view.overflow<=2);assert.match(view.rows,/Bybit/);assert.match(view.rows,/Binance/);assert.match(view.rows,/OKX/);assert.match(view.rows,/Ultimo pago/);assert.match(view.rows,/Cuentas LONG \/ SHORT/);
+   const visual=await page.evaluate(()=>({
+ cols:document.querySelectorAll('.fund-compare-col').length,
+ ratios:document.querySelectorAll('.fund-position-row').length,
+ bars:document.querySelectorAll('.fund-bar-long').length,
+ legacy:document.getElementById('fundLegacyInternal').getBoundingClientRect().height,
+ originalIds:!!document.getElementById('fundingCurrent')&&!!document.getElementById('accountLong'),
+ collisions:[...document.querySelectorAll('.fund-value,.fund-previous,.fund-position-values>div')].some(e=>e.scrollWidth>e.clientWidth+2),
+ color:getComputedStyle(document.querySelector('.fund-long')).color,
+ red:getComputedStyle(document.querySelector('.fund-short')).color
+}));
+assert.equal(visual.cols,3);assert.equal(visual.ratios,2);assert.equal(visual.bars,2);assert.equal(visual.legacy,0);assert.ok(visual.originalIds);assert.equal(visual.collisions,false);assert.notEqual(visual.color,visual.red);
+assert.deepEqual(errors,[]);
    console.log('FUNDING_MULTI_LIVE_BROWSER_PASS',width,JSON.stringify(view));
   }finally{await page.close()}
  }

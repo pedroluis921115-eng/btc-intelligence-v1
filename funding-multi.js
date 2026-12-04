@@ -90,18 +90,52 @@ function render(){
  set('fundMultiHeadline',s.funding+' | '+s.position);
  set('fundMultiRisk',s.risk);
  set('fundMultiContext',s.ctx?'1H cerrada Bybit: precio '+s.ctx.pricePct.toFixed(2)+'% | OI '+s.ctx.oiPct.toFixed(2)+'% | '+tm(s.ctx.end)+' BRT':'Contexto precio/OI 1H no alineado o pendiente.');
- const body=$('fundMultiRows');body.replaceChildren();
- for(const name of Object.keys(cfg)){
+ const body=$('fundMultiRows');const methodOpen=Boolean(body.querySelector('.fund-method')?.open);body.replaceChildren();
+ const doc=root.document;
+ const make=(tag,cls,txt)=>{const e=doc.createElement(tag);if(cls)e.className=cls;if(txt!==undefined)e.textContent=txt;return e};
+ const cell=(parent,cls,txt)=>{const e=make('div',cls,txt);parent.appendChild(e);return e};
+ const clock=t=>new Date(t).toLocaleTimeString('es-ES',{timeZone:'America/Sao_Paulo',hour:'2-digit',minute:'2-digit'});
+ const venues=Object.keys(cfg).map(name=>{
   const row=fresh[name],f=row?.current&&row.current.next>now&&now-row.current.sourceAt<=TTL?row.current:null;
-  const item=root.document.createElement('div');item.className='vs-paper-group';
-  const add=(tag,val)=>{const el=root.document.createElement(tag);el.textContent=val;item.appendChild(el)};
-  add('strong',name);
-  add('div',f?(name==='Binance'?'Tasa publicada: ':'Proximo pago indicativo: ')+pct(f.r)+' | '+(f.hours?f.hours+'h':'intervalo no verificado')+' | '+tm(f.next)+' BRT':'Funding no disponible / no vigente');
-  if(f){add('div',f.label+' (n='+f.n+' pagos del mismo intervalo; magnitud absoluta)');if(f.last)add('div','Ultimo pago: '+pct(f.last.r)+' | '+tm(f.last.t)+' BRT')}
-  const ratio=row?.ratio?.find(x=>x.t===Math.floor(now/H)*H);
-  add('div',name==='OKX'?'Cuentas: no disponible desde navegador (CORS)':ratio?'Cuentas 1H: LONG '+(ratio.long*100).toFixed(1)+'% | SHORT '+(ratio.short*100).toFixed(1)+'% | '+tm(ratio.t)+' BRT':'Cuentas 1H: sin muestra vigente alineada');
-  body.appendChild(item);
+  return {name,f,ratio:row?.ratio?.find(x=>x.t===Math.floor(now/H)*H)};
+ });
+ const grid=make('div','fund-compare-grid');
+ for(const {name,f} of venues){
+  const col=make('div','fund-compare-col');
+  cell(col,'fund-venue',name);
+  cell(col,'fund-mini','Tasa actual');
+  cell(col,'fund-value',f?pct(f.r):'--');
+  cell(col,'fund-mini',f?(f.hours?f.hours+'h | ':'')+clock(f.next)+' BRT':'Sin dato vigente');
+  cell(col,'fund-rank '+(f?.rank>=.9?'fund-rank-high':''),!f?'--':f.rank===null?'Sin historial':f.rank>=.9?'Alta relativa':'No extrema');
+  cell(col,'fund-mini fund-last-label','Ultimo pago');
+  cell(col,'fund-previous',f?.last?pct(f.last.r):'--');
+  cell(col,'fund-mini',f?.last?clock(f.last.t)+' BRT':'--');
+  grid.appendChild(col);
  }
+ body.appendChild(grid);
+ body.appendChild(make('h3','fund-positions-title','Cuentas LONG / SHORT'));
+ for(const {name,ratio} of venues.filter(v=>v.name!=='OKX')){
+  const line=make('div','fund-position-row');
+  cell(line,'fund-venue',name);
+  const values=cell(line,'fund-position-values');
+  cell(values,'fund-long','LONG '+(ratio?(ratio.long*100).toFixed(1)+'%':'--'));
+  cell(values,'fund-short','SHORT '+(ratio?(ratio.short*100).toFixed(1)+'%':'--'));
+  const bar=cell(line,'fund-position-bar');
+  if(ratio){
+   const l=cell(bar,'fund-bar-long');l.style.width=(ratio.long/(ratio.long+ratio.short)*100)+'%';
+   const r=cell(bar,'fund-bar-short');r.style.width=(ratio.short/(ratio.long+ratio.short)*100)+'%';
+  }
+  body.appendChild(line);
+ }
+ cell(body,'fund-mini fund-ratio-stamp','Muestras 1H | '+tm(Math.floor(now/H)*H)+' BRT | OKX: sin ratio accesible');
+ const more=make('details','fund-method');
+ more.appendChild(make('summary','','Detalles y metodologia'));
+ for(const {name,f} of venues){
+  cell(more,'fund-mini',name+': '+(!f?'Sin dato vigente':f.label+' (n='+f.n+' pagos comparables). '+(name==='Binance'?'Tasa publicada. ':'Tasa indicativa. ')+'Proximo pago '+tm(f.next)+' BRT.'+(f.last?' Ultimo pago '+tm(f.last.t)+' BRT.':'')));
+ }
+ cell(more,'fund-mini','Cuentas: porcentaje de cuentas, no capital. No se suman ni promedian fuentes. OKX: ratio no accesible desde navegador. Alta relativa: supera al menos 90% de magnitudes de pagos del mismo intervalo (minimo 12). Funding positivo: LONG paga a SHORT; negativo: al reves. No predice la direccion.');
+ more.open=methodOpen;
+ body.appendChild(more);
  set('fundMultiStamp',last?'Consulta '+tm(last)+' BRT | '+s.coverage+'/3 funding vigentes':'Abre esta seccion para consultar las fuentes.');
 }
 async function get(url){

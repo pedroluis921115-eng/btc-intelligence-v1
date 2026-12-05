@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T19:24:53Z",
+  "updatedAt": "2026-12-05T02:01:55Z",
   "source": "Google News RSS: links to named publishers; titles only",
   "scope": "Curated current news, not exhaustive. Headlines are not signals.",
   "coverage": "normal",
@@ -10,7 +10,7 @@
       "priority": 110,
       "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
       "publisher": "BBC",
-      "publishedAt": "2026-12-04T16:09:39Z",
+      "publishedAt": "2026-12-04T21:13:36Z",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LZm1tS3kxeVZfdDdHWlJRWXVNNC05aW1oQWRHcXpIR2pDTWpDYU1IOGhOR0tXMXpkdkNkSldhZXUxTkVXVUdxaDAySzU1N0R5cE94S2JzQnVDX1U?oc=5",
       "why": "NVIDIA · comparecencia, chips y regulación; posible volatilidad tecnológica"
     },
@@ -20,18 +20,18 @@
       "priority": 90,
       "title": "Fed rate hike seen next week, with two on tap in 2027",
       "publisher": "Reuters",
-      "publishedAt": "2026-12-04T18:46:33Z",
+      "publishedAt": "2026-12-04T22:55:51Z",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmR0bU1XcFhZTEdVbG1mMU9JSlJieDRSR3VHVUs5X2tQYXNBM2JXS0FLdk5mVDBpRklrRnFpcVFUcDdQY1lwMEo0WGpyeGZiSmFpZWkxd2JKM084QUdnd3gzUnVoNWFoVE1Xdjd1MTJIR2tHcUUtNlFsQlUyYlVUWktOY25BRTNDNHc?oc=5",
       "why": "Política monetaria · posible volatilidad en BTC y oro"
     },
     {
-      "id": "MACRO:november-jobs-report-live-updates-u-s-hiring-stalled-as-labor-market-lost-steam",
+      "id": "MACRO:here-s-what-the-november-jobs-report-says-about-the-us-labor-market",
       "category": "MACRO",
       "priority": 82,
-      "title": "November Jobs Report Live Updates: U.S. Hiring Stalled as Labor Market Lost Steam",
-      "publisher": "The New York Times",
-      "publishedAt": "2026-12-04T17:39:27Z",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9QdS02a01Uamk4bGs0dUxPSGxlQUNCd2Y0a0JrVVlwQU5ZWDk1dWJWN1ZZZ1J5NEl1NlVsV082dHdYN25VdlJIazNCNUNYT2hPTnJDclBjRzRDYnozZUpkemVsYjQ0Nnhxcl92a1d3MVNockEzbmc4?oc=5",
+      "title": "Here’s What the November Jobs Report Says About the US Labor Market",
+      "publisher": "Investopedia",
+      "publishedAt": "2026-12-04T14:19:30Z",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVXEwcGsxSkNidHdvT19RVTBvZTU2RXJaeDU1T29qOGpEd2VZcVhTODVSWDFWMGpJcUthVzVVdlZpV1Z5NGptRFJYRGNldlNGaU56NmRjUFV6RWwyX2FMamlYaVlMSUo1SkpNVnpndkVrYkhIUkVMdlEybDZ2RFYtN2oxMVRJNmZoVGVSODZoVGNoM3dyTVl4cGFaLXFpdUhuTXlHXzdESVU?oc=5",
       "why": "Empleo de EE. UU. · contexto macro para BTC y oro"
     }
   ]

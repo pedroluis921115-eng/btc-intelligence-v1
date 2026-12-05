@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T02:01:55Z",
+  "updatedAt": "2026-12-05T10:32:32Z",
   "source": "Google News RSS: links to named publishers; titles only",
   "scope": "Curated current news, not exhaustive. Headlines are not signals.",
   "coverage": "normal",
@@ -10,18 +10,18 @@
       "priority": 110,
       "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
       "publisher": "BBC",
-      "publishedAt": "2026-12-04T21:13:36Z",
+      "publishedAt": "2026-12-05T02:34:15Z",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LZm1tS3kxeVZfdDdHWlJRWXVNNC05aW1oQWRHcXpIR2pDTWpDYU1IOGhOR0tXMXpkdkNkSldhZXUxTkVXVUdxaDAySzU1N0R5cE94S2JzQnVDX1U?oc=5",
       "why": "NVIDIA · comparecencia, chips y regulación; posible volatilidad tecnológica"
     },
     {
-      "id": "MACRO:fed-rate-hike-seen-next-week-with-two-on-tap-in-2027",
+      "id": "MACRO:slower-jobs-growth-won-t-thwart-fed-s-rate-plans",
       "category": "MACRO",
       "priority": 90,
-      "title": "Fed rate hike seen next week, with two on tap in 2027",
-      "publisher": "Reuters",
-      "publishedAt": "2026-12-04T22:55:51Z",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbmR0bU1XcFhZTEdVbG1mMU9JSlJieDRSR3VHVUs5X2tQYXNBM2JXS0FLdk5mVDBpRklrRnFpcVFUcDdQY1lwMEo0WGpyeGZiSmFpZWkxd2JKM084QUdnd3gzUnVoNWFoVE1Xdjd1MTJIR2tHcUUtNlFsQlUyYlVUWktOY25BRTNDNHc?oc=5",
+      "title": "Slower jobs growth won't thwart Fed's rate plans",
+      "publisher": "Axios",
+      "publishedAt": "2026-12-04T23:15:41Z",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Pb3RET1B6eEFWcHdENFh2YU1RVHRYWVdtT2RiYmNNbnZXcnpEaTNmVVkwb1h2WmpnRFVPNkd0d3JZTHV5MlFBYmtGUW1uUXA1TE9FTEluakJYeGJGMUR0ZGxmNWZMcVR5a0Flb2VwLU5sNmVKWW9paDRGSkhNQQ?oc=5",
       "why": "Política monetaria · posible volatilidad en BTC y oro"
     },
     {

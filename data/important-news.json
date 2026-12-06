@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T18:55:05Z",
+  "updatedAt": "2026-12-06T00:54:43Z",
   "source": "Google News RSS: links to named publishers; titles only",
   "scope": "Curated current news, not exhaustive. Headlines are not signals.",
   "coverage": "normal",
@@ -20,19 +20,9 @@
       "priority": 90,
       "title": "Slower jobs growth won't thwart Fed's rate plans",
       "publisher": "Axios",
-      "publishedAt": "2026-12-05T08:06:39Z",
+      "publishedAt": "2026-12-05T14:52:18Z",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Pb3RET1B6eEFWcHdENFh2YU1RVHRYWVdtT2RiYmNNbnZXcnpEaTNmVVkwb1h2WmpnRFVPNkd0d3JZTHV5MlFBYmtGUW1uUXA1TE9FTEluakJYeGJGMUR0ZGxmNWZMcVR5a0Flb2VwLU5sNmVKWW9paDRGSkhNQQ?oc=5",
       "why": "Política monetaria · posible volatilidad en BTC y oro"
-    },
-    {
-      "id": "MACRO:november-jobs-report-live-updates-u-s-hiring-stalled-as-labor-market-lost-steam",
-      "category": "MACRO",
-      "priority": 82,
-      "title": "November Jobs Report Live Updates: U.S. Hiring Stalled as Labor Market Lost Steam",
-      "publisher": "The New York Times",
-      "publishedAt": "2026-12-04T21:05:12Z",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9QdS02a01Uamk4bGs0dUxPSGxlQUNCd2Y0a0JrVVlwQU5ZWDk1dWJWN1ZZZ1J5NEl1NlVsV082dHdYN25VdlJIazNCNUNYT2hPTnJDclBjRzRDYnozZUpkemVsYjQ0Nnhxcl92a1d3MVNockEzbmc4?oc=5",
-      "why": "Empleo de EE. UU. · contexto macro para BTC y oro"
     }
   ]
 }

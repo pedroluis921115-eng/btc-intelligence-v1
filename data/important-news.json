@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T00:54:43Z",
+  "updatedAt": "2026-12-06T08:45:43Z",
   "source": "Google News RSS: links to named publishers; titles only",
   "scope": "Curated current news, not exhaustive. Headlines are not signals.",
   "coverage": "normal",
@@ -13,16 +13,6 @@
       "publishedAt": "2026-12-05T13:50:37Z",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQzVPV2JQSlI5MHI1Skh1dUxHekR1Vmd1Qm9IN3RmUDljRjlGVDJMejBHd1ZWa09zaXEzNWk3QnFXOVB5aG1YR1NCcG1zeUZRczBwYmR5VVdvR1c1SXVjOEtqckJlNTJ1QzJxeEZsZlN5bW9JaE1uaU1GQ3lnMkRBRlNQaGRodUtfeVVRS2xWVmlFTzZWeldMa09OcTFTWkZDdWdPX1lDMkJ1MkFh0gGsAUFVX3lxTE9DNU9XYlBKUjkwcjVKSHV1TEd6RHVWZ3VCb0g3dGZQOWNGOUZUMkx6MEd3VlZrT3NpcTM1aTdCcVc5UHlobVhHU0JwbXN5RlFzMHBiZHlVV29HVzVJdWM4S2pyQmU1MnVDMnF4RmxmU3ltb0loTW5pTUZDeWcyREFGU1BoZGh1S195VVFLbFZWaUVPNlZ6V0xrT05xMVNaRkN1Z09fWUMyQnUyQWE?oc=5",
       "why": "NVIDIA · comparecencia, chips y regulación; posible volatilidad tecnológica"
-    },
-    {
-      "id": "MACRO:slower-jobs-growth-won-t-thwart-fed-s-rate-plans",
-      "category": "MACRO",
-      "priority": 90,
-      "title": "Slower jobs growth won't thwart Fed's rate plans",
-      "publisher": "Axios",
-      "publishedAt": "2026-12-05T14:52:18Z",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Pb3RET1B6eEFWcHdENFh2YU1RVHRYWVdtT2RiYmNNbnZXcnpEaTNmVVkwb1h2WmpnRFVPNkd0d3JZTHV5MlFBYmtGUW1uUXA1TE9FTEluakJYeGJGMUR0ZGxmNWZMcVR5a0Flb2VwLU5sNmVKWW9paDRGSkhNQQ?oc=5",
-      "why": "Política monetaria · posible volatilidad en BTC y oro"
     }
   ]
 }

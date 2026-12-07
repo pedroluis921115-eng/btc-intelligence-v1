@@ -1,17 +1,27 @@
 {
-  "updatedAt": "2026-12-07T00:06:08Z",
+  "updatedAt": "2026-12-07T07:54:07Z",
   "source": "Google News RSS: links to named publishers; titles only",
   "scope": "Curated current news, not exhaustive. Headlines are not signals.",
   "coverage": "normal",
   "items": [
     {
-      "id": "MACRO:bond-traders-guessing-fed-s-path-in-2027-are-casting-a-wide-net",
+      "id": "NVIDIA:gop-lawmakers-turn-up-pressure-on-lutnick-to-answer-on-nvidia-chip-exports-to-china",
+      "category": "NVIDIA",
+      "priority": 110,
+      "title": "GOP Lawmakers Turn Up Pressure on Lutnick to Answer on Nvidia Chip Exports to China",
+      "publisher": "The New York Times",
+      "publishedAt": "2026-12-06T16:41:43Z",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObkxrbmg4RkdadTdCemxNeDFxeFdmMXE2S3JCLXBhX3llQVBUb1lwNVI1Q2Y4NGZJR01QelJjWC1fTGlzNGRFdTNwRmVwYTVmRkFSeVJ5N2l6QmdHNVUwNWZHMGhCRl9Ka3J1cU1TMThwX2w0UHNwRGRVY1FpMy1kTkVUQ0I?oc=5",
+      "why": "NVIDIA · comparecencia, chips y regulación; posible volatilidad tecnológica"
+    },
+    {
+      "id": "MACRO:wall-street-is-worried-the-fed-is-about-to-wreck-the-economy-because-it-s-relying-on-old-data",
       "category": "MACRO",
       "priority": 90,
-      "title": "Bond Traders Guessing Fed’s Path in 2027 Are Casting a Wide Net",
-      "publisher": "Bloomberg",
-      "publishedAt": "2026-12-06T19:53:07Z",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcXVQeWtQVEJEWDYxcDlBMDZvZmFfOWxXZ3JrWEhnbVhuLVB3TzVIZU53YzRMQXVIcHZuV1l1ZVlHOUNXdjk4WW8tYWRhamlEM1VibzBQbVFyNWc2Qy1vOVJsaGlxTXE0OTdRaGp0U2tXYUdLM1JtRlBOclptYzVTazdYUUtPMW5BM2twSWlZR3dyNjVRVEpkeVV2V2ZKUDZZM2FCM3RsTm1tUmtLa09XNjZtaHk?oc=5",
+      "title": "Wall Street is worried the Fed is about to wreck the economy because it's relying on old data",
+      "publisher": "Fortune",
+      "publishedAt": "2026-12-06T22:55:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdkdYbmdoRDAydFFkc2ZncXU0R3Z2MlVhM1QyNERrMXJuSzh2SVlJaGhaYXAyaWVXSU1BYnNMeXE2NUVVSkJ2N2tEcmZCdE5ablNlLTFlc3pZTUdPZDJMV0pnT2k0X0czcDN1cGUwb04wQW9VU1hOaDRKYi1Ib3pCdkF6VW5rYVM4bTRmMFNaMThEV25zR0hjQjVUMDVrMzlLZ0E?oc=5",
       "why": "Política monetaria · posible volatilidad en BTC y oro"
     }
   ]

@@ -1,28 +1,28 @@
 {
-  "updatedAt": "2026-12-07T07:54:07Z",
+  "updatedAt": "2026-12-07T21:44:43Z",
   "source": "Google News RSS: links to named publishers; titles only",
   "scope": "Curated current news, not exhaustive. Headlines are not signals.",
   "coverage": "normal",
   "items": [
     {
-      "id": "NVIDIA:gop-lawmakers-turn-up-pressure-on-lutnick-to-answer-on-nvidia-chip-exports-to-china",
-      "category": "NVIDIA",
-      "priority": 110,
-      "title": "GOP Lawmakers Turn Up Pressure on Lutnick to Answer on Nvidia Chip Exports to China",
-      "publisher": "The New York Times",
-      "publishedAt": "2026-12-06T16:41:43Z",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObkxrbmg4RkdadTdCemxNeDFxeFdmMXE2S3JCLXBhX3llQVBUb1lwNVI1Q2Y4NGZJR01QelJjWC1fTGlzNGRFdTNwRmVwYTVmRkFSeVJ5N2l6QmdHNVUwNWZHMGhCRl9Ka3J1cU1TMThwX2w0UHNwRGRVY1FpMy1kTkVUQ0I?oc=5",
-      "why": "NVIDIA · comparecencia, chips y regulación; posible volatilidad tecnológica"
-    },
-    {
-      "id": "MACRO:wall-street-is-worried-the-fed-is-about-to-wreck-the-economy-because-it-s-relying-on-old-data",
+      "id": "MACRO:jobs-report-may-resurface-fed-debate-over-health-of-us-labor-market-but-won-t-stop-rate-hike",
       "category": "MACRO",
       "priority": 90,
-      "title": "Wall Street is worried the Fed is about to wreck the economy because it's relying on old data",
-      "publisher": "Fortune",
-      "publishedAt": "2026-12-06T22:55:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdkdYbmdoRDAydFFkc2ZncXU0R3Z2MlVhM1QyNERrMXJuSzh2SVlJaGhaYXAyaWVXSU1BYnNMeXE2NUVVSkJ2N2tEcmZCdE5ablNlLTFlc3pZTUdPZDJMV0pnT2k0X0czcDN1cGUwb04wQW9VU1hOaDRKYi1Ib3pCdkF6VW5rYVM4bTRmMFNaMThEV25zR0hjQjVUMDVrMzlLZ0E?oc=5",
+      "title": "Jobs report may resurface Fed debate over health of US labor market but won't stop rate hike",
+      "publisher": "Reuters",
+      "publishedAt": "2026-12-07T12:26:29Z",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc21jcWhvVTFPWW1Gc0NZbzd0UGQ2c0RLNndJc2VIZ0F5UDI0THIweVVkLXhnTzZaWHktRUEtcjlCdFRpZ0I1ZGV4YU9TWmZOM3BfX185S1R0S1VkVnhRUTBvVFpWeDdzb3FJWUlQVFNnd0liYVBGQ05SaUF4d3RkTDVkSm15cHY2MXZydVdwSlNzT3VIWkwza3NkM1NqWG1PSXpDZEJwT1NiT0RiaEJWR005MDJPQUJsWWIwVmpQa2VSUQ?oc=5",
       "why": "Política monetaria · posible volatilidad en BTC y oro"
+    },
+    {
+      "id": "BTC:bitcoin-treasury-firm-empery-digital-sells-remaining-btc-to-prioritize-ai-investments",
+      "category": "BTC",
+      "priority": 86,
+      "title": "Bitcoin treasury firm Empery Digital sells remaining BTC to prioritize AI investments",
+      "publisher": "The Block",
+      "publishedAt": "2026-12-07T19:33:00Z",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON2FkOHEzdGJNSmpkREkxSDgyQjhSS2t5d1UtdmN3RkF3SzVMRVMyS3lWZ3NQYXVvRmZCR3lEbS03YW14Y2RxakdpTXZwNWZTRWhYaHlrTEVUaWNMYkNVVVZUckZSS29JMHZkWEVQZ25QRWREUk52QklhQXVsb1d5U3p0ZmYtWERDTWhzNGlLUFBzMHVobDFiODVKU0J1NDJrZXZXUWlGN2RGRXBQaDlQa1BR?oc=5",
+      "why": "Bitcoin · hecho noticioso, no confirmación de entrada"
     }
   ]
 }

@@ -1,38 +1,28 @@
 {
-  "updatedAt": "2026-12-08T07:35:26Z",
+  "updatedAt": "2026-12-08T19:44:24Z",
   "source": "Google News RSS: links to named publishers; titles only",
   "scope": "Curated current news, not exhaustive. Headlines are not signals.",
   "coverage": "normal",
   "items": [
     {
-      "id": "NVIDIA:vance-says-jensen-huang-hearing-shows-congress-should-strengthen-export-controls",
+      "id": "NVIDIA:takeaways-from-nvidia-lawyer-s-testimony-on-china-chip-sales",
       "category": "NVIDIA",
       "priority": 110,
-      "title": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
-      "publisher": "CNBC",
-      "publishedAt": "2026-12-07T18:49:49Z",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQLWdhdDNGQmNOYUdKTVZIUm5oOG5LMlJaeXNPWDlFWkV4ZlFibXgyR0FudHExZDRXM0tQcnBEY3I0ejRPTUd6dmFBWmRrSWVXMXh2SV9WM1djTldDT1cxMV95RHQwdFc0RjRYVThnQWdPMGM2NUxMX0pCX3pJZVBEZFVSV1ZMYW_SAYwBQVVfeXFMUDFZaXVJU2pYX214M0tMUHZzeGs1TmctU1ItMFJxZGNYZGtxTUc1dlFjNFNvem1wWHFNQjB0MkZBamRvdEJmWWFiV0dYMTRYc1I3LVRKdWQyTDI2VnZqeHd0Ry1tYTQwTlp4QV9YVXJsM3htb0U3SjZQYzJ1Rm15OVM2Qk5aWnRQU1d5OUE?oc=5",
+      "title": "Takeaways from Nvidia lawyer's testimony on China chip sales",
+      "publisher": "Reuters",
+      "publishedAt": "2026-12-08T15:40:03Z",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNclNLckZyVHhYbU5rVWVPNjFVNWYtbXA4VW1xUGdDNnRPeGJCTElWWEpvSG1YNHhDRDJLLTk3OWVxRFg5QS1uWDJMUFFFZ0laeGFuVVRyOERRN3cwd0cxU19vaHVBcV9WSWtKZ01mNGhiUEVEVXZORUF1Nmdha0xYRHpPaTBzQi1aVl9Qa01MSzNwbEpSU2VVOFl6MVlTWW5G?oc=5",
       "why": "NVIDIA · comparecencia, chips y regulación; posible volatilidad tecnológica"
     },
     {
-      "id": "MACRO:jobs-report-may-resurface-fed-debate-over-health-of-us-labor-market-but-won-t-stop-rate-hike",
+      "id": "MACRO:bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision",
       "category": "MACRO",
       "priority": 90,
-      "title": "Jobs report may resurface Fed debate over health of US labor market but won't stop rate hike",
-      "publisher": "Reuters",
-      "publishedAt": "2026-12-07T12:26:29Z",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc21jcWhvVTFPWW1Gc0NZbzd0UGQ2c0RLNndJc2VIZ0F5UDI0THIweVVkLXhnTzZaWHktRUEtcjlCdFRpZ0I1ZGV4YU9TWmZOM3BfX185S1R0S1VkVnhRUTBvVFpWeDdzb3FJWUlQVFNnd0liYVBGQ05SaUF4d3RkTDVkSm15cHY2MXZydVdwSlNzT3VIWkwza3NkM1NqWG1PSXpDZEJwT1NiT0RiaEJWR005MDJPQUJsWWIwVmpQa2VSUQ?oc=5",
+      "title": "Bitcoin little changed as ETF inflows return and fear lingers in options before Fed decision",
+      "publisher": "CoinDesk",
+      "publishedAt": "2026-12-08T11:37:00Z",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYUtrNE15WTRnQWhpR1pUOWxhOVVxVlBMaGtnZmRkT0RIQ3hNLXpITkY5Q2h4ek12SzhmWWFuOHE2RTF4b3BvQXlmZWF0Rkl6Z0k4anlma21hSTFWTm14a3U3bUoxTzA3RksxbUZ1dHZ6eGdJYXF5bTdHRnNSRzBJSU5nX3RLN2FPRVdOTy10RTlYTTM3akJSazNGa0Y1bzhsMlcwQmczRTlhVzk1Z2xDV2RueEhndUdSVGRwX0NpOWtKWmtkUGVFT3hQdXlfVGFVVWc?oc=5",
       "why": "Política monetaria · posible volatilidad en BTC y oro"
-    },
-    {
-      "id": "BTC:bitcoin-treasury-firm-empery-digital-sells-remaining-btc-to-prioritize-ai-investments",
-      "category": "BTC",
-      "priority": 86,
-      "title": "Bitcoin treasury firm Empery Digital sells remaining BTC to prioritize AI investments",
-      "publisher": "The Block",
-      "publishedAt": "2026-12-07T19:33:00Z",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON2FkOHEzdGJNSmpkREkxSDgyQjhSS2t5d1UtdmN3RkF3SzVMRVMyS3lWZ3NQYXVvRmZCR3lEbS03YW14Y2RxakdpTXZwNWZTRWhYaHlrTEVUaWNMYkNVVVZUckZSS29JMHZkWEVQZ25QRWREUk52QklhQXVsb1d5U3p0ZmYtWERDTWhzNGlLUFBzMHVobDFiODVKU0J1NDJrZXZXUWlGN2RGRXBQaDlQa1BR?oc=5",
-      "why": "Bitcoin · hecho noticioso, no confirmación de entrada"
     }
   ]
 }

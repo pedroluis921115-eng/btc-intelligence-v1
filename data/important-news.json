@@ -1,9 +1,19 @@
 {
-  "updatedAt": "2026-12-07T21:44:43Z",
+  "updatedAt": "2026-12-08T07:35:26Z",
   "source": "Google News RSS: links to named publishers; titles only",
   "scope": "Curated current news, not exhaustive. Headlines are not signals.",
   "coverage": "normal",
   "items": [
+    {
+      "id": "NVIDIA:vance-says-jensen-huang-hearing-shows-congress-should-strengthen-export-controls",
+      "category": "NVIDIA",
+      "priority": 110,
+      "title": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
+      "publisher": "CNBC",
+      "publishedAt": "2026-12-07T18:49:49Z",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQLWdhdDNGQmNOYUdKTVZIUm5oOG5LMlJaeXNPWDlFWkV4ZlFibXgyR0FudHExZDRXM0tQcnBEY3I0ejRPTUd6dmFBWmRrSWVXMXh2SV9WM1djTldDT1cxMV95RHQwdFc0RjRYVThnQWdPMGM2NUxMX0pCX3pJZVBEZFVSV1ZMYW_SAYwBQVVfeXFMUDFZaXVJU2pYX214M0tMUHZzeGs1TmctU1ItMFJxZGNYZGtxTUc1dlFjNFNvem1wWHFNQjB0MkZBamRvdEJmWWFiV0dYMTRYc1I3LVRKdWQyTDI2VnZqeHd0Ry1tYTQwTlp4QV9YVXJsM3htb0U3SjZQYzJ1Rm15OVM2Qk5aWnRQU1d5OUE?oc=5",
+      "why": "NVIDIA · comparecencia, chips y regulación; posible volatilidad tecnológica"
+    },
     {
       "id": "MACRO:jobs-report-may-resurface-fed-debate-over-health-of-us-labor-market-but-won-t-stop-rate-hike",
       "category": "MACRO",

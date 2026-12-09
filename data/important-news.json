@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-09T04:42:39Z",
+  "updatedAt": "2026-12-09T18:50:08Z",
   "source": "Google News RSS: links to named publishers; titles only",
   "scope": "Curated current news, not exhaustive. Headlines are not signals.",
   "coverage": "normal",
   "items": [
     {
-      "id": "NVIDIA:-it-s-literally-war-senator-kevin-cramer-says-jensen-huang-is-too-cozy-with-china-questions-nvidia-ceo-s-chip-",
+      "id": "NVIDIA:us-house-to-consider-bill-with-new-china-tech-curbs-amid-nvidia-scandal",
       "category": "NVIDIA",
       "priority": 110,
-      "title": "'It's Literally War': Senator Kevin Cramer Says Jensen Huang Is 'Too Cozy' With China, Questions Nvidia CEO's Chip Export Stance",
-      "publisher": "Yahoo Finance",
-      "publishedAt": "2026-12-08T23:00:06Z",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUFNZUENWTVhIVURvTHc5Y3NzRUpMUDlZZFd6X1djcXJudFRjUGVzZVFBaFZERUx0b0UzOTJINTMtRVlRejJoUkZmVFM1ZmoyRWZvSFhMTnV5c2lGQ0R0aGYtQVg2eXc4cVJyYmNGcENRdnVyRVlMRDItMEg1enQ1cnlmUHdPelZXdEN1NHNlN1ljQkxkdU51X252WjdBbVk?oc=5",
+      "title": "US House to consider bill with new China tech curbs amid Nvidia scandal",
+      "publisher": "Reuters",
+      "publishedAt": "2026-12-09T16:05:25Z",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdTlmVWN6MFZYQnpsb2pfSGlnd3phbi1wWXdRa3laYmYzV0dCZVg1dEZvdHZwMG1kMUtWZ05jMjhJa2dhVzJxS2xMalJ5SUFkZUVCcHNKNjBUZlhfeGk4cUU2LUl5Rl9OV214d2RncDBXSDAwdDE4OE5Kc2haN0Iya3d0RkVhU3VIQzA5N08yeGZXM2p3VWJsM3JyOHVCN1V1ZUJUZGZUSENKekZ1N3c?oc=5",
       "why": "NVIDIA · comparecencia, chips y regulación; posible volatilidad tecnológica"
     },
     {
-      "id": "MACRO:bitcoin-little-changed-as-etf-inflows-return-and-fear-lingers-in-options-before-fed-decision",
+      "id": "MACRO:why-ai-may-be-the-fed-s-big-economic-blind-spot",
       "category": "MACRO",
       "priority": 90,
-      "title": "Bitcoin little changed as ETF inflows return and fear lingers in options before Fed decision",
-      "publisher": "CoinDesk",
-      "publishedAt": "2026-12-08T11:37:00Z",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYUtrNE15WTRnQWhpR1pUOWxhOVVxVlBMaGtnZmRkT0RIQ3hNLXpITkY5Q2h4ek12SzhmWWFuOHE2RTF4b3BvQXlmZWF0Rkl6Z0k4anlma21hSTFWTm14a3U3bUoxTzA3RksxbUZ1dHZ6eGdJYXF5bTdHRnNSRzBJSU5nX3RLN2FPRVdOTy10RTlYTTM3akJSazNGa0Y1bzhsMlcwQmczRTlhVzk1Z2xDV2RueEhndUdSVGRwX0NpOWtKWmtkUGVFT3hQdXlfVGFVVWc?oc=5",
+      "title": "Why AI May Be the Fed's Big Economic Blind Spot",
+      "publisher": "Business Insider",
+      "publishedAt": "2026-12-09T17:19:00Z",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMnZYZThabWQzMmY0UkZ0YV9LbFhkVlVhU09VS1luVkd0eEFrNDJ4SGxuNUtXSV9hVnVlQVNrTjRjZDFPTVlWNWYyWmg2d0N1TGFEanFSZkV6aUNLR0trZXRtZjNtYkpRZndtVWlLTEhnT0ZST0hmamVZMlFuVUJ5T18wa2NWRlptWHFvNTVMdlVPUlZ2YTFKSg?oc=5",
       "why": "Política monetaria · posible volatilidad en BTC y oro"
     },
     {

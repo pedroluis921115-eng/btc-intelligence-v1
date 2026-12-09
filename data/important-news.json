@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-08T19:44:24Z",
+  "updatedAt": "2026-12-09T04:42:39Z",
   "source": "Google News RSS: links to named publishers; titles only",
   "scope": "Curated current news, not exhaustive. Headlines are not signals.",
   "coverage": "normal",
   "items": [
     {
-      "id": "NVIDIA:takeaways-from-nvidia-lawyer-s-testimony-on-china-chip-sales",
+      "id": "NVIDIA:-it-s-literally-war-senator-kevin-cramer-says-jensen-huang-is-too-cozy-with-china-questions-nvidia-ceo-s-chip-",
       "category": "NVIDIA",
       "priority": 110,
-      "title": "Takeaways from Nvidia lawyer's testimony on China chip sales",
-      "publisher": "Reuters",
-      "publishedAt": "2026-12-08T15:40:03Z",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNclNLckZyVHhYbU5rVWVPNjFVNWYtbXA4VW1xUGdDNnRPeGJCTElWWEpvSG1YNHhDRDJLLTk3OWVxRFg5QS1uWDJMUFFFZ0laeGFuVVRyOERRN3cwd0cxU19vaHVBcV9WSWtKZ01mNGhiUEVEVXZORUF1Nmdha0xYRHpPaTBzQi1aVl9Qa01MSzNwbEpSU2VVOFl6MVlTWW5G?oc=5",
+      "title": "'It's Literally War': Senator Kevin Cramer Says Jensen Huang Is 'Too Cozy' With China, Questions Nvidia CEO's Chip Export Stance",
+      "publisher": "Yahoo Finance",
+      "publishedAt": "2026-12-08T23:00:06Z",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUFNZUENWTVhIVURvTHc5Y3NzRUpMUDlZZFd6X1djcXJudFRjUGVzZVFBaFZERUx0b0UzOTJINTMtRVlRejJoUkZmVFM1ZmoyRWZvSFhMTnV5c2lGQ0R0aGYtQVg2eXc4cVJyYmNGcENRdnVyRVlMRDItMEg1enQ1cnlmUHdPelZXdEN1NHNlN1ljQkxkdU51X252WjdBbVk?oc=5",
       "why": "NVIDIA · comparecencia, chips y regulación; posible volatilidad tecnológica"
     },
     {
@@ -23,6 +23,16 @@
       "publishedAt": "2026-12-08T11:37:00Z",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYUtrNE15WTRnQWhpR1pUOWxhOVVxVlBMaGtnZmRkT0RIQ3hNLXpITkY5Q2h4ek12SzhmWWFuOHE2RTF4b3BvQXlmZWF0Rkl6Z0k4anlma21hSTFWTm14a3U3bUoxTzA3RksxbUZ1dHZ6eGdJYXF5bTdHRnNSRzBJSU5nX3RLN2FPRVdOTy10RTlYTTM3akJSazNGa0Y1bzhsMlcwQmczRTlhVzk1Z2xDV2RueEhndUdSVGRwX0NpOWtKWmtkUGVFT3hQdXlfVGFVVWc?oc=5",
       "why": "Política monetaria · posible volatilidad en BTC y oro"
+    },
+    {
+      "id": "BTC:gamestop-empties-bitcoin-treasury-selling-3-858-btc-at-85-200-per-coin",
+      "category": "BTC",
+      "priority": 86,
+      "title": "GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin",
+      "publisher": "The Block",
+      "publishedAt": "2026-12-09T04:14:00Z",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUi1TN2FhdXRxc2hDU0hiMEV0ZFA1MjlnZWZiWTJkUkFfbS1wTG1pc3N1WVRDNXp0Q0FNR0xnLXJJLUFubXZSZC1mV0s5N0tqd0U5WTMxUFpBSEFBYWxtSU14YWxfYWdRMlVBMHZiRW5XTzZZbndRSW5DazZ2cEt3X0toRk5Mc3hINElCUThRLTg?oc=5",
+      "why": "Bitcoin · hecho noticioso, no confirmación de entrada"
     }
   ]
 }

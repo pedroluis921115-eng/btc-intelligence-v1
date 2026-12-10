@@ -1,23 +1,10 @@
 {
-  "generatedAt": "2026-12-08T21:57:00Z",
+  "generatedAt": "2026-12-10T00:55:23Z",
   "source": "Nasdaq earnings dates + directly verified corporate investor releases",
-  "windowStart": "2026-12-08",
-  "windowEnd": "2026-12-22",
+  "windowStart": "2026-12-10",
+  "windowEnd": "2026-12-24",
   "scope": "Selected systemically relevant technology companies only; not an exhaustive earnings calendar",
   "events": [
-    {
-      "id": "nasdaq-AVGO-2026-12-09",
-      "symbol": "AVGO",
-      "name": "Broadcom",
-      "date": "2026-12-09",
-      "exactTime": null,
-      "session": "after",
-      "tier": "IMPORTANTE",
-      "officialConfirmed": false,
-      "source": "Nasdaq Earnings Calendar",
-      "sourceUrl": "https://www.nasdaq.com/market-activity/earnings",
-      "verifiedOn": null
-    },
     {
       "id": "nasdaq-ORCL-2026-12-14",
       "symbol": "ORCL",

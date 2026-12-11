@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-10T00:55:23Z",
+  "generatedAt": "2026-12-11T03:29:47Z",
   "source": "Nasdaq earnings dates + directly verified corporate investor releases",
-  "windowStart": "2026-12-10",
-  "windowEnd": "2026-12-24",
+  "windowStart": "2026-12-11",
+  "windowEnd": "2026-12-25",
   "scope": "Selected systemically relevant technology companies only; not an exhaustive earnings calendar",
   "events": [
     {

@@ -1,38 +1,38 @@
 {
-  "updatedAt": "2026-12-09T18:50:08Z",
+  "updatedAt": "2026-12-11T01:56:55Z",
   "source": "Google News RSS: links to named publishers; titles only",
   "scope": "Curated current news, not exhaustive. Headlines are not signals.",
   "coverage": "normal",
   "items": [
     {
-      "id": "NVIDIA:us-house-to-consider-bill-with-new-china-tech-curbs-amid-nvidia-scandal",
+      "id": "NVIDIA:jensen-huang-pledges-to-remake-nvidia-s-chip-business-to-prevent-smuggling",
       "category": "NVIDIA",
       "priority": 110,
-      "title": "US House to consider bill with new China tech curbs amid Nvidia scandal",
-      "publisher": "Reuters",
-      "publishedAt": "2026-12-09T16:05:25Z",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdTlmVWN6MFZYQnpsb2pfSGlnd3phbi1wWXdRa3laYmYzV0dCZVg1dEZvdHZwMG1kMUtWZ05jMjhJa2dhVzJxS2xMalJ5SUFkZUVCcHNKNjBUZlhfeGk4cUU2LUl5Rl9OV214d2RncDBXSDAwdDE4OE5Kc2haN0Iya3d0RkVhU3VIQzA5N08yeGZXM2p3VWJsM3JyOHVCN1V1ZUJUZGZUSENKekZ1N3c?oc=5",
+      "title": "Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling",
+      "publisher": "The New York Times",
+      "publishedAt": "2026-12-10T23:03:46Z",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN0lMSFRXWHBQNk8tZ0dfM0JCeDM3dXh6bTJGTUFvYldkenc3N19VZ2gxM1VGWXRpMmJLbFdIenY0cFB5N3hSRU9DZzFEUmNVeEdJYmhBb1J0RkpPTVM2dV9IcTZWcENCMHphTlJsN2tZRXZKNDJ0NDVVYVRSUnBCT0h4bXFLR1NVMWc?oc=5",
       "why": "NVIDIA · comparecencia, chips y regulación; posible volatilidad tecnológica"
     },
     {
-      "id": "MACRO:why-ai-may-be-the-fed-s-big-economic-blind-spot",
+      "id": "MACRO:view-soft-inflation-report-does-little-to-reduce-inflation-concerns",
       "category": "MACRO",
-      "priority": 90,
-      "title": "Why AI May Be the Fed's Big Economic Blind Spot",
-      "publisher": "Business Insider",
-      "publishedAt": "2026-12-09T17:19:00Z",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMnZYZThabWQzMmY0UkZ0YV9LbFhkVlVhU09VS1luVkd0eEFrNDJ4SGxuNUtXSV9hVnVlQVNrTjRjZDFPTVlWNWYyWmg2d0N1TGFEanFSZkV6aUNLR0trZXRtZjNtYkpRZndtVWlLTEhnT0ZST0hmamVZMlFuVUJ5T18wa2NWRlptWHFvNTVMdlVPUlZ2YTFKSg?oc=5",
-      "why": "Política monetaria · posible volatilidad en BTC y oro"
+      "priority": 93,
+      "title": "VIEW Soft inflation report does little to reduce inflation concerns",
+      "publisher": "Reuters",
+      "publishedAt": "2026-12-10T14:31:55Z",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcS1peW93emF5NlBsc2kxbTdOZWQ2djVnSlZpcHZ1QzJuZUNxcVNkQUFKUTR4bWpSS0p1bW9VdlNOc0RSelZhTUdwd2ZiSWVaQlhaeG1xN2xBTlZLaURWSW5JMnFFcTUxN1RxcTBwRjRDQndhbk9nd1pVMjdRbWIwWk5qMi1pX2FEMmhrT09GOWdDS0haellWcUc5SFpleC1PbEVVOVBZZFBuekRZNmhMbg?oc=5",
+      "why": "Inflación · contexto macro, no dirección predeterminada"
     },
     {
-      "id": "BTC:gamestop-empties-bitcoin-treasury-selling-3-858-btc-at-85-200-per-coin",
-      "category": "BTC",
-      "priority": 86,
-      "title": "GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin",
-      "publisher": "The Block",
-      "publishedAt": "2026-12-09T04:14:00Z",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUi1TN2FhdXRxc2hDU0hiMEV0ZFA1MjlnZWZiWTJkUkFfbS1wTG1pc3N1WVRDNXp0Q0FNR0xnLXJJLUFubXZSZC1mV0s5N0tqd0U5WTMxUFpBSEFBYWxtSU14YWxfYWdRMlVBMHZiRW5XTzZZbndRSW5DazZ2cEt3X0toRk5Mc3hINElCUThRLTg?oc=5",
-      "why": "Bitcoin · hecho noticioso, no confirmación de entrada"
+      "id": "MACRO:fed-raises-rates-sees-more-hikes-coming-warsh-says-inflation-is-too-high",
+      "category": "MACRO",
+      "priority": 90,
+      "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
+      "publisher": "Reuters",
+      "publishedAt": "2026-12-10T16:40:42Z",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
+      "why": "Política monetaria · posible volatilidad en BTC y oro"
     }
   ]
 }

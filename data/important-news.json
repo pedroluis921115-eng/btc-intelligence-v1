@@ -1,38 +1,48 @@
 {
-  "updatedAt": "2026-12-11T01:56:55Z",
+  "updatedAt": "2026-12-11T17:59:07Z",
   "source": "Google News RSS: links to named publishers; titles only",
   "scope": "Curated current news, not exhaustive. Headlines are not signals.",
   "coverage": "normal",
   "items": [
     {
-      "id": "NVIDIA:jensen-huang-pledges-to-remake-nvidia-s-chip-business-to-prevent-smuggling",
+      "id": "NVIDIA:huang-testimony-angers-us-lawmakers-despite-vow-to-overhaul-nvidia-s-chip-sales",
       "category": "NVIDIA",
       "priority": 110,
-      "title": "Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling",
-      "publisher": "The New York Times",
-      "publishedAt": "2026-12-10T23:03:46Z",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN0lMSFRXWHBQNk8tZ0dfM0JCeDM3dXh6bTJGTUFvYldkenc3N19VZ2gxM1VGWXRpMmJLbFdIenY0cFB5N3hSRU9DZzFEUmNVeEdJYmhBb1J0RkpPTVM2dV9IcTZWcENCMHphTlJsN2tZRXZKNDJ0NDVVYVRSUnBCT0h4bXFLR1NVMWc?oc=5",
+      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+      "publisher": "BBC",
+      "publishedAt": "2026-12-11T11:15:53Z",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FSEVxSkVvYUVGMFJueXg2MXQxUnVMRFVqbHJDM3dUWkFWa056ckxzUENFUXlYRlMyWG0xaEZqblNUNU5Kc01UdFh3VGR3VWdDSVRTelNiZHpGc3M?oc=5",
       "why": "NVIDIA · comparecencia, chips y regulación; posible volatilidad tecnológica"
     },
     {
-      "id": "MACRO:view-soft-inflation-report-does-little-to-reduce-inflation-concerns",
+      "id": "MACRO:economist-discusses-latest-consumer-price-index-report",
       "category": "MACRO",
       "priority": 93,
-      "title": "VIEW Soft inflation report does little to reduce inflation concerns",
-      "publisher": "Reuters",
-      "publishedAt": "2026-12-10T14:31:55Z",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcS1peW93emF5NlBsc2kxbTdOZWQ2djVnSlZpcHZ1QzJuZUNxcVNkQUFKUTR4bWpSS0p1bW9VdlNOc0RSelZhTUdwd2ZiSWVaQlhaeG1xN2xBTlZLaURWSW5JMnFFcTUxN1RxcTBwRjRDQndhbk9nd1pVMjdRbWIwWk5qMi1pX2FEMmhrT09GOWdDS0haellWcUc5SFpleC1PbEVVOVBZZFBuekRZNmhMbg?oc=5",
+      "title": "Economist discusses latest Consumer Price Index report",
+      "publisher": "NPR",
+      "publishedAt": "2026-12-11T11:38:54Z",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43ZXRVOWQ1Y1BBUmVKZy1hMTRITU5WS0daMWw4UVA0eGJ2bGFJTTJfX1Znc05iWGprU2hIcjZzQjJ0MXFDb0puOExLQUg2QVpPOFRvSmR3Y00?oc=5",
       "why": "Inflación · contexto macro, no dirección predeterminada"
     },
     {
-      "id": "MACRO:fed-raises-rates-sees-more-hikes-coming-warsh-says-inflation-is-too-high",
+      "id": "MACRO:bill-ackman-is-worried-the-fed-s-rate-hike-is-a-recession-sized-mistake-and-some-on-wall-street-are-inclined-t",
       "category": "MACRO",
       "priority": 90,
-      "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
-      "publisher": "Reuters",
-      "publishedAt": "2026-12-10T16:40:42Z",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
+      "title": "Bill Ackman is worried the Fed’s rate hike is a recession-sized mistake—and some on Wall Street are inclined to agree",
+      "publisher": "Fortune",
+      "publishedAt": "2026-12-11T12:06:00Z",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdlFWTW1yTkczd0dnZ2M5N2szR05LUG5sU1dHMENDQkdZZ0hjejVWQm1JOURNeVh1UWlaaU5vUjhUc0wxM0VRWkpFV01DS2xLSXRuM3VBaEUyVzVld211WFB0emJPUHBPZUZlcmlCU3BsVWV2ckdmZXA2QjVmbEppMGs5RjVRMUhYS01EaUVR?oc=5",
       "why": "Política monetaria · posible volatilidad en BTC y oro"
+    },
+    {
+      "id": "BTC:bitcoin-is-close-to-setting-a-record-10th-straight-weekly-loss",
+      "category": "BTC",
+      "priority": 86,
+      "title": "Bitcoin is close to setting a record 10th straight weekly loss",
+      "publisher": "CoinDesk",
+      "publishedAt": "2026-12-11T11:02:33Z",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZG9NRkl5ZXQyY0R4OWItckFzQUo0d2hyOXpXckNEWW9MMm13ZU1MZnJTWFlBdDlVZ1ZJem9qZEVUZTB4MGNGTGdWUF9hMFhzeFp0RUdzZFF4R0VlV0F3WUxXVjdaV3RCQnhvbngwclBMZ21FNEk4eThWQV9heVFFSUc3SjFoMDNpT3RiQkMyYmFVaDF1NWFlc0dnV3VydFlKd012RXR5Qy1jQTlmV0Q2anU1WkVFczExcDg5YUxhZVBteU52?oc=5",
+      "why": "Bitcoin · hecho noticioso, no confirmación de entrada"
     }
   ]
 }

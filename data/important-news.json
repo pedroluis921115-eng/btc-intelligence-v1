@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-11T17:59:07Z",
+  "updatedAt": "2026-12-12T09:25:12Z",
   "source": "Google News RSS: links to named publishers; titles only",
   "scope": "Curated current news, not exhaustive. Headlines are not signals.",
   "coverage": "normal",
   "items": [
     {
-      "id": "NVIDIA:huang-testimony-angers-us-lawmakers-despite-vow-to-overhaul-nvidia-s-chip-sales",
+      "id": "NVIDIA:nvidia-trades-chip-sales-for-rentals-taking-on-risks-of-aging-hardware",
       "category": "NVIDIA",
       "priority": 110,
-      "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-      "publisher": "BBC",
-      "publishedAt": "2026-12-11T11:15:53Z",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FSEVxSkVvYUVGMFJueXg2MXQxUnVMRFVqbHJDM3dUWkFWa056ckxzUENFUXlYRlMyWG0xaEZqblNUNU5Kc01UdFh3VGR3VWdDSVRTelNiZHpGc3M?oc=5",
+      "title": "Nvidia trades chip sales for rentals, taking on risks of aging hardware",
+      "publisher": "Reuters",
+      "publishedAt": "2026-12-11T20:31:41Z",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcjlSZmNGa2F2eG5iY2NNUVBiNkh4R0pCV3hFbDloVlRfeTU5VktnazBnZi1WRnVhLWNGV2k4UDRGaWgzcG45RlZJTjdoQlZqOFJLN0hZVS1GeVNIWU5peEY2bGJwaXgweGpua2cwOE1OdjNMeHNvQ2hOeWh0NTJMbDlibl9TbExIM1pYRGFGX3I4bUJWWGViekJHelZabDB2VGFyN0xleDB3b2h5?oc=5",
       "why": "NVIDIA · comparecencia, chips y regulación; posible volatilidad tecnológica"
     },
     {
@@ -21,27 +21,27 @@
       "title": "Economist discusses latest Consumer Price Index report",
       "publisher": "NPR",
       "publishedAt": "2026-12-11T11:38:54Z",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43ZXRVOWQ1Y1BBUmVKZy1hMTRITU5WS0daMWw4UVA0eGJ2bGFJTTJfX1Znc05iWGprU2hIcjZzQjJ0MXFDb0puOExLQUg2QVpPOFRvSmR3Y00?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV1FLNGVyU19OTHhzU2hqbFNTcG1LazIzXzMxbE82TWZoSnlGbkZiWHZiUng4RnFDLXZrOXhHRXRraUU4a09WRl9mbmFnejFmT3NTNlV0ZXluUUM1eXN0cW5sUVc4Q1h1OXRoY3J5ZkdKQWdRNjQ2NEc0TEtLQnlINTQ4SHpZOVBEQk80ZmJqVVFBLUgzMW8tOEhZTWRPbzha?oc=5",
       "why": "Inflación · contexto macro, no dirección predeterminada"
     },
     {
-      "id": "MACRO:bill-ackman-is-worried-the-fed-s-rate-hike-is-a-recession-sized-mistake-and-some-on-wall-street-are-inclined-t",
+      "id": "MACRO:fed-may-need-to-get-more-aggressive-if-inflation-worsens-goolsbee-says",
       "category": "MACRO",
       "priority": 90,
-      "title": "Bill Ackman is worried the Fed’s rate hike is a recession-sized mistake—and some on Wall Street are inclined to agree",
-      "publisher": "Fortune",
-      "publishedAt": "2026-12-11T12:06:00Z",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdlFWTW1yTkczd0dnZ2M5N2szR05LUG5sU1dHMENDQkdZZ0hjejVWQm1JOURNeVh1UWlaaU5vUjhUc0wxM0VRWkpFV01DS2xLSXRuM3VBaEUyVzVld211WFB0emJPUHBPZUZlcmlCU3BsVWV2ckdmZXA2QjVmbEppMGs5RjVRMUhYS01EaUVR?oc=5",
+      "title": "Fed may need to get more aggressive if inflation worsens, Goolsbee says",
+      "publisher": "Reuters",
+      "publishedAt": "2026-12-11T17:02:04Z",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMkRhdGR6eTZoUlRXSW8yMUZlUjZEN3VFZVBWdl9JZkhVcFdvTUwwYXNOOE8zS1NPdk5pdmJBUGlzSzgzMGtKZGowMC00NUt3RkNqVFFFSmJ3WVc4bzhEX2J3dmlHQlYzM1lhV042VzVTZHBDVGd4SVRhNmMwQVlxckk4dTBKSHVEcmJVdHh4S0MzMEd4a1F4MHZmVmIwME0wLXNhODlaSThSejNFMm05MFB3?oc=5",
       "why": "Política monetaria · posible volatilidad en BTC y oro"
     },
     {
-      "id": "BTC:bitcoin-is-close-to-setting-a-record-10th-straight-weekly-loss",
+      "id": "BTC:goldman-sachs-drops-plans-for-bitcoin-premium-income-etf-after-neos-acquisition",
       "category": "BTC",
       "priority": 86,
-      "title": "Bitcoin is close to setting a record 10th straight weekly loss",
-      "publisher": "CoinDesk",
-      "publishedAt": "2026-12-11T11:02:33Z",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZG9NRkl5ZXQyY0R4OWItckFzQUo0d2hyOXpXckNEWW9MMm13ZU1MZnJTWFlBdDlVZ1ZJem9qZEVUZTB4MGNGTGdWUF9hMFhzeFp0RUdzZFF4R0VlV0F3WUxXVjdaV3RCQnhvbngwclBMZ21FNEk4eThWQV9heVFFSUc3SjFoMDNpT3RiQkMyYmFVaDF1NWFlc0dnV3VydFlKd012RXR5Qy1jQTlmV0Q2anU1WkVFczExcDg5YUxhZVBteU52?oc=5",
+      "title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
+      "publisher": "The Block",
+      "publishedAt": "2026-12-11T17:51:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZXFOOFBkLTh0RG8tMUY5dWJ6UFdNcjd1R0gyazEzRk9FdU9tMURWSElGUk1oT3dhUGlYVENVWEs5VG1tR0ZpT2JON2NROXpMVkl1RkQyVTBVRjRPZ2txQkNqUGhCa01mTGRjRVM1VjZ5dk9PaG1ORTh2bmtYMTZQXzJVV205Z3dpNDl2UFpZaE9qNnhGV2RVa0QzRE1FMjR2VTNLWnNxcWNlN21pdDE4VlBsUjM5UzlsTkxKb0lydjlRZlE0T1BoZHNn?oc=5",
       "why": "Bitcoin · hecho noticioso, no confirmación de entrada"
     }
   ]

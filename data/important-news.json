@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-14T05:36:00Z",
+  "updatedAt": "2026-12-14T23:19:10Z",
   "source": "Google News RSS: links to named publishers; titles only",
   "scope": "Curated current news, not exhaustive. Headlines are not signals.",
   "coverage": "normal",
   "items": [
     {
-      "id": "MACRO:transcript-neel-kashkari-minneapolis-fed-president-and-ceo-on-face-the-nation-with-margaret-brennan-dec-13-202",
-      "category": "MACRO",
-      "priority": 90,
-      "title": "Transcript: Neel Kashkari, Minneapolis Fed president and CEO, on \"Face the Nation with Margaret Brennan,\" Dec. 13, 2026",
-      "publisher": "CBS News",
-      "publishedAt": "2026-12-13T17:28:00Z",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT0NoWkVHakVlVHZBTlUzS1Q5WkhOMUlhV25sNHBpb3VHUVBkTVJibkgyMTBfbksxQmNYbHRXMWVWa3N1Ty1fa0tXakV5UHFITWwtYXcxQmkyY2dVSzhaZ0UwUk9yZVVjLXVhX2tIOGdySnpWc2NJSjNFUXltQThGX3BSbDJHS19VeVNLTGhMd1hOeDQ5T0R3QTVod19kQQ?oc=5",
-      "why": "Política monetaria · posible volatilidad en BTC y oro"
+      "id": "NVIDIA:senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia",
+      "category": "NVIDIA",
+      "priority": 110,
+      "title": "Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia",
+      "publisher": "MarketWatch",
+      "publishedAt": "2026-12-14T21:23:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMHo0VE9SRFJaekZ3NXZ6anNLUmpMSTFhSzMwaXg0T1R2Nlk3TTRpMEszOXBQU2ZRaV9TRFNva0ZGMWsxWG54UVlMRnlfeUFQUEt3UXhYbW1JTlBud2hIdlVFMjBEV0dtYWdSUVZ6Y3FqOUZQYmZ1d0hGQkN2azctbnc5V0dzUnJIQVR6aFVRTWJPbWFBeGx1c3hNY1BVa1dxWE0zQ19LY09yQlBLR09YUzBOcGFlWnVMTlREcWR3QW42QmVtMlU5TWl3?oc=5",
+      "why": "NVIDIA · comparecencia, chips y regulación; posible volatilidad tecnológica"
     }
   ]
 }

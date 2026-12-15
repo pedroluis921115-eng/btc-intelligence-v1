@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T23:19:10Z",
+  "updatedAt": "2026-12-15T16:59:40Z",
   "source": "Google News RSS: links to named publishers; titles only",
   "scope": "Curated current news, not exhaustive. Headlines are not signals.",
   "coverage": "normal",
@@ -13,6 +13,16 @@
       "publishedAt": "2026-12-14T21:23:00Z",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMHo0VE9SRFJaekZ3NXZ6anNLUmpMSTFhSzMwaXg0T1R2Nlk3TTRpMEszOXBQU2ZRaV9TRFNva0ZGMWsxWG54UVlMRnlfeUFQUEt3UXhYbW1JTlBud2hIdlVFMjBEV0dtYWdSUVZ6Y3FqOUZQYmZ1d0hGQkN2azctbnc5V0dzUnJIQVR6aFVRTWJPbWFBeGx1c3hNY1BVa1dxWE0zQ19LY09yQlBLR09YUzBOcGFlWnVMTlREcWR3QW42QmVtMlU5TWl3?oc=5",
       "why": "NVIDIA · comparecencia, chips y regulación; posible volatilidad tecnológica"
+    },
+    {
+      "id": "MACRO:fed-chair-kevin-warsh-just-defied-president-donald-trump-and-it-likely-won-t-be-the-last-time",
+      "category": "MACRO",
+      "priority": 90,
+      "title": "Fed Chair Kevin Warsh Just Defied President Donald Trump -- and It Likely Won't Be the Last Time",
+      "publisher": "Nasdaq",
+      "publishedAt": "2026-12-15T01:02:00Z",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONXQtWlpNS2RXMjdTUTNrLWRZZTU3cWlkcmpZMzVYVlh6VFprZGdRNTBBZmtGb1BweUlOYXA4YlJndEZmcExvckhCYkxGemVUYTY1M01OVFU3RWVhRmdXVm54WFAyLTB4NWlXRW14MWhRZk40N05pd2VsY3doM0lIV2dDaUo3M3N4SHIxZlVvVlNrRG9OY3NXYkE4VklRbk9ZYlRKZzR3UXZrd3k0cG43YW1QaUhhN1c0aFBHWA?oc=5",
+      "why": "Política monetaria · posible volatilidad en BTC y oro"
     }
   ]
 }

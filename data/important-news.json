@@ -1,18 +1,38 @@
 {
-  "updatedAt": "2026-12-16T07:58:55Z",
+  "updatedAt": "2026-12-16T18:51:49Z",
   "source": "Google News RSS: links to named publishers; titles only",
   "scope": "Curated current news, not exhaustive. Headlines are not signals.",
   "coverage": "normal",
   "items": [
     {
-      "id": "MACRO:fed-s-williams-says-some-further-policy-tightening-likely-in-2027",
+      "id": "NVIDIA:exclusive-nvidia-halts-china-shipments-of-several-ai-chips-that-meet-us-export-rules-sources-say",
+      "category": "NVIDIA",
+      "priority": 110,
+      "title": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
+      "publisher": "Reuters",
+      "publishedAt": "2026-12-16T03:13:54Z",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5",
+      "why": "NVIDIA · comparecencia, chips y regulación; posible volatilidad tecnológica"
+    },
+    {
+      "id": "MACRO:us-oil-producers-grow-cautious-despite-rising-output-dallas-fed-survey-shows",
       "category": "MACRO",
       "priority": 90,
-      "title": "Fed's Williams says 'some further' policy tightening likely in 2027",
+      "title": "US oil producers grow cautious despite rising output, Dallas Fed survey shows",
       "publisher": "Reuters",
-      "publishedAt": "2026-12-15T21:02:08Z",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORlA4MENFb1liVlhCNmgtLXZ3VUxBNDhoVG9tWHl2MnFFQ1JlQ3lfeUlxMjVNTjE1UGRock9Wd1J0ZF9HZEJoQW5RWm80eUZVa3h4amhNX1d3RlhUU0ZCMFlfM181XzFqZjRWRmZZdVBZVWxUbWtjeFlucjJTN3ltdXVkbmlKREpmS2I1dEFuc19yd2FEQThHbXFHdFBiMERyOVE3RXNMcUtva0Z2T2xVcER0UQ?oc=5",
+      "publishedAt": "2026-12-16T17:38:40Z",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNzVubndnYXY0T2hKTERnTmpyeXJSc3pSR3h0ampxUkpyS3hWSkZDSUpoMGJlbUR3WGJsa2w1M3F5M2ZLZGQ4QnJ2RlF1c1VPaEtYWGJqYWlVQjRsX3gwWEpiWk8xS0FQbzhlbnY5V3pfUFc4ZTdOa1BELTBnZWVIWldwX2QxYWZfTUlBWkItXzJmSVdBUlR2T01oYlhjdWdjNVJ4SWlBUEhmRnB5SEVGZFdISVJXNVZTUDlNb2pnem5jTUdPaWpF?oc=5",
       "why": "Política monetaria · posible volatilidad en BTC y oro"
+    },
+    {
+      "id": "BTC:bitcoin-stalls-below-44-000-as-etf-outflows-raise-doubts-over-sustained-demand",
+      "category": "BTC",
+      "priority": 86,
+      "title": "Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand",
+      "publisher": "The Block",
+      "publishedAt": "2026-12-16T15:15:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYWt6anc4RE9SWXowUG1UaEdfVmFSMWZIckxKRmJzaURmR25EdlJEUjRYMTRVS1UzTlhiV0xKOVFOeHo2TzFjcnlfNGtWNUZjWUpBWkVQLXg2bGJNSi1SOXZHOEpSbVR6X2N5TWRnQTZUdjJEampxSUYtQ3NDTUtXZmxKY29FWTloQ1VXanQ0TFRLTWhhWUFQOTZkVTBUVFlqdDgxZlYzVWdpcWxhbVdRX0ttM05GaDhGQm12akxRbm5hbm1hSl9jZA?oc=5",
+      "why": "Bitcoin · hecho noticioso, no confirmación de entrada"
     }
   ]
 }

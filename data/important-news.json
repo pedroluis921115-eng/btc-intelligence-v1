@@ -1,19 +1,9 @@
 {
-  "updatedAt": "2026-12-16T18:51:49Z",
+  "updatedAt": "2026-12-17T00:53:26Z",
   "source": "Google News RSS: links to named publishers; titles only",
   "scope": "Curated current news, not exhaustive. Headlines are not signals.",
   "coverage": "normal",
   "items": [
-    {
-      "id": "NVIDIA:exclusive-nvidia-halts-china-shipments-of-several-ai-chips-that-meet-us-export-rules-sources-say",
-      "category": "NVIDIA",
-      "priority": 110,
-      "title": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
-      "publisher": "Reuters",
-      "publishedAt": "2026-12-16T03:13:54Z",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5",
-      "why": "NVIDIA · comparecencia, chips y regulación; posible volatilidad tecnológica"
-    },
     {
       "id": "MACRO:us-oil-producers-grow-cautious-despite-rising-output-dallas-fed-survey-shows",
       "category": "MACRO",

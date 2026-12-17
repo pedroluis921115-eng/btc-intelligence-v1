@@ -1,9 +1,19 @@
 {
-  "updatedAt": "2026-12-17T07:07:20Z",
+  "updatedAt": "2026-12-17T14:15:52Z",
   "source": "Google News RSS: links to named publishers; titles only",
   "scope": "Curated current news, not exhaustive. Headlines are not signals.",
   "coverage": "normal",
   "items": [
+    {
+      "id": "NVIDIA:lutnick-defends-his-handling-of-nvidia-s-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules",
+      "category": "NVIDIA",
+      "priority": 110,
+      "title": "Lutnick defends his handling of Nvidia’s advanced chips at Senate hearing, touting his ‘much, much stronger’ rules",
+      "publisher": "MarketWatch",
+      "publishedAt": "2026-12-17T14:03:00Z",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdzhBUWdzcDNhTEU2aFE5Q2hYMDNHa2VMazZaRWJkSU5BLWpuUkFRRTVSbU5yRXJFbHE2QUp4SjJJRlBDUkJKSzBjVUNwZjZUOXkxZzlZalNOd1VFT3Z0SUREckZnUlk0eU1VS19hbFI3aHRWTjNyVW8zbk9NM3M3dXlwcVI5LTBRMEF6U3JVelVQMnlvQ2xKSWlmOWZfQno4bm5MdWlwamJwVUh5VkFtMUlkM0RjUUo0WGVwZG5fOFpsWlhsU1hBTVNfUlNVTlRZZkdpRnVlZG94UE5wSmhzajJYSFdBNWM?oc=5",
+      "why": "NVIDIA · comparecencia, chips y regulación; posible volatilidad tecnológica"
+    },
     {
       "id": "MACRO:us-oil-producers-grow-cautious-despite-rising-output-dallas-fed-survey-shows",
       "category": "MACRO",

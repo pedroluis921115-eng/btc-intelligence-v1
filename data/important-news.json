@@ -1,26 +1,46 @@
 {
-  "updatedAt": "2026-12-17T19:15:38Z",
+  "updatedAt": "2026-12-17T23:01:03Z",
   "source": "Google News RSS: links to named publishers; titles only",
   "scope": "Curated current news, not exhaustive. Headlines are not signals.",
   "coverage": "normal",
   "items": [
     {
-      "id": "NVIDIA:in-combative-senate-banking-committee-hearing-lutnick-defends-his-approach-to-nvidia",
+      "id": "NVIDIA:watch-live-lutnick-testifies-before-senators-on-nvidia-chips-and-china",
       "category": "NVIDIA",
       "priority": 110,
-      "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
-      "publisher": "NPR",
-      "publishedAt": "2026-12-17T18:25:13Z",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMWoxaFU3RjM0dUxnM1ZZVUNuYkdYQk4teHlmeXN4cUpLRzl0RUNmSkhucU5ZbWRhRFd2WDNNWEZFLS1iVlVmUUEtakIzZmdzbnNXdjZIR09VYkRqdHc2R0hpSDF2TlpZMngtQ05WRDBPYnFkMTBYV2Q0bTFkSlRBN0hGWDJoNVhaOVBDT0Z3?oc=5",
+      "title": "Watch Live: Lutnick Testifies Before Senators on Nvidia Chips and China",
+      "publisher": "The New York Times",
+      "publishedAt": "2026-12-17T22:48:44Z",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQXBDS1NQXy1GRGQzM3FaNzdxZkhJQ1Fqa3lSUXR1dzc0SThYa252OTdoTWFWd3VNbnYxMEQ3Wl9BVldWRmFxR3M1NlZsVi0tSTF0c0hoNHpHdVY5ZWlObkFJVFB2Wk1HdGFQOXR3aDk2RDFSalh4bTA5TVZPTDY3YjJENGdiQkE4VkhlNmdHQ3BCQQ?oc=5",
       "why": "NVIDIA · comparecencia, chips y regulación; posible volatilidad tecnológica"
     },
     {
-      "id": "MACRO:us-weekly-jobless-claims-back-at-more-than-57-year-lows",
+      "id": "MACRO:fed-s-goolsbee-warns-ai-driven-demand-is-fueling-persistent-inflation-risks",
+      "category": "MACRO",
+      "priority": 90,
+      "title": "Fed’s Goolsbee warns AI-driven demand is fueling persistent inflation risks",
+      "publisher": "Investing.com",
+      "publishedAt": "2026-12-17T15:37:35Z",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSzJsYXE0VmF5RkVGekZPYkpueHl6blNUTEZFMVNaek9KY0tDT1pMQlpLb25uSktTM3VoaHdoX2E2UThySlQzTnh0Tm8xRUxrMEhhNi1VQlJaemVwRWFILTFKMzdJWU5KX3ZXVjBJTURaSk1ZTHI3SXoyYTlmbGJLeG84aU5FVGNyWXNUZUc3dGtCeHZiNTRHeFc1OUpTTVNENWlvTlF1clA0cm5sRHZKMlpjRjRKWm1YUlhCeHBET1A2RTg?oc=5",
+      "why": "Política monetaria · posible volatilidad en BTC y oro"
+    },
+    {
+      "id": "BTC:ethereum-s-outperformance-of-bitcoin-hinges-on-etf-flows-and-quantum-security",
+      "category": "BTC",
+      "priority": 86,
+      "title": "Ethereum’s Outperformance of Bitcoin Hinges on ETF Flows and Quantum Security",
+      "publisher": "Investing.com",
+      "publishedAt": "2026-12-17T21:36:28Z",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLTBVTnNGNlZQVUtPY0NKaWFjYlV3VFJDc1FQdDdrVTRxajJUZTRnSDN2b250b2Y1bTdSVGE3Snl4c08zbEh4M0N2UFRzdGd3bHJEbTlJUEQtb0ZQV1BaemdnUnJGM29oZjN4SzJPQU1PSG1ncHlJYU9QOWE2SGpSY2JzbWNwbHBRcWhEemNoQkdGdmJDUl9KM2gyb0d3QXlQdVNwdWp6TGZlbTRGcW5vUkdGaUF4c3FpbTZaS0VR?oc=5",
+      "why": "Bitcoin · hecho noticioso, no confirmación de entrada"
+    },
+    {
+      "id": "MACRO:cyberattacks-cloud-decline-in-us-weekly-jobless-claims-back-to-more-than-57-year-lows",
       "category": "MACRO",
       "priority": 82,
-      "title": "US weekly jobless claims back at more than 57-year lows",
+      "title": "Cyberattacks cloud decline in US weekly jobless claims back to more than 57-year lows",
       "publisher": "Reuters",
-      "publishedAt": "2026-12-17T17:07:03Z",
+      "publishedAt": "2026-12-17T19:22:07Z",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc0ZKVTNqcjZhVzM4aTJTQS1LaXhFSjVJZTZsWVQ1Y3BoUVd4TXBRTE13YTg4eFVZMW5hajlpZnhBaTZ0dExzY1NVRXB3VEdRc0Z5SmRBOGhNNFRqVFZjLWptR1lRR25qNVN1UVFNc3gxX3VqZG1mc09LMGlVNGRsVFlyTUJMNFZPajdDRm9aUGNtWVBKU2NxMUhBOG45QQ?oc=5",
       "why": "Empleo de EE. UU. · contexto macro para BTC y oro"
     }

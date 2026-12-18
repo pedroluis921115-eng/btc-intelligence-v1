@@ -1,27 +1,37 @@
 {
-  "updatedAt": "2026-12-18T02:07:05Z",
+  "updatedAt": "2026-12-18T08:05:26Z",
   "source": "Google News RSS: links to named publishers; titles only",
   "scope": "Curated current news, not exhaustive. Headlines are not signals.",
   "coverage": "normal",
   "items": [
     {
-      "id": "NVIDIA:highlights-from-howard-lutnick-s-senate-testimony-over-nvidia-chip-scandal",
+      "id": "NVIDIA:breaking-down-lutnick-s-claims-during-his-congressional-testimony-on-nvidia-chip-scandal",
       "category": "NVIDIA",
       "priority": 110,
-      "title": "Highlights from Howard Lutnick's Senate testimony over Nvidia chip scandal",
+      "title": "Breaking down Lutnick's claims during his congressional testimony on Nvidia chip scandal",
       "publisher": "CBS News",
-      "publishedAt": "2026-12-18T00:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTElTY0NYS2ppUy15SG85aEl0Q285bzY3cFZxdGQ4bHRSaVk2WF9HRjdDRFpVQlZtMUtHM1pfZ2pHN1RBQTBCVnZmOXNXQTFFQjY1SGo4aG16d0RjTmh1aTM1cUNuLXZTd183d0VNU1ZwSjdtdTBxbk9vUkRZbThpWDNjOC01YVM2MjRsMjA5OXhWeW5kVlM1UHNoWnZjY1BQS0lXdHdHQlJmd2tJalluc0FLckRQTUk?oc=5",
+      "publishedAt": "2026-12-18T00:28:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUVpPOU1aRDk3MzU5RzZ5aU15LXlDdXlvV1hHZENiYzJMaTc4UzZDY3huaGJVUW1CSFBodWc1M0swTXhjckVvS2piS0d6WHRBUzAxa0Y4Q3pPWnBsSnd4NUhhQVpSV19MaWhUbElJS3B3cFN5T1lSUFNlVUZmRS1TWXVmc0F4WlZWUGhMZHpVZWxaVl9wM3hyUkhoV2pReHlKazlIXzNLQ0UwNmdQUkowUVlSd1VaeWZv?oc=5",
       "why": "NVIDIA · comparecencia, chips y regulación; posible volatilidad tecnológica"
+    },
+    {
+      "id": "MACRO:fed-attempts-to-slow-inflation-without-upsetting-the-job-market",
+      "category": "MACRO",
+      "priority": 90,
+      "title": "Fed Attempts to Slow Inflation Without Upsetting the Job Market",
+      "publisher": "WSJ",
+      "publishedAt": "2026-12-18T00:06:42Z",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTElJSURoalRTS0prY183NE5DNEZOQXFYMzRMUlItRGJEY2o0MzdTX1hoV2psVkd0aXRheWhQTGxuc04xbERBLWxvajA5U0w2TDJPOHNrRlktbkRodVdTUWl6RXB0MlpHYkZrVnlfMTRrT0hYTlMzRDczdm9EWGNpbGs3WUc3Nzh5TTBtTHFNVWh4ZjZjV20zNk91QUdDSnlzeHJ6Y3VxNnRWTnhiZGhV?oc=5",
+      "why": "Política monetaria · posible volatilidad en BTC y oro"
     },
     {
       "id": "BTC:crypto-market-today-dec-17-bitcoin-surges-4-5-as-ethereum-jumps-nearly-10-on-major-sec-defi-development",
       "category": "BTC",
       "priority": 86,
       "title": "Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development",
-      "publisher": "Nasdaq",
-      "publishedAt": "2026-12-17T23:04:00Z",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOR2VlQndSRko5Ym12SEY1cU0zak1Jd1JVZ19ISUtNaUhXaGZSc2RZb1J2b0RqWWJKV0tJcmdWQjI0NTJoWHZJYlNmUnVXU2VwS3Z6a0FDMlRvMGtOZHB0MUVMUFRRc01EdmZLcFdBYkZTQXV5WElLQjhTYXplZm9QVHNWbWwzX3IzT0ZqNVRzVmxQUFdSWjhvYTZoVDdYeDR2bEh3OWNyQ1ZRZTdZWF92TlpLM1l6a0U?oc=5",
+      "publisher": "Yahoo Finance",
+      "publishedAt": "2026-12-17T23:04:06Z",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM21rbUY0aWZwbEpIMnhBeHdxeS0zMlVVbXVMTHBwTFBpa1FSS055N05JY3h4WGhKbFhsa0xWczBpakplNUhDN3loMlUyWE1QZElZMlNkcGhwNnFXQTB2QlNyMTZldDlKZUN4YmNNX3cyd1JUakkxaXFEVFAtR1hZZUVzNzJ6YjJXWWFVVUtfZlV5VXRGcHc?oc=5",
       "why": "Bitcoin · hecho noticioso, no confirmación de entrada"
     },
     {

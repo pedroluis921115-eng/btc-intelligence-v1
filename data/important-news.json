@@ -1,37 +1,27 @@
 {
-  "updatedAt": "2026-12-17T23:01:03Z",
+  "updatedAt": "2026-12-18T02:07:05Z",
   "source": "Google News RSS: links to named publishers; titles only",
   "scope": "Curated current news, not exhaustive. Headlines are not signals.",
   "coverage": "normal",
   "items": [
     {
-      "id": "NVIDIA:watch-live-lutnick-testifies-before-senators-on-nvidia-chips-and-china",
+      "id": "NVIDIA:highlights-from-howard-lutnick-s-senate-testimony-over-nvidia-chip-scandal",
       "category": "NVIDIA",
       "priority": 110,
-      "title": "Watch Live: Lutnick Testifies Before Senators on Nvidia Chips and China",
-      "publisher": "The New York Times",
-      "publishedAt": "2026-12-17T22:48:44Z",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQXBDS1NQXy1GRGQzM3FaNzdxZkhJQ1Fqa3lSUXR1dzc0SThYa252OTdoTWFWd3VNbnYxMEQ3Wl9BVldWRmFxR3M1NlZsVi0tSTF0c0hoNHpHdVY5ZWlObkFJVFB2Wk1HdGFQOXR3aDk2RDFSalh4bTA5TVZPTDY3YjJENGdiQkE4VkhlNmdHQ3BCQQ?oc=5",
+      "title": "Highlights from Howard Lutnick's Senate testimony over Nvidia chip scandal",
+      "publisher": "CBS News",
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTElTY0NYS2ppUy15SG85aEl0Q285bzY3cFZxdGQ4bHRSaVk2WF9HRjdDRFpVQlZtMUtHM1pfZ2pHN1RBQTBCVnZmOXNXQTFFQjY1SGo4aG16d0RjTmh1aTM1cUNuLXZTd183d0VNU1ZwSjdtdTBxbk9vUkRZbThpWDNjOC01YVM2MjRsMjA5OXhWeW5kVlM1UHNoWnZjY1BQS0lXdHdHQlJmd2tJalluc0FLckRQTUk?oc=5",
       "why": "NVIDIA · comparecencia, chips y regulación; posible volatilidad tecnológica"
     },
     {
-      "id": "MACRO:fed-s-goolsbee-warns-ai-driven-demand-is-fueling-persistent-inflation-risks",
-      "category": "MACRO",
-      "priority": 90,
-      "title": "Fed’s Goolsbee warns AI-driven demand is fueling persistent inflation risks",
-      "publisher": "Investing.com",
-      "publishedAt": "2026-12-17T15:37:35Z",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSzJsYXE0VmF5RkVGekZPYkpueHl6blNUTEZFMVNaek9KY0tDT1pMQlpLb25uSktTM3VoaHdoX2E2UThySlQzTnh0Tm8xRUxrMEhhNi1VQlJaemVwRWFILTFKMzdJWU5KX3ZXVjBJTURaSk1ZTHI3SXoyYTlmbGJLeG84aU5FVGNyWXNUZUc3dGtCeHZiNTRHeFc1OUpTTVNENWlvTlF1clA0cm5sRHZKMlpjRjRKWm1YUlhCeHBET1A2RTg?oc=5",
-      "why": "Política monetaria · posible volatilidad en BTC y oro"
-    },
-    {
-      "id": "BTC:ethereum-s-outperformance-of-bitcoin-hinges-on-etf-flows-and-quantum-security",
+      "id": "BTC:crypto-market-today-dec-17-bitcoin-surges-4-5-as-ethereum-jumps-nearly-10-on-major-sec-defi-development",
       "category": "BTC",
       "priority": 86,
-      "title": "Ethereum’s Outperformance of Bitcoin Hinges on ETF Flows and Quantum Security",
-      "publisher": "Investing.com",
-      "publishedAt": "2026-12-17T21:36:28Z",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLTBVTnNGNlZQVUtPY0NKaWFjYlV3VFJDc1FQdDdrVTRxajJUZTRnSDN2b250b2Y1bTdSVGE3Snl4c08zbEh4M0N2UFRzdGd3bHJEbTlJUEQtb0ZQV1BaemdnUnJGM29oZjN4SzJPQU1PSG1ncHlJYU9QOWE2SGpSY2JzbWNwbHBRcWhEemNoQkdGdmJDUl9KM2gyb0d3QXlQdVNwdWp6TGZlbTRGcW5vUkdGaUF4c3FpbTZaS0VR?oc=5",
+      "title": "Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development",
+      "publisher": "Nasdaq",
+      "publishedAt": "2026-12-17T23:04:00Z",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOR2VlQndSRko5Ym12SEY1cU0zak1Jd1JVZ19ISUtNaUhXaGZSc2RZb1J2b0RqWWJKV0tJcmdWQjI0NTJoWHZJYlNmUnVXU2VwS3Z6a0FDMlRvMGtOZHB0MUVMUFRRc01EdmZLcFdBYkZTQXV5WElLQjhTYXplZm9QVHNWbWwzX3IzT0ZqNVRzVmxQUFdSWjhvYTZoVDdYeDR2bEh3OWNyQ1ZRZTdZWF92TlpLM1l6a0U?oc=5",
       "why": "Bitcoin · hecho noticioso, no confirmación de entrada"
     },
     {

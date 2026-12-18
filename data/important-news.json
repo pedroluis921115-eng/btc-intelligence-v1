@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T08:05:26Z",
+  "updatedAt": "2026-12-18T14:55:59Z",
   "source": "Google News RSS: links to named publishers; titles only",
   "scope": "Curated current news, not exhaustive. Headlines are not signals.",
   "coverage": "normal",
@@ -35,13 +35,13 @@
       "why": "Bitcoin · hecho noticioso, no confirmación de entrada"
     },
     {
-      "id": "MACRO:cyberattacks-cloud-decline-in-us-weekly-jobless-claims-back-to-more-than-57-year-lows",
+      "id": "MACRO:cyber-attacks-are-now-making-us-jobless-claims-data-look-better-than-it-is",
       "category": "MACRO",
       "priority": 82,
-      "title": "Cyberattacks cloud decline in US weekly jobless claims back to more than 57-year lows",
-      "publisher": "Reuters",
-      "publishedAt": "2026-12-17T19:22:07Z",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc0ZKVTNqcjZhVzM4aTJTQS1LaXhFSjVJZTZsWVQ1Y3BoUVd4TXBRTE13YTg4eFVZMW5hajlpZnhBaTZ0dExzY1NVRXB3VEdRc0Z5SmRBOGhNNFRqVFZjLWptR1lRR25qNVN1UVFNc3gxX3VqZG1mc09LMGlVNGRsVFlyTUJMNFZPajdDRm9aUGNtWVBKU2NxMUhBOG45QQ?oc=5",
+      "title": "Cyber attacks are now making US jobless claims data look better than it is",
+      "publisher": "Fortune",
+      "publishedAt": "2026-12-18T11:58:00Z",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPckc1OEdSQzN4OWxsQXZfZmZzV21GTy1PM3FDUWJscEVlU2VINGJURWJTNFE2VzdIdDBxanpjaDJDQy1vVERNUU9fcVFwbWJ1Y0F4SkstWTR2b1YzOGVpaTVfb3FFQ0ZHWnNIZXlUN0c0QmE2dnpmN3ZrblQwMHBHX1NEdTB2Ykdxa3pIZA?oc=5",
       "why": "Empleo de EE. UU. · contexto macro para BTC y oro"
     }
   ]

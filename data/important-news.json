@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T14:55:59Z",
+  "updatedAt": "2026-12-18T19:40:43Z",
   "source": "Google News RSS: links to named publishers; titles only",
   "scope": "Curated current news, not exhaustive. Headlines are not signals.",
   "coverage": "normal",
@@ -15,13 +15,13 @@
       "why": "NVIDIA · comparecencia, chips y regulación; posible volatilidad tecnológica"
     },
     {
-      "id": "MACRO:fed-attempts-to-slow-inflation-without-upsetting-the-job-market",
+      "id": "MACRO:top-fed-official-warns-of-an-inflationary-mindset-as-job-candidates-reject-offers-over-pennies",
       "category": "MACRO",
       "priority": 90,
-      "title": "Fed Attempts to Slow Inflation Without Upsetting the Job Market",
-      "publisher": "WSJ",
-      "publishedAt": "2026-12-18T00:06:42Z",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTElJSURoalRTS0prY183NE5DNEZOQXFYMzRMUlItRGJEY2o0MzdTX1hoV2psVkd0aXRheWhQTGxuc04xbERBLWxvajA5U0w2TDJPOHNrRlktbkRodVdTUWl6RXB0MlpHYkZrVnlfMTRrT0hYTlMzRDczdm9EWGNpbGs3WUc3Nzh5TTBtTHFNVWh4ZjZjV20zNk91QUdDSnlzeHJ6Y3VxNnRWTnhiZGhV?oc=5",
+      "title": "Top Fed official warns of an 'inflationary mindset' as job candidates reject offers over pennies",
+      "publisher": "Fortune",
+      "publishedAt": "2026-12-18T18:17:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWEY3R2ZSOFJpdG16X1ROM2ZhcWMtSWhFVHhNQkl2RU12aUlKemd6bjJZaHh0anpiNFBqbW4xS3oyc2lIYlVsSzZGSnE1NnBodm8zaFhRTlV1UjQtTTV1WXVDcFhodDhORVFTQ2lPaGFER3VKX09UODJ2UW5EWklRazlMQU41YXF5VGNURnJNc3ltYVB6anlyMVdkOVhBaS10TGRqdDhoeEtINW1qUGMyYWxIRQ?oc=5",
       "why": "Política monetaria · posible volatilidad en BTC y oro"
     },
     {

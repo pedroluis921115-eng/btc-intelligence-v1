@@ -1,9 +1,19 @@
 {
-  "updatedAt": "2026-12-19T08:30:16Z",
+  "updatedAt": "2026-12-19T14:34:35Z",
   "source": "Google News RSS: links to named publishers; titles only",
   "scope": "Curated current news, not exhaustive. Headlines are not signals.",
   "coverage": "normal",
   "items": [
+    {
+      "id": "NVIDIA:six-takeaways-from-howard-lutnick-s-senate-hearing-on-nvidia-ai-chips",
+      "category": "NVIDIA",
+      "priority": 110,
+      "title": "Six takeaways from Howard Lutnick’s Senate hearing on Nvidia AI chips",
+      "publisher": "The Guardian",
+      "publishedAt": "2026-12-18T17:42:00Z",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQWFjb3ZWTjFMbm9CeVoxSmVTUnFPTFRqUnN1aFJ0WXhBS1hJU0RRTmFnY0xoTEtpNTdnUDBYWjBvelRIaDRveGwwVmVOdmg1TzdLd19JSmxud2o2WV9TdE9HeXpCdUczTmo5dmFrMi1USmpGaWFEY1hJTWM5eVJCMFl0dV8zWExWcVpKOA?oc=5",
+      "why": "NVIDIA · comparecencia, chips y regulación; posible volatilidad tecnológica"
+    },
     {
       "id": "MACRO:top-fed-official-warns-of-an-inflationary-mindset-as-job-candidates-reject-offers-over-pennies",
       "category": "MACRO",

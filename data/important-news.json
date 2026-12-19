@@ -1,24 +1,14 @@
 {
-  "updatedAt": "2026-12-18T23:35:06Z",
+  "updatedAt": "2026-12-19T02:35:36Z",
   "source": "Google News RSS: links to named publishers; titles only",
   "scope": "Curated current news, not exhaustive. Headlines are not signals.",
   "coverage": "normal",
   "items": [
     {
-      "id": "NVIDIA:breaking-down-lutnick-s-claims-during-his-congressional-testimony-on-nvidia-chip-scandal",
-      "category": "NVIDIA",
-      "priority": 110,
-      "title": "Breaking down Lutnick's claims during his congressional testimony on Nvidia chip scandal",
-      "publisher": "CBS News",
-      "publishedAt": "2026-12-18T00:28:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUVpPOU1aRDk3MzU5RzZ5aU15LXlDdXlvV1hHZENiYzJMaTc4UzZDY3huaGJVUW1CSFBodWc1M0swTXhjckVvS2piS0d6WHRBUzAxa0Y4Q3pPWnBsSnd4NUhhQVpSV19MaWhUbElJS3B3cFN5T1lSUFNlVUZmRS1TWXVmc0F4WlZWUGhMZHpVZWxaVl9wM3hyUkhoV2pReHlKazlIXzNLQ0UwNmdQUkowUVlSd1VaeWZv?oc=5",
-      "why": "NVIDIA · comparecencia, chips y regulación; posible volatilidad tecnológica"
-    },
-    {
       "id": "MACRO:top-fed-official-warns-of-an-inflationary-mindset-as-job-candidates-reject-offers-over-pennies",
       "category": "MACRO",
       "priority": 90,
-      "title": "Top Fed official warns of an 'inflationary mindset' as job candidates reject offers over pennies",
+      "title": "Top Fed official warns of an ‘inflationary mindset’ as job candidates reject offers over pennies",
       "publisher": "Fortune",
       "publishedAt": "2026-12-18T18:17:00Z",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWEY3R2ZSOFJpdG16X1ROM2ZhcWMtSWhFVHhNQkl2RU12aUlKemd6bjJZaHh0anpiNFBqbW4xS3oyc2lIYlVsSzZGSnE1NnBodm8zaFhRTlV1UjQtTTV1WXVDcFhodDhORVFTQ2lPaGFER3VKX09UODJ2UW5EWklRazlMQU41YXF5VGNURnJNc3ltYVB6anlyMVdkOVhBaS10TGRqdDhoeEtINW1qUGMyYWxIRQ?oc=5",

@@ -1,27 +1,17 @@
 {
-  "updatedAt": "2026-12-19T14:34:35Z",
+  "updatedAt": "2026-12-19T22:00:32Z",
   "source": "Google News RSS: links to named publishers; titles only",
   "scope": "Curated current news, not exhaustive. Headlines are not signals.",
   "coverage": "normal",
   "items": [
     {
-      "id": "NVIDIA:six-takeaways-from-howard-lutnick-s-senate-hearing-on-nvidia-ai-chips",
-      "category": "NVIDIA",
-      "priority": 110,
-      "title": "Six takeaways from Howard Lutnick’s Senate hearing on Nvidia AI chips",
-      "publisher": "The Guardian",
-      "publishedAt": "2026-12-18T17:42:00Z",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQWFjb3ZWTjFMbm9CeVoxSmVTUnFPTFRqUnN1aFJ0WXhBS1hJU0RRTmFnY0xoTEtpNTdnUDBYWjBvelRIaDRveGwwVmVOdmg1TzdLd19JSmxud2o2WV9TdE9HeXpCdUczTmo5dmFrMi1USmpGaWFEY1hJTWM5eVJCMFl0dV8zWExWcVpKOA?oc=5",
-      "why": "NVIDIA · comparecencia, chips y regulación; posible volatilidad tecnológica"
-    },
-    {
-      "id": "MACRO:top-fed-official-warns-of-an-inflationary-mindset-as-job-candidates-reject-offers-over-pennies",
+      "id": "MACRO:fed-s-bowman-i-am-more-focused-on-upside-risks-to-inflation",
       "category": "MACRO",
       "priority": 90,
-      "title": "Top Fed official warns of an ‘inflationary mindset’ as job candidates reject offers over pennies",
-      "publisher": "Fortune",
-      "publishedAt": "2026-12-18T18:17:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWEY3R2ZSOFJpdG16X1ROM2ZhcWMtSWhFVHhNQkl2RU12aUlKemd6bjJZaHh0anpiNFBqbW4xS3oyc2lIYlVsSzZGSnE1NnBodm8zaFhRTlV1UjQtTTV1WXVDcFhodDhORVFTQ2lPaGFER3VKX09UODJ2UW5EWklRazlMQU41YXF5VGNURnJNc3ltYVB6anlyMVdkOVhBaS10TGRqdDhoeEtINW1qUGMyYWxIRQ?oc=5",
+      "title": "Fed’s Bowman: I Am More Focused on Upside Risks to Inflation",
+      "publisher": "WSJ",
+      "publishedAt": "2026-12-19T20:04:31Z",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZkhaS2F2ajlRMGJ2YUZucU10X0tUaEwzenB6SHJieEJOLVhCYUNqUWdYeC1LeEM5NjcwZjBHN05MRHdCbFJ6cVBTeHh1Sk1CcW5RcUN5VmxWUnlybXljWVFCaXlDcEY0ZlFMbDhlRVU0X1BGb0hJS1UtX0NrVF9VeHpfYmFQNWZGQXZ0TzZCcUZNeHpLSHpNV1RsTjZjQ1dnbDVfZk9nRHV6eWdGQm5lbQ?oc=5",
       "why": "Política monetaria · posible volatilidad en BTC y oro"
     }
   ]

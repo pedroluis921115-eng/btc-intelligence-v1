@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-19T22:00:32Z",
+  "updatedAt": "2026-12-20T00:48:23Z",
   "source": "Google News RSS: links to named publishers; titles only",
   "scope": "Curated current news, not exhaustive. Headlines are not signals.",
   "coverage": "normal",
   "items": [
     {
-      "id": "MACRO:fed-s-bowman-i-am-more-focused-on-upside-risks-to-inflation",
+      "id": "MACRO:fed-to-look-beyond-moderation-in-preferred-inflation-gauge",
       "category": "MACRO",
       "priority": 90,
-      "title": "Fed’s Bowman: I Am More Focused on Upside Risks to Inflation",
-      "publisher": "WSJ",
-      "publishedAt": "2026-12-19T20:04:31Z",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZkhaS2F2ajlRMGJ2YUZucU10X0tUaEwzenB6SHJieEJOLVhCYUNqUWdYeC1LeEM5NjcwZjBHN05MRHdCbFJ6cVBTeHh1Sk1CcW5RcUN5VmxWUnlybXljWVFCaXlDcEY0ZlFMbDhlRVU0X1BGb0hJS1UtX0NrVF9VeHpfYmFQNWZGQXZ0TzZCcUZNeHpLSHpNV1RsTjZjQ1dnbDVfZk9nRHV6eWdGQm5lbQ?oc=5",
+      "title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
+      "publisher": "Yahoo Finance",
+      "publishedAt": "2026-12-19T21:00:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWVNDclA0QVNqdjJMTGkwUWVpYkJaMlFHeVZoZXozTkhKX045aWhNb1FIRk1UbVVoa3ZMZ1VIbWE3ZnZiNm5sbGVSbVFUcTU3cUpCY3hQZVIxSjRfSVMxb2ZlQlEydXladWE1WDI2bnhOdmVURWMtMGpjQ1ZuX0lHY29LcWRvTDNReGVQeDdrSUgwUC04ZHJPdkFfXzl1OEk5cHFj?oc=5",
       "why": "Política monetaria · posible volatilidad en BTC y oro"
     }
   ]

@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-20T17:12:16Z",
+  "updatedAt": "2026-12-21T00:21:27Z",
   "source": "Google News RSS: links to named publishers; titles only",
   "scope": "Curated current news, not exhaustive. Headlines are not signals.",
   "coverage": "normal",
   "items": [
     {
-      "id": "MACRO:fed-to-look-beyond-moderation-in-preferred-inflation-gauge",
-      "category": "MACRO",
-      "priority": 90,
-      "title": "Fed to Look Beyond Moderation in Preferred Inflation Gauge",
-      "publisher": "Yahoo Finance",
-      "publishedAt": "2026-12-19T21:00:00Z",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWVNDclA0QVNqdjJMTGkwUWVpYkJaMlFHeVZoZXozTkhKX045aWhNb1FIRk1UbVVoa3ZMZ1VIbWE3ZnZiNm5sbGVSbVFUcTU3cUpCY3hQZVIxSjRfSVMxb2ZlQlEydXladWE1WDI2bnhOdmVURWMtMGpjQ1ZuX0lHY29LcWRvTDNReGVQeDdrSUgwUC04ZHJPdkFfXzl1OEk5cHFj?oc=5",
-      "why": "Política monetaria · posible volatilidad en BTC y oro"
+      "id": "NVIDIA:us-senate-passes-export-control-legislation-amid-nvidia-concerns",
+      "category": "NVIDIA",
+      "priority": 110,
+      "title": "US Senate passes export-control legislation amid Nvidia concerns",
+      "publisher": "Reuters",
+      "publishedAt": "2026-12-20T22:33:00Z",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
+      "why": "NVIDIA · comparecencia, chips y regulación; posible volatilidad tecnológica"
     }
   ]
 }

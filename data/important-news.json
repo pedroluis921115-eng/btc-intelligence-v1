@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-21T16:04:56Z",
+  "updatedAt": "2026-12-21T22:57:41Z",
   "source": "Google News RSS: links to named publishers; titles only",
   "scope": "Curated current news, not exhaustive. Headlines are not signals.",
   "coverage": "normal",
   "items": [
     {
-      "id": "NVIDIA:us-senate-passes-export-control-legislation-amid-nvidia-concerns",
+      "id": "NVIDIA:congress-just-made-it-harder-to-sell-nvidia-chips-to-china-here-s-what-s-in-the-bill",
       "category": "NVIDIA",
       "priority": 110,
-      "title": "US Senate passes export-control legislation amid Nvidia concerns",
-      "publisher": "Reuters",
-      "publishedAt": "2026-12-21T12:57:22Z",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
+      "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+      "publisher": "NPR",
+      "publishedAt": "2026-12-21T22:29:58Z",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYmJ4VzZpZTlQM1ItN0RjTWZaSW9BMDFVQWlrNVJiRVpVZTg2cVBiTUV1T0RpWWYzN2piLWdncEoxVVVuQ0dsTE5wLXg2TktWZmVZQmhfX0dpVGxwZ1F0WWRIVTVoYVdfcVgwMzUwN3NISXlNSEsxOFotUGxLX24yMU0tQi1LeVpBZmE4UGRaaw?oc=5",
       "why": "NVIDIA · comparecencia, chips y regulación; posible volatilidad tecnológica"
     },
     {

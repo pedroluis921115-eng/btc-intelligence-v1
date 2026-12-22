@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T03:50:06Z",
+  "updatedAt": "2026-12-22T11:22:38Z",
   "source": "Google News RSS: links to named publishers; titles only",
   "scope": "Curated current news, not exhaustive. Headlines are not signals.",
   "coverage": "normal",
@@ -13,16 +13,6 @@
       "publishedAt": "2026-12-21T22:29:58Z",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYmJ4VzZpZTlQM1ItN0RjTWZaSW9BMDFVQWlrNVJiRVpVZTg2cVBiTUV1T0RpWWYzN2piLWdncEoxVVVuQ0dsTE5wLXg2TktWZmVZQmhfX0dpVGxwZ1F0WWRIVTVoYVdfcVgwMzUwN3NISXlNSEsxOFotUGxLX24yMU0tQi1LeVpBZmE4UGRaaw?oc=5",
       "why": "NVIDIA · comparecencia, chips y regulación; posible volatilidad tecnológica"
-    },
-    {
-      "id": "MACRO:ny-fed-survey-finds-wage-needed-to-accept-new-job-at-record-high",
-      "category": "MACRO",
-      "priority": 90,
-      "title": "NY Fed survey finds wage needed to accept new job at record high",
-      "publisher": "Reuters",
-      "publishedAt": "2026-12-21T18:29:58Z",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLUY4Ym9VM1FQNWpueXRCZXlaSExORWRnbDJWaGdGMjVscG9iUlpKOHU1d2Q4QkowbTdtdUVZMm5ycWFvS0NyNzN2aWJRVXNwTXVfUmd5cWFHMXZVTDJHaS0xV2pJNTctMTYweEZwOE5wZlM4dmY2UldLc0Y2eDdoWnc0WTlBRy1DREViOGZoeWw5WXRqSldYeFpvanNhT1ZYVVgzMHhSS193aVEtdXc?oc=5",
-      "why": "Política monetaria · posible volatilidad en BTC y oro"
     }
   ]
 }

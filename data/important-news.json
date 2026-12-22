@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T22:57:41Z",
+  "updatedAt": "2026-12-22T03:50:06Z",
   "source": "Google News RSS: links to named publishers; titles only",
   "scope": "Curated current news, not exhaustive. Headlines are not signals.",
   "coverage": "normal",
@@ -15,13 +15,13 @@
       "why": "NVIDIA · comparecencia, chips y regulación; posible volatilidad tecnológica"
     },
     {
-      "id": "MACRO:us-stock-market-today-s-p-500-futures-climb-on-fed-hike-odds-and-inflation-test",
+      "id": "MACRO:ny-fed-survey-finds-wage-needed-to-accept-new-job-at-record-high",
       "category": "MACRO",
       "priority": 90,
-      "title": "US Stock Market Today: S&P 500 Futures Climb On Fed Hike Odds And Inflation Test",
-      "publisher": "Yahoo Finance",
-      "publishedAt": "2026-12-21T13:07:56Z",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRTNMaTZENkdJUXcxTDlZRnFwQk1YRng1bFpZM18wc21JUGVLaDhTNEFuRHRFZnNzR05JblNSODR3el82UGFWSTVZZTJxM0s1eHVQdEFJX0dYZlBPOUVTSjlFdjlWU1FCMk0wdzh3SWRFLTZidUZXNFdHVDYwX1FXLVhuWTI0MXZNblgtNHZHeXBhZw?oc=5",
+      "title": "NY Fed survey finds wage needed to accept new job at record high",
+      "publisher": "Reuters",
+      "publishedAt": "2026-12-21T18:29:58Z",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLUY4Ym9VM1FQNWpueXRCZXlaSExORWRnbDJWaGdGMjVscG9iUlpKOHU1d2Q4QkowbTdtdUVZMm5ycWFvS0NyNzN2aWJRVXNwTXVfUmd5cWFHMXZVTDJHaS0xV2pJNTctMTYweEZwOE5wZlM4dmY2UldLc0Y2eDdoWnc0WTlBRy1DREViOGZoeWw5WXRqSldYeFpvanNhT1ZYVVgzMHhSS193aVEtdXc?oc=5",
       "why": "Política monetaria · posible volatilidad en BTC y oro"
     }
   ]

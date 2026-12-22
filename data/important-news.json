@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-22T11:22:38Z",
+  "updatedAt": "2026-12-22T18:13:54Z",
   "source": "Google News RSS: links to named publishers; titles only",
   "scope": "Curated current news, not exhaustive. Headlines are not signals.",
   "coverage": "normal",
   "items": [
     {
-      "id": "NVIDIA:congress-just-made-it-harder-to-sell-nvidia-chips-to-china-here-s-what-s-in-the-bill",
+      "id": "NVIDIA:house-unanimously-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trump-s-desk",
       "category": "NVIDIA",
       "priority": 110,
-      "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
-      "publisher": "NPR",
-      "publishedAt": "2026-12-21T22:29:58Z",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYmJ4VzZpZTlQM1ItN0RjTWZaSW9BMDFVQWlrNVJiRVpVZTg2cVBiTUV1T0RpWWYzN2piLWdncEoxVVVuQ0dsTE5wLXg2TktWZmVZQmhfX0dpVGxwZ1F0WWRIVTVoYVdfcVgwMzUwN3NISXlNSEsxOFotUGxLX24yMU0tQi1LeVpBZmE4UGRaaw?oc=5",
+      "title": "House unanimously passes export control legislation after Nvidia hearings, bill heads to Trump's desk",
+      "publisher": "Yahoo Finance",
+      "publishedAt": "2026-12-22T11:39:37Z",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWl9PMDRQWEtVNVRkWldjbERnNXg1aGplR1RsVUlPV3hfcm9XN0drUC1HS3l4Q01QTV9JMy0xbWwyeERlN01hZS12YXZ6cXM5VTg0Um95SFBzRW1rYUZYdi1BQ0RVZW5FZndSUkFDc2RQNEFZeTlRZk9EYlU5MkdLbExvbzkwMV9abE15ZWpRdmhMb2ZUVnJCTEdXQzlyb00za1g1NWhFeFVWdklkWHY0TkQ5Wk9sMGNzZENIdzYwYzhIbFg5X1JERkZHVUQxM3RaVWUxaUZUaFk0QUNMRm9BVTZ4YnBRUWpmclExZg?oc=5",
       "why": "NVIDIA · comparecencia, chips y regulación; posible volatilidad tecnológica"
     }
   ]

@@ -1,18 +1,38 @@
 {
-  "updatedAt": "2026-12-22T23:30:06Z",
+  "updatedAt": "2026-12-23T22:49:47Z",
   "source": "Google News RSS: links to named publishers; titles only",
   "scope": "Curated current news, not exhaustive. Headlines are not signals.",
   "coverage": "normal",
   "items": [
     {
-      "id": "NVIDIA:house-unanimously-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trump-s-desk",
+      "id": "NVIDIA:see-how-jensen-huang-s-affair-magnified-the-u-s-china-battle-for-nvidia-s-a-i-chips",
       "category": "NVIDIA",
       "priority": 110,
-      "title": "House unanimously passes export control legislation after Nvidia hearings, bill heads to Trump's desk",
-      "publisher": "Yahoo Finance",
-      "publishedAt": "2026-12-22T11:39:37Z",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWl9PMDRQWEtVNVRkWldjbERnNXg1aGplR1RsVUlPV3hfcm9XN0drUC1HS3l4Q01QTV9JMy0xbWwyeERlN01hZS12YXZ6cXM5VTg0Um95SFBzRW1rYUZYdi1BQ0RVZW5FZndSUkFDc2RQNEFZeTlRZk9EYlU5MkdLbExvbzkwMV9abE15ZWpRdmhMb2ZUVnJCTEdXQzlyb00za1g1NWhFeFVWdklkWHY0TkQ5Wk9sMGNzZENIdzYwYzhIbFg5X1JERkZHVUQxM3RaVWUxaUZUaFk0QUNMRm9BVTZ4YnBRUWpmclExZg?oc=5",
+      "title": "See How Jensen Huang’s Affair Magnified the U.S.-China Battle for Nvidia’s A.I. Chips",
+      "publisher": "The New York Times",
+      "publishedAt": "2026-12-23T20:02:29Z",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWHdDdDNUTGdKYnBuWVdzYlF6MUlvN05pZHZ4TGJtb2JEcVIxM1Y5elZ0U1hFMGdTMnp0SnMzZEFvVVk1R2lkYkJWY3hwLW4waFg0NXZSc1BGZFRfWWk4M2kyOWJKMXo2NTVtazA3b1FSZ2JsRG9VeUFUOW1HSjNXSlpxdmxxMVV6T3JjQThPTURFenk2ZTlydXBVbWZTUQ?oc=5",
       "why": "NVIDIA · comparecencia, chips y regulación; posible volatilidad tecnológica"
+    },
+    {
+      "id": "MACRO:gasoline-tempers-monthly-us-pce-inflation-but-price-pressures-remain-elevated",
+      "category": "MACRO",
+      "priority": 93,
+      "title": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated",
+      "publisher": "Reuters",
+      "publishedAt": "2026-12-23T18:39:18Z",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHZ4Nmp6YmlIN29faEJFVHN4S2FMMzhiN0Y3YUQyeDUxdU5mNmFndjkzYmFTY1dsUEt6S052WW1LazloY3lsNlp5RzBMZmFQWmRzWG94ZGJiVXN1VkpRMzJrUTdvS1JiYzV6U01JS2dFXzhxTmFFUHBqOWd3RXoySWExZzdybW1kckxzMFpRdGZVdE0?oc=5",
+      "why": "Inflación · contexto macro, no dirección predeterminada"
+    },
+    {
+      "id": "MACRO:sticky-us-inflation-keeps-fed-on-track-for-2027-rate-hikes",
+      "category": "MACRO",
+      "priority": 90,
+      "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes",
+      "publisher": "Reuters",
+      "publishedAt": "2026-12-23T14:26:25Z",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVDRRWHVwVV9YWWJHc1FpQ0JiMWx2M1hSS2xIbkc5dVdqaDYzeGc4XzRMUVozMTBpZWdGc0E3TWVCdEtzSkpNZ3VDNTJBandZZzNPOC0zanc5MVNkc3VGZFI0aTdELU9TVTNreE5vVUY0MUZzWnNIMjI1SHRFcEwtdEc1a0FZYjVnb05RMnhaS3g3R2c5?oc=5",
+      "why": "Política monetaria · posible volatilidad en BTC y oro"
     }
   ]
 }

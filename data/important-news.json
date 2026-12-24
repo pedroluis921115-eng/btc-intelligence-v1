@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T10:52:26Z",
+  "updatedAt": "2026-12-24T17:39:13Z",
   "source": "Google News RSS: links to named publishers; titles only",
   "scope": "Curated current news, not exhaustive. Headlines are not signals.",
   "coverage": "normal",
@@ -10,7 +10,7 @@
       "priority": 110,
       "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
       "publisher": "Reuters",
-      "publishedAt": "2026-12-23T17:51:13Z",
+      "publishedAt": "2026-12-24T12:57:32Z",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa2hCTXVSTTg0bzN2cXJPVnhOX2pxeUExWVVlMW5GNWowYlpiWWI3dklZcWFEVG9GRTZRY0xXTUpGcGk5dUNyaFE4QW1CZ1ZtWDY0Q25wTEtvZGJ6ZWVYTHNGN3JlTGNfd0NSZ3RvNjQ4eXh3eGtRcDY1SzZaZ2VSc1NvXzNVZTRubndMQUxZcFU3N1VKNVFlZXFzRVVjRFBwSUQzOTREVml4cG5RT01xX0RMSEtkNlhtMEZrbkcyT1VFbWtHQU9Hd2Z6QjY?oc=5",
       "why": "NVIDIA · comparecencia, chips y regulación; posible volatilidad tecnológica"
     },
@@ -19,9 +19,9 @@
       "category": "MACRO",
       "priority": 93,
       "title": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated",
-      "publisher": "Yahoo Finance",
-      "publishedAt": "2026-12-23T18:38:21Z",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWEFxNUJMTm56U0hnek9iNFFCN2ZLVmdCZWhwZnd3cVA4Mnc4ZXNZSHpfNk9DMEV3MExlanJ0cHRfQlF3dWdRREdPNk5MTjhyZ2dRbURpYjNCWXVBbGFSMDhCUW82UkZkaVk1cGlsNkVES0dOYldIYzNCNlRReDJHZEdlbmZMejlwaUtXQzI1bFNvRkZPeDlLWW9RNHdWTXA2ZWc?oc=5",
+      "publisher": "Reuters",
+      "publishedAt": "2026-12-23T23:39:48Z",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHZ4Nmp6YmlIN29faEJFVHN4S2FMMzhiN0Y3YUQyeDUxdU5mNmFndjkzYmFTY1dsUEt6S052WW1LazloY3lsNlp5RzBMZmFQWmRzWG94ZGJiVXN1VkpRMzJrUTdvS1JiYzV6U01JS2dFXzhxTmFFUHBqOWd3RXoySWExZzdybW1kckxzMFpRdGZVdE0?oc=5",
       "why": "Inflación · contexto macro, no dirección predeterminada"
     },
     {

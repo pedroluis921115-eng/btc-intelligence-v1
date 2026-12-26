@@ -1,37 +1,17 @@
 {
-  "updatedAt": "2026-12-24T22:45:20Z",
+  "updatedAt": "2026-12-26T08:59:51Z",
   "source": "Google News RSS: links to named publishers; titles only",
   "scope": "Curated current news, not exhaustive. Headlines are not signals.",
   "coverage": "normal",
   "items": [
     {
-      "id": "NVIDIA:after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions",
-      "category": "NVIDIA",
-      "priority": 110,
-      "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
-      "publisher": "Reuters",
-      "publishedAt": "2026-12-24T12:57:32Z",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa2hCTXVSTTg0bzN2cXJPVnhOX2pxeUExWVVlMW5GNWowYlpiWWI3dklZcWFEVG9GRTZRY0xXTUpGcGk5dUNyaFE4QW1CZ1ZtWDY0Q25wTEtvZGJ6ZWVYTHNGN3JlTGNfd0NSZ3RvNjQ4eXh3eGtRcDY1SzZaZ2VSc1NvXzNVZTRubndMQUxZcFU3N1VKNVFlZXFzRVVjRFBwSUQzOTREVml4cG5RT01xX0RMSEtkNlhtMEZrbkcyT1VFbWtHQU9Hd2Z6QjY?oc=5",
-      "why": "NVIDIA · comparecencia, chips y regulación; posible volatilidad tecnológica"
-    },
-    {
-      "id": "MACRO:gasoline-tempers-monthly-us-pce-inflation-but-price-pressures-remain-elevated",
-      "category": "MACRO",
-      "priority": 93,
-      "title": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated",
-      "publisher": "Reuters",
-      "publishedAt": "2026-12-23T23:39:48Z",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHZ4Nmp6YmlIN29faEJFVHN4S2FMMzhiN0Y3YUQyeDUxdU5mNmFndjkzYmFTY1dsUEt6S052WW1LazloY3lsNlp5RzBMZmFQWmRzWG94ZGJiVXN1VkpRMzJrUTdvS1JiYzV6U01JS2dFXzhxTmFFUHBqOWd3RXoySWExZzdybW1kckxzMFpRdGZVdE0?oc=5",
-      "why": "Inflación · contexto macro, no dirección predeterminada"
-    },
-    {
-      "id": "MACRO:sticky-us-inflation-keeps-fed-on-track-for-2027-rate-hikes-by-reuters",
+      "id": "MACRO:u-s-treasury-yield-spread-narrows-to-two-year-low-on-prospect-of-more-fed-hikes",
       "category": "MACRO",
       "priority": 90,
-      "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes By Reuters",
-      "publisher": "Investing.com",
-      "publishedAt": "2026-12-24T00:28:56Z",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeDYwSElScUNFVktBOF9hMTUwaTMxNTRXaWxINVJ6eDRJU2R5TGFGUlBhMExhdHFSWDBRMndLZE9rTmFJN0Z0UUgzSUIyVmg5MlRESVJ5emdxOHA0TDB4TzR3VlVEQjdPc3N5dzV2dlQwM2hnY1YzT0Ruc09IV0V5QmpMUmdaclpvQzhFcDNPRHJlVjkwYlJSbnlhVl8wdw?oc=5",
+      "title": "U.S. Treasury Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes",
+      "publisher": "WSJ",
+      "publishedAt": "2026-12-26T06:07:17Z",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdFpLSko1elFWcGx0Z2FKazVaWl9ad1FuMWhwaE9oclFaQzUtSkdudXhSUXR1eGl5SlkyUHRESzlBcFhaY0VicWViX09oLVlGNWVjQmpNNnA4Vk5qWGFuc2FyZ0lHSjRwQ0FGbGVTWWdYMEx2UzRwTkNVMHVoUHBQUk8yZERZNGhEZHgzV2RTbTVxWDVLSEhkQUhJQ3NHWVY2aDUxaTc0bkJ4eEdwN1p1WXU4emNBWWNLQVR4SjNwOA?oc=5",
       "why": "Política monetaria · posible volatilidad en BTC y oro"
     }
   ]

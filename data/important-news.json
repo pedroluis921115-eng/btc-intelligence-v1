@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-28T08:49:43Z",
+  "updatedAt": "2026-12-28T19:57:32Z",
   "source": "Google News RSS: links to named publishers; titles only",
   "scope": "Curated current news, not exhaustive. Headlines are not signals.",
   "coverage": "normal",
   "items": [
     {
-      "id": "MACRO:wall-st-week-ahead-investors-eye-fed-minutes-to-close-out-volatile-us-stocks-year",
+      "id": "MACRO:despite-launching-a-precision-strike-on-cuba-overnight-trump-says-the-fed-is-our-country-s-biggest-and-most-da",
       "category": "MACRO",
       "priority": 90,
-      "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year",
-      "publisher": "Reuters",
-      "publishedAt": "2026-12-28T01:28:50Z",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaEVOMlNKclRQcGxOSU1fTkhrQmRvc2FiQ2FiQ2c1TTNUUy1JcUR5QndOMHZhSFFjQ2JUNXFJMUhRQjdSVG50WjJySFVQcy1sUzZXRTU1NUJqQ0ZXazhSN0p1NXRTLV9VS2ZiLXBEMTdUbF90cTlXWEFfc0RXaXFBdGJIX2FqZ3BUcFc1emlKd0E1MEtVbnpaVTZpTEJqR1d1clZWaXBIUmZhNGJDS2N3QUJxMFg4SmNlWnBTSnpkOHY?oc=5",
+      "title": "Despite launching a ‘precision strike’ on Cuba overnight, Trump says the Fed ‘is our country’s biggest and most dangerous enemy’",
+      "publisher": "Fortune",
+      "publishedAt": "2026-12-28T12:51:00Z",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZEFzUXRwTEstQkRlZTdiZU9WV3R0ZElOdG1TQUYzTVZPenpsNkVqWXdyNUlINlFhQ003RGUzcGVGdEZMTUxqcm1KWVUzeWlhYXIwSEZxQmN1TTdJZ3NJNllqMFJiME9jZlVsOEgzWlQ4NUpPWjlkSkVDTllnZWZrUWdYXzB2RlNDSHVGNkFZN1pPUm52SVR4cFN2QlY?oc=5",
       "why": "Política monetaria · posible volatilidad en BTC y oro"
     }
   ]

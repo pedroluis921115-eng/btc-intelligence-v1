@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T02:54:04Z",
+  "updatedAt": "2026-12-29T10:45:17Z",
   "source": "Google News RSS: links to named publishers; titles only",
   "scope": "Curated current news, not exhaustive. Headlines are not signals.",
   "coverage": "normal",
@@ -13,6 +13,16 @@
       "publishedAt": "2026-12-28T12:51:00Z",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZEFzUXRwTEstQkRlZTdiZU9WV3R0ZElOdG1TQUYzTVZPenpsNkVqWXdyNUlINlFhQ003RGUzcGVGdEZMTUxqcm1KWVUzeWlhYXIwSEZxQmN1TTdJZ3NJNllqMFJiME9jZlVsOEgzWlQ4NUpPWjlkSkVDTllnZWZrUWdYXzB2RlNDSHVGNkFZN1pPUm52SVR4cFN2QlY?oc=5",
       "why": "Política monetaria · posible volatilidad en BTC y oro"
+    },
+    {
+      "id": "BTC:bitcoin-lost-nearly-half-its-value-this-year-why-are-most-etf-investors-still-holding-on-",
+      "category": "BTC",
+      "priority": 86,
+      "title": "Bitcoin Lost Nearly Half Its Value This Year — Why Are Most ETF Investors Still Holding On?",
+      "publisher": "Yahoo Finance",
+      "publishedAt": "2026-12-29T06:41:36Z",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbFdZTElUclBWM3F4NFZPVFBXVFBRUFBUSnVIU2hWcEZzeXZ1WWZXXzhEajZvcjNjLWhoVko0dDlmYXlobGgzUndvQWVTell3UUVwY1BQY0gxdnZIcUV6TGMzMTY3TER3NTZ4MGEzN2ZPUm9UTkpQdjlRb2JCakR6M2tUZEM0elQ4cHRnclpFTUhOT2FWai0xMlBnaw?oc=5",
+      "why": "Bitcoin · hecho noticioso, no confirmación de entrada"
     }
   ]
 }

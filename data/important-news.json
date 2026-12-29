@@ -1,27 +1,17 @@
 {
-  "updatedAt": "2026-12-29T10:45:17Z",
+  "updatedAt": "2026-12-29T18:44:25Z",
   "source": "Google News RSS: links to named publishers; titles only",
   "scope": "Curated current news, not exhaustive. Headlines are not signals.",
   "coverage": "normal",
   "items": [
     {
-      "id": "MACRO:despite-launching-a-precision-strike-on-cuba-overnight-trump-says-the-fed-is-our-country-s-biggest-and-most-da",
-      "category": "MACRO",
-      "priority": 90,
-      "title": "Despite launching a ‘precision strike’ on Cuba overnight, Trump says the Fed ‘is our country’s biggest and most dangerous enemy’",
-      "publisher": "Fortune",
-      "publishedAt": "2026-12-28T12:51:00Z",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZEFzUXRwTEstQkRlZTdiZU9WV3R0ZElOdG1TQUYzTVZPenpsNkVqWXdyNUlINlFhQ003RGUzcGVGdEZMTUxqcm1KWVUzeWlhYXIwSEZxQmN1TTdJZ3NJNllqMFJiME9jZlVsOEgzWlQ4NUpPWjlkSkVDTllnZWZrUWdYXzB2RlNDSHVGNkFZN1pPUm52SVR4cFN2QlY?oc=5",
-      "why": "Política monetaria · posible volatilidad en BTC y oro"
-    },
-    {
-      "id": "BTC:bitcoin-lost-nearly-half-its-value-this-year-why-are-most-etf-investors-still-holding-on-",
+      "id": "BTC:bitcoin-pinned-below-49-000-as-weak-spot-demand-etf-outflows-weigh",
       "category": "BTC",
       "priority": 86,
-      "title": "Bitcoin Lost Nearly Half Its Value This Year — Why Are Most ETF Investors Still Holding On?",
-      "publisher": "Yahoo Finance",
-      "publishedAt": "2026-12-29T06:41:36Z",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbFdZTElUclBWM3F4NFZPVFBXVFBRUFBUSnVIU2hWcEZzeXZ1WWZXXzhEajZvcjNjLWhoVko0dDlmYXlobGgzUndvQWVTell3UUVwY1BQY0gxdnZIcUV6TGMzMTY3TER3NTZ4MGEzN2ZPUm9UTkpQdjlRb2JCakR6M2tUZEM0elQ4cHRnclpFTUhOT2FWai0xMlBnaw?oc=5",
+      "title": "Bitcoin pinned below $49,000 as weak spot demand, ETF outflows weigh",
+      "publisher": "Investing.com",
+      "publishedAt": "2026-12-29T11:36:22Z",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOd3hUVHNZSmpBeWp3RnZjakg4X01CdjBlTXFZQzRTMlo2WDg0OVBjZm1WVVkzdzZsS2RHWjF0VnRfLWdVdlh0SUZwV0RhSFlnX1NORWFrR2NfWDMtcU5XN25fOWFXMFpLa0FTbmNMLVBOZTlGUGxkWHl0dEFRZDBseWk5eF80VGZJUi1uWGZrcmhYUk5Eblo4RXpIeDh5MGhtWWRWeDlYNUJNSUhjeENZWjF3V1E0U2NaS0tlZ2F1T0xYMzkwVVMtVQ?oc=5",
       "why": "Bitcoin · hecho noticioso, no confirmación de entrada"
     }
   ]

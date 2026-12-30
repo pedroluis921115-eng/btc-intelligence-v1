@@ -1,9 +1,19 @@
 {
-  "updatedAt": "2026-12-29T18:44:25Z",
+  "updatedAt": "2026-12-30T00:25:19Z",
   "source": "Google News RSS: links to named publishers; titles only",
   "scope": "Curated current news, not exhaustive. Headlines are not signals.",
   "coverage": "normal",
   "items": [
+    {
+      "id": "MACRO:key-questions-facing-the-federal-reserve-in-2027-from-inflation-to-interest-rates",
+      "category": "MACRO",
+      "priority": 90,
+      "title": "Key questions facing the Federal Reserve in 2027, from inflation to interest rates",
+      "publisher": "CBS News",
+      "publishedAt": "2026-12-29T19:29:14Z",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSSFlVamRIbDZtN29oNFlQWWY2Y2xMNXRtZmUyc1liYU5XRmVQRzNTX3ZBdHN1V0RjeFRidGh1ZDZGUm5DSkQ4VV9MTDgwM2dpQTAtMjhNZUYwN1lFVGtzdnhSNl9iSk1TZ1dRNmN0Wjl3Zw?oc=5",
+      "why": "Política monetaria · posible volatilidad en BTC y oro"
+    },
     {
       "id": "BTC:bitcoin-pinned-below-49-000-as-weak-spot-demand-etf-outflows-weigh",
       "category": "BTC",

@@ -1,17 +1,27 @@
 {
-  "updatedAt": "2026-12-30T00:25:19Z",
+  "updatedAt": "2026-12-30T07:09:01Z",
   "source": "Google News RSS: links to named publishers; titles only",
   "scope": "Curated current news, not exhaustive. Headlines are not signals.",
   "coverage": "normal",
   "items": [
     {
-      "id": "MACRO:key-questions-facing-the-federal-reserve-in-2027-from-inflation-to-interest-rates",
+      "id": "MACRO:russia-s-services-sector-contracts-at-fastest-pace-since-september-2025-pmi-shows",
+      "category": "MACRO",
+      "priority": 105,
+      "title": "Russia's services sector contracts at fastest pace since September 2025, PMI shows",
+      "publisher": "Reuters",
+      "publishedAt": "2026-12-30T06:08:06Z",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaU1VdGRYWkFpOXg3czk5MWduTXJFWUE3ell2OUxVYnhZMV9MVmNmLUZHbmRycXpOZTBSWTZkeGN4cV9CTEtfSzRaenBuMENWVGVmdU5Sb2hfZURZSURKbE5LWkRoMkpfRUdUT01Xb2dZMWE3cldPZW5zaFFlOHVVTk1Xb1YyWm9uOGJlcUNHdk9tY082dmY4Y3ZxaFl5RHdBYUxOcWtpMXpvTVZILUU2Qy1SdmEwbFhqTUNVcHMxODhqODVUcUVN?oc=5",
+      "why": "ISM servicios de EE. UU. · expectativas sobre actividad y tipos de interés"
+    },
+    {
+      "id": "MACRO:u-s-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited",
       "category": "MACRO",
       "priority": 90,
-      "title": "Key questions facing the Federal Reserve in 2027, from inflation to interest rates",
-      "publisher": "CBS News",
-      "publishedAt": "2026-12-29T19:29:14Z",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBSSFlVamRIbDZtN29oNFlQWWY2Y2xMNXRtZmUyc1liYU5XRmVQRzNTX3ZBdHN1V0RjeFRidGh1ZDZGUm5DSkQ4VV9MTDgwM2dpQTAtMjhNZUYwN1lFVGtzdnhSNl9iSk1TZ1dRNmN0Wjl3Zw?oc=5",
+      "title": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited",
+      "publisher": "Yahoo Finance",
+      "publishedAt": "2026-12-30T00:45:00Z",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZktPVS10SDFCXzdTY252bWFwUmIzTjRDZkJza0JfODV3aXBkamlXdDZyRW91dGRZVjBmSTk5Nm01UWg3TFVDRE1TN0pON3RfeTJ5WHJiWDJ2dVcxb0NvWmU3NjdPVXd2cEJNQU1oT0lsTU5WZkpCTmdVTWZEUGt3SGV5VUFnRnk2YkNzbURaSkhELUVzd2c?oc=5",
       "why": "Política monetaria · posible volatilidad en BTC y oro"
     },
     {

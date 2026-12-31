@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-31T09:16:09Z",
+  "updatedAt": "2026-12-31T17:28:35Z",
   "source": "Google News RSS: links to named publishers; titles only",
   "scope": "Curated current news, not exhaustive. Headlines are not signals.",
   "coverage": "normal",
   "items": [
     {
-      "id": "MACRO:crypto-market-today-dec-30-bitcoin-holds-above-48-000-as-the-fed-signals-more-pain-ahead",
+      "id": "MACRO:worried-about-cyberattacks-data-centers-and-ai-so-is-the-fed-",
       "category": "MACRO",
       "priority": 90,
-      "title": "Crypto Market Today, Dec. 30: Bitcoin Holds Above $48,000 as the Fed Signals More Pain Ahead",
-      "publisher": "Yahoo Finance",
-      "publishedAt": "2026-12-30T22:37:02Z",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaWRvTEZqaTBodjBmSnFaSHl4WVNoOHcyb0NNTjFSMFRfVnlhZGYzb1ZnenFNb1RFaURheGRjbkpzMVJDUjJYX1RYUTFaU1VOajQ3Z2tleW1UMzRGbFRSdXk2eUJ6SHRoalFSalhrdFNDOEx2aERVR19tcF8wbXlRZmVRUnloWE1CcEF3RE81NDkteFM4Z1E?oc=5",
+      "title": "Worried about cyberattacks, data centers, and AI? So is the Fed.",
+      "publisher": "Business Insider",
+      "publishedAt": "2026-12-31T16:27:00Z",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLVhvdlVLWEdPOXZMdlUtM01tekIyMnRrSlhPVVFrR081YW1RODFwb3FnY3lfU0F2SGdnczFoaHItbVJfSFFycUxQdFl0V3I1cGx3OTQ1aTFWaHBMUm9lNnZTbzZVd0JCaTJPcjNlLU5PbUhKUUprTmhNT18yekZhY3owMm1fN2pCX2hFZlc4N1NPNlpqZFhpRFFTb243RzNwZmxPM2Ytaw?oc=5",
       "why": "Política monetaria · posible volatilidad en BTC y oro"
     }
   ]

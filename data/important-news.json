@@ -1,19 +1,9 @@
 {
-  "updatedAt": "2026-12-31T01:53:58Z",
+  "updatedAt": "2026-12-31T09:16:09Z",
   "source": "Google News RSS: links to named publishers; titles only",
   "scope": "Curated current news, not exhaustive. Headlines are not signals.",
   "coverage": "normal",
   "items": [
-    {
-      "id": "MACRO:russia-s-services-sector-contracts-at-fastest-pace-since-september-2025-pmi-shows",
-      "category": "MACRO",
-      "priority": 105,
-      "title": "Russia's services sector contracts at fastest pace since September 2025, PMI shows",
-      "publisher": "Reuters",
-      "publishedAt": "2026-12-30T06:08:06Z",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaU1VdGRYWkFpOXg3czk5MWduTXJFWUE3ell2OUxVYnhZMV9MVmNmLUZHbmRycXpOZTBSWTZkeGN4cV9CTEtfSzRaenBuMENWVGVmdU5Sb2hfZURZSURKbE5LWkRoMkpfRUdUT01Xb2dZMWE3cldPZW5zaFFlOHVVTk1Xb1YyWm9uOGJlcUNHdk9tY082dmY4Y3ZxaFl5RHdBYUxOcWtpMXpvTVZILUU2Qy1SdmEwbFhqTUNVcHMxODhqODVUcUVN?oc=5",
-      "why": "ISM servicios de EE. UU. · expectativas sobre actividad y tipos de interés"
-    },
     {
       "id": "MACRO:crypto-market-today-dec-30-bitcoin-holds-above-48-000-as-the-fed-signals-more-pain-ahead",
       "category": "MACRO",
@@ -23,16 +13,6 @@
       "publishedAt": "2026-12-30T22:37:02Z",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaWRvTEZqaTBodjBmSnFaSHl4WVNoOHcyb0NNTjFSMFRfVnlhZGYzb1ZnenFNb1RFaURheGRjbkpzMVJDUjJYX1RYUTFaU1VOajQ3Z2tleW1UMzRGbFRSdXk2eUJ6SHRoalFSalhrdFNDOEx2aERVR19tcF8wbXlRZmVRUnloWE1CcEF3RE81NDkteFM4Z1E?oc=5",
       "why": "Política monetaria · posible volatilidad en BTC y oro"
-    },
-    {
-      "id": "BTC:bitcoin-slips-as-treasury-yields-top-5-etf-outflows-return",
-      "category": "BTC",
-      "priority": 86,
-      "title": "Bitcoin slips as Treasury yields top 5%, ETF outflows return",
-      "publisher": "Yahoo Finance",
-      "publishedAt": "2026-12-30T07:13:00Z",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcTh3RW8wNUJiaU12OGtZRzlRdk9aUkJRLV9qY05rX0RSUlA0b0FlZXpkU0J2WEJTWDUxLUg1TUkwa3JQRFkyNC1KSi1QM1ZRODdXN2IxRnViZEgzWEw0Q0czdVQ4Y1RBWlpiSUtKOWgzNHBrOTRFNXVRYXZlUkpVNHB2dHJDcm8wZGZKMUZlbV90UGFxSFB2aldGRXlKUmM?oc=5",
-      "why": "Bitcoin · hecho noticioso, no confirmación de entrada"
     }
   ]
 }

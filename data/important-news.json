@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T21:14:39Z",
+  "updatedAt": "2026-12-31T01:53:58Z",
   "source": "Google News RSS: links to named publishers; titles only",
   "scope": "Curated current news, not exhaustive. Headlines are not signals.",
   "coverage": "normal",
@@ -15,14 +15,24 @@
       "why": "ISM servicios de EE. UU. · expectativas sobre actividad y tipos de interés"
     },
     {
-      "id": "MACRO:fed-december-meeting-minutes-show-strong-lean-to-more-rate-hikes-heightened-inflation-concern",
+      "id": "MACRO:crypto-market-today-dec-30-bitcoin-holds-above-48-000-as-the-fed-signals-more-pain-ahead",
       "category": "MACRO",
       "priority": 90,
-      "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
-      "publisher": "Reuters",
-      "publishedAt": "2026-12-30T20:02:36Z",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
+      "title": "Crypto Market Today, Dec. 30: Bitcoin Holds Above $48,000 as the Fed Signals More Pain Ahead",
+      "publisher": "Yahoo Finance",
+      "publishedAt": "2026-12-30T22:37:02Z",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaWRvTEZqaTBodjBmSnFaSHl4WVNoOHcyb0NNTjFSMFRfVnlhZGYzb1ZnenFNb1RFaURheGRjbkpzMVJDUjJYX1RYUTFaU1VOajQ3Z2tleW1UMzRGbFRSdXk2eUJ6SHRoalFSalhrdFNDOEx2aERVR19tcF8wbXlRZmVRUnloWE1CcEF3RE81NDkteFM4Z1E?oc=5",
       "why": "Política monetaria · posible volatilidad en BTC y oro"
+    },
+    {
+      "id": "BTC:bitcoin-slips-as-treasury-yields-top-5-etf-outflows-return",
+      "category": "BTC",
+      "priority": 86,
+      "title": "Bitcoin slips as Treasury yields top 5%, ETF outflows return",
+      "publisher": "Yahoo Finance",
+      "publishedAt": "2026-12-30T07:13:00Z",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcTh3RW8wNUJiaU12OGtZRzlRdk9aUkJRLV9qY05rX0RSUlA0b0FlZXpkU0J2WEJTWDUxLUg1TUkwa3JQRFkyNC1KSi1QM1ZRODdXN2IxRnViZEgzWEw0Q0czdVQ4Y1RBWlpiSUtKOWgzNHBrOTRFNXVRYXZlUkpVNHB2dHJDcm8wZGZKMUZlbV90UGFxSFB2aldGRXlKUmM?oc=5",
+      "why": "Bitcoin · hecho noticioso, no confirmación de entrada"
     }
   ]
 }
